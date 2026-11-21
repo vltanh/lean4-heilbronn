@@ -1,0 +1,8306 @@
+module
+
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmmmStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmmmStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppmpStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpppmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmpppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmmppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmpppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmpppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmpppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmpppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmpppmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmpppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmmppppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpmppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpmpppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpmpppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpmpppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpmppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmpppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmmppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.BoxSplit
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlmpStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlmpStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlpStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmlpStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhmStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhmStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhpStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmpmhpStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmppmStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmppmStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppmpppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmmmStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmmmStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppmppStage1.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppmmStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppmmStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmpppppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppppStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmmppppppStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmpppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmpppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmpppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmppppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmmpppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpmppStage1.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmppmStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmppmStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppmpppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppppmStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmppppmStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpppppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpppppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpppppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpppppStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpmpppppStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppppmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppppmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppppmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppppmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmppppmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpmpppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpmmStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpmmStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmllppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpmmStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpmmStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhpmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmlhppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmhStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmhStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmhStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmhStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmhlStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmhlStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmhlStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmhlStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmhlmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmhlmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmhlmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmhlpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmhhStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmpmhhStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmpppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmmppppStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpmmStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmpmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmpStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmpmpStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllmppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllpmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllpmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllpmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllpmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmllppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmpmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmpmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmpmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmpmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhmppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhpmpStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmlhppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlpStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhlpStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhmpStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhmpStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhpStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmpmhhpStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpppmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpppmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpppmmStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpppmmStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmppppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppmpppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmmmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmmmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmmmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmmmpStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmmmpStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpmpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpmpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpmpmStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpmpmStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppmpppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppmmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppmmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppmmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppmmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppmmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlpmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlpmStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmlppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhpmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhppStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmpmhppStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmppmStage2.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmppmStage2.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppmpppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppppmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppppStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmpppppppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RmppppppppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmpStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmpmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmpmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmpmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmpmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmpmmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmpmmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmpmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmpmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmpmmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmpmmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmpmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmpmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmpmmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmpmmpStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmpmmpStage1.Weights
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmpmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmppmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmppmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmppmStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmppmStage1.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmppmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmppmmStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmppmmmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmppmmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmppmpStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmppmpStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmppmpmStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmppmppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmpppStage0.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmpppStage0.Coordinates
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RpmpppStage1.Signs
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH.RppStage0.Signs
+
+/-! The complete sign and coordinate division for the CS/FH crossing. -/
+
+@[expose] public section
+
+noncomputable section
+namespace Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH
+
+open IntervalCertificate Cover SignTrace
+open OneCorner.LowerCentralSidePair (valid)
+
+set_option maxRecDepth 8192
+
+variable {a h b c e f : ℝ} {X : Fin 4 → Point}
+local notation "W" => pointAt a h b c e f X
+local notation "V" => hull a h b c e f X
+local notation "phys" => physical a h b c e f X
+
+private theorem root_signs (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5) :
+    AllHold (SFact.Holds W) (baseSigns ++ signsCSFH) :=
+  (baseSigns_hold S).append (signsCSFH_hold S hc)
+
+private theorem sign_cases (S : Setting a h b c e f X) (t : Bracket) (hv : valid t = true)
+    (hab : t.1 ≠ t.2.1) (hbc : t.2.1 ≠ t.2.2) (hac : t.1 ≠ t.2.2) :
+    SFact.Holds W (t.fact false) ∨ SFact.Holds W (t.fact true) := by
+  simp only [valid,decide_eq_true_eq] at hv
+  have hn : t.eval W ≠ 0 := S.domain.nonzero hv.1 hv.2.1 hv.2.2 hab hbc hac
+  rcases lt_or_gt_of_ne hn with h | h
+  · exact Or.inl (Bracket.fact_intro t false h)
+  · exact Or.inr (Bracket.fact_intro t true h)
+
+private theorem excluded_rmmmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmmmStage0.Signs.signs_hold S hc ht0
+  exact RmmmmmStage0.excluded S hb hs0
+
+private theorem excluded_rmmmmpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(107659/125000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(42787/50000)), ((119863/1000000),(73427/125000)), ((21133/200000),(17303/25000)), ((12157/40000),(385741/500000)), ((71/100),(1)), ((119863/1000000),(600651/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmmpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmmpmmStage0.Signs.signs_hold S hc ht0
+  exact RmmmmpmmStage0.Coordinates.excluded S hb hs0
+
+private theorem excluded_rmmmmpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(107659/125000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(42787/50000)), ((119863/1000000),(73427/125000)), ((21133/200000),(17303/25000)), ((12157/40000),(385741/500000)), ((71/100),(1)), ((119863/1000000),(600651/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmmpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmmpmpStage0.Signs.signs_hold S hc ht0
+  exact RmmmmpmpStage0.excluded S hb hs0
+
+private theorem excluded_rmmmmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(107659/125000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(42787/50000)), ((119863/1000000),(73427/125000)), ((21133/200000),(17303/25000)), ((12157/40000),(385741/500000)), ((71/100),(1)), ((119863/1000000),(600651/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmmmmpmm S hc hb hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR
+  · exact excluded_rmmmmpmp S hc hb hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR
+
+private theorem excluded_rmmmmppmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((177901/1000000),(7689/10000)), ((181/1600),(201211/500000)), ((236121/500000),(881577/1000000)), ((61113/100000),(907/1000)), ((181/1600),(203877/250000)), ((61113/100000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((105207/250000),(34213/40000)), ((146849/1000000),(2921/5000)), ((1649/8000),(335049/500000)), ((16553/50000),(192111/250000)), ((6457/8000),(1)), ((15127/125000),(592413/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmmppmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmmppmmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmmmmppmmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmmmmppmmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmmmmppmmmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmmmmppmmmStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmmmmppmmmStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmmmmppmmmStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmmmmppmmmStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmmmmppmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((177901/1000000),(7689/10000)), ((181/1600),(201211/500000)), ((236121/500000),(881577/1000000)), ((61113/100000),(907/1000)), ((181/1600),(203877/250000)), ((61113/100000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((105207/250000),(34213/40000)), ((146849/1000000),(2921/5000)), ((1649/8000),(335049/500000)), ((16553/50000),(192111/250000)), ((6457/8000),(1)), ((15127/125000),(592413/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmmppmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmmppmmpStage0.Signs.signs_hold S hc ht0
+  exact RmmmmppmmpStage0.excluded S hb hs0
+
+private theorem excluded_rmmmmppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((464271/1000000),(881577/1000000)), ((607571/1000000),(907/1000)), ((21139/200000),(413619/500000)), ((607571/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((206271/500000),(855381/1000000)), ((4809/40000),(292319/500000)), ((39739/200000),(337849/500000)), ((304799/1000000),(384607/500000)), ((71/100),(1)), ((119863/1000000),(600651/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmmppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmmppmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmmmmppmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmmmmppmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmmmmppmmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmmmmppmmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmmmmppmmm S hc hb1 hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR hBQS hHRS
+  · exact excluded_rmmmmppmmp S hc hb1 hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR hBQS hHRS
+
+private theorem excluded_rmmmmppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((464271/1000000),(881577/1000000)), ((607571/1000000),(907/1000)), ((21139/200000),(413619/500000)), ((607571/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((206271/500000),(855381/1000000)), ((4809/40000),(292319/500000)), ((39739/200000),(337849/500000)), ((304799/1000000),(384607/500000)), ((71/100),(1)), ((119863/1000000),(600651/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmmppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmmppmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmmmmppmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmmmmppmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmmmmppmpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmmmmppmpStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmmmmppmpStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmmmmppmpStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmmmmppmpStage2.excluded S hb1 hs2
+
+private theorem excluded_rmmmmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(107659/125000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(42787/50000)), ((119863/1000000),(73427/125000)), ((21133/200000),(17303/25000)), ((12157/40000),(385741/500000)), ((71/100),(1)), ((119863/1000000),(600651/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmmppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmmppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmmmmppmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (1,7,9) (by decide) (by decide) (by decide) (by decide) with hBQS | hBQS
+  · exact excluded_rmmmmppmm S hc hb0 hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR hBQS
+  · exact excluded_rmmmmppmp S hc hb0 hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR hBQS
+
+private theorem excluded_rmmmmpppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((7791/31250),(7689/10000)), ((61943/500000),(201211/500000)), ((431493/1000000),(440711/500000)), ((317079/500000),(907/1000)), ((47333/125000),(413441/500000)), ((317079/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((247377/500000),(170497/200000)), ((79059/500000),(562921/1000000)), ((181601/1000000),(75347/125000)), ((339777/1000000),(189787/250000)), ((71/100),(1)), ((61383/500000),(286389/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmmpppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmmpppmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmmmmpppmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmmmmpppmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmmmmpppmmStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmmmmpppmmStage1.excluded S hb0 hs1
+
+private theorem excluded_rmmmmpppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((7791/31250),(7689/10000)), ((61943/500000),(201211/500000)), ((431493/1000000),(440711/500000)), ((317079/500000),(907/1000)), ((47333/125000),(413441/500000)), ((317079/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((247377/500000),(170497/200000)), ((79059/500000),(562921/1000000)), ((181601/1000000),(75347/125000)), ((339777/1000000),(189787/250000)), ((71/100),(1)), ((61383/500000),(286389/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmmpppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmmpppmpStage0.Signs.signs_hold S hc ht0
+  exact RmmmmpppmpStage0.excluded S hb hs0
+
+private theorem excluded_rmmmmpppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((9039/62500),(7689/10000)), ((27181/250000),(201211/500000)), ((416331/1000000),(881577/1000000)), ((156767/250000),(907/1000)), ((369207/1000000),(844051/1000000)), ((156767/250000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((241341/500000),(6823/8000)), ((120333/1000000),(565491/1000000)), ((84921/500000),(605747/1000000)), ((152833/500000),(379779/500000)), ((71/100),(1)), ((120333/1000000),(29519/50000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmmpppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmmpppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmmmmpppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmmmmpppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmmmmpppmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmmmmpppmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmmmmpppmm S hc hb1 hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR hBQS hHRS
+  · exact excluded_rmmmmpppmp S hc hb1 hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR hBQS hHRS
+
+private theorem excluded_rmmmmpppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((9039/62500),(7689/10000)), ((27181/250000),(201211/500000)), ((416331/1000000),(881577/1000000)), ((156767/250000),(907/1000)), ((369207/1000000),(844051/1000000)), ((156767/250000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((241341/500000),(6823/8000)), ((120333/1000000),(565491/1000000)), ((84921/500000),(605747/1000000)), ((152833/500000),(379779/500000)), ((71/100),(1)), ((120333/1000000),(29519/50000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmmppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmmppppStage0.Signs.signs_hold S hc ht0
+  exact RmmmmppppStage0.excluded S hb hs0
+
+private theorem excluded_rmmmmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(107659/125000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(42787/50000)), ((119863/1000000),(73427/125000)), ((21133/200000),(17303/25000)), ((12157/40000),(385741/500000)), ((71/100),(1)), ((119863/1000000),(600651/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmmpppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmmpppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmmmmpppStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (1,7,9) (by decide) (by decide) (by decide) (by decide) with hBQS | hBQS
+  · exact excluded_rmmmmpppm S hc hb0 hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR hBQS
+  · exact excluded_rmmmmpppp S hc hb0 hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR hBQS
+
+private theorem excluded_rmmmmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(107659/125000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(42787/50000)), ((119863/1000000),(73427/125000)), ((21133/200000),(17303/25000)), ((12157/40000),(385741/500000)), ((71/100),(1)), ((119863/1000000),(600651/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmmmmppm S hc hb hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR
+  · exact excluded_rmmmmppp S hc hb hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR
+
+private theorem excluded_rmmmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmmmmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmmmmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmmmmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmmmmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmmmmpm S hc hb1 hAEQ hAER hBEQ hCFQ hCFR hAQS
+  · exact excluded_rmmmmpp S hc hb1 hAEQ hAER hBEQ hCFQ hCFR hAQS
+
+private theorem excluded_rmmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false)) : False := by
+  rcases sign_cases S (2,4,8) (by decide) (by decide) (by decide) (by decide) with hCFR | hCFR
+  · exact excluded_rmmmmm S hc hb hAEQ hAER hBEQ hCFQ hCFR
+  · exact excluded_rmmmmp S hc hb hAEQ hAER hBEQ hCFQ hCFR
+
+private theorem excluded_rmmmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmpmStage0.Signs.signs_hold S hc ht0
+  exact RmmmpmStage0.excluded S hb hs0
+
+private theorem excluded_rmmmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((147761/250000),(881577/1000000)), ((645631/1000000),(907/1000)), ((147761/250000),(881577/1000000)), ((645631/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(28819/50000)), ((27347/200000),(36517/62500)), ((56049/200000),(189147/250000)), ((93453/125000),(1)), ((119863/1000000),(33337/62500))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmppmStage0.Signs.signs_hold S hc hb ht0
+  exact RmmmppmStage0.excluded S hb hs0
+
+private theorem excluded_rmmmpppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((201531/1000000),(7689/10000)), ((14559/125000),(201211/500000)), ((29609/50000),(881577/1000000)), ((324093/500000),(907/1000)), ((29609/50000),(881577/1000000)), ((324093/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((337413/1000000),(788577/1000000)), ((121551/1000000),(565851/1000000)), ((5689/40000),(143449/250000)), ((302503/1000000),(377571/500000)), ((749369/1000000),(1)), ((121551/1000000),(6603/12500))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmpppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmpppmmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmmmpppmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmmmpppmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmmmpppmmStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmmmpppmmStage1.excluded S hb0 hs1
+
+private theorem excluded_rmmmpppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((201531/1000000),(7689/10000)), ((14559/125000),(201211/500000)), ((29609/50000),(881577/1000000)), ((324093/500000),(907/1000)), ((29609/50000),(881577/1000000)), ((324093/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((337413/1000000),(788577/1000000)), ((121551/1000000),(565851/1000000)), ((5689/40000),(143449/250000)), ((302503/1000000),(377571/500000)), ((749369/1000000),(1)), ((121551/1000000),(6603/12500))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmpppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmpppmpStage0.Signs.signs_hold S hc hb ht0
+  exact RmmmpppmpStage0.excluded S hb hs0
+
+private theorem excluded_rmmmpppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((147761/250000),(881577/1000000)), ((645631/1000000),(907/1000)), ((147761/250000),(881577/1000000)), ((645631/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(28819/50000)), ((27347/200000),(36517/62500)), ((56049/200000),(189147/250000)), ((93453/125000),(1)), ((119863/1000000),(33337/62500))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmpppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmpppmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmmmpppmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmmmpppmm S hc hb0 hAEQ hAER hBEQ hCFQ hAQS hBFR hBQS hHRS
+  · exact excluded_rmmmpppmp S hc hb0 hAEQ hAER hBEQ hCFQ hAQS hBFR hBQS hHRS
+
+private theorem excluded_rmmmpppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((147761/250000),(881577/1000000)), ((645631/1000000),(907/1000)), ((147761/250000),(881577/1000000)), ((645631/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(28819/50000)), ((27347/200000),(36517/62500)), ((56049/200000),(189147/250000)), ((93453/125000),(1)), ((119863/1000000),(33337/62500))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmppppStage0.Signs.signs_hold S hc hb ht0
+  exact RmmmppppStage0.Coordinates.excluded S hb hs0
+
+private theorem excluded_rmmmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((147761/250000),(881577/1000000)), ((645631/1000000),(907/1000)), ((147761/250000),(881577/1000000)), ((645631/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(28819/50000)), ((27347/200000),(36517/62500)), ((56049/200000),(189147/250000)), ((93453/125000),(1)), ((119863/1000000),(33337/62500))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  rcases sign_cases S (1,7,9) (by decide) (by decide) (by decide) (by decide) with hBQS | hBQS
+  · exact excluded_rmmmpppm S hc hb hAEQ hAER hBEQ hCFQ hAQS hBFR hBQS
+  · exact excluded_rmmmpppp S hc hb hAEQ hAER hBEQ hCFQ hAQS hBFR hBQS
+
+private theorem excluded_rmmmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmmppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmmmppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmmmppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmmmppStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmmmppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmmmppm S hc hb1 hAEQ hAER hBEQ hCFQ hAQS hBFR
+  · exact excluded_rmmmppp S hc hb1 hAEQ hAER hBEQ hCFQ hAQS hBFR
+
+private theorem excluded_rmmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true)) : False := by
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmmmpm S hc hb hAEQ hAER hBEQ hCFQ hAQS
+  · exact excluded_rmmmpp S hc hb hAEQ hAER hBEQ hCFQ hAQS
+
+private theorem excluded_rmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false)) : False := by
+  rcases sign_cases S (2,4,7) (by decide) (by decide) (by decide) (by decide) with hCFQ | hCFQ
+  · exact excluded_rmmmm S hc hb hAEQ hAER hBEQ hCFQ
+  · exact excluded_rmmmp S hc hb hAEQ hAER hBEQ hCFQ
+
+private theorem excluded_rmmpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmpmmStage0.Signs.signs_hold S hc ht0
+  exact RmmpmmStage0.excluded S hb hs0
+
+private theorem excluded_rmmpmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((48571/125000),(168467/200000)), ((152101/1000000),(589857/1000000)), ((93/250),(880671/1000000)), ((88717/200000),(907/1000)), ((152101/1000000),(880671/1000000)), ((546233/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((33143/100000),(880671/1000000)), ((127643/1000000),(151853/250000)), ((152101/1000000),(787671/1000000)), ((137539/500000),(50017/62500)), ((71/100),(1)), ((127643/1000000),(598841/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmpmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmpmpmStage0.Signs.signs_hold S hc ht0
+  exact RmmpmpmStage0.excluded S hb hs0
+
+private theorem excluded_rmmpmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((48571/125000),(168467/200000)), ((152101/1000000),(589857/1000000)), ((93/250),(880671/1000000)), ((88717/200000),(907/1000)), ((152101/1000000),(880671/1000000)), ((546233/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((33143/100000),(880671/1000000)), ((127643/1000000),(151853/250000)), ((152101/1000000),(787671/1000000)), ((137539/500000),(50017/62500)), ((71/100),(1)), ((127643/1000000),(598841/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmpmppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmpmppmStage0.Signs.signs_hold S hc ht0
+  exact RmmpmppmStage0.excluded S hb hs0
+
+private theorem excluded_rmmpmpppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((50011/100000),(168467/200000)), ((4651/25000),(589857/1000000)), ((93/250),(879679/1000000)), ((50011/100000),(907/1000)), ((87883/250000),(781741/1000000)), ((26311/40000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((226503/500000),(879679/1000000)), ((134069/1000000),(292983/500000)), ((9777/50000),(648701/1000000)), ((296657/1000000),(197821/250000)), ((71/100),(1)), ((134069/1000000),(576859/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmpmpppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmpmpppmStage0.Signs.signs_hold S hc hb ht0
+  exact RmmpmpppmStage0.excluded S hb hs0
+
+private theorem excluded_rmmpmpppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((50011/100000),(168467/200000)), ((4651/25000),(589857/1000000)), ((93/250),(879679/1000000)), ((50011/100000),(907/1000)), ((87883/250000),(781741/1000000)), ((26311/40000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((226503/500000),(879679/1000000)), ((134069/1000000),(292983/500000)), ((9777/50000),(648701/1000000)), ((296657/1000000),(197821/250000)), ((71/100),(1)), ((134069/1000000),(576859/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmpmppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmpmppppStage0.Signs.signs_hold S hc hb ht0
+  exact RmmpmppppStage0.excluded S hb hs0
+
+private theorem excluded_rmmpmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((48571/125000),(168467/200000)), ((152101/1000000),(589857/1000000)), ((93/250),(880671/1000000)), ((88717/200000),(907/1000)), ((152101/1000000),(880671/1000000)), ((546233/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((33143/100000),(880671/1000000)), ((127643/1000000),(151853/250000)), ((152101/1000000),(787671/1000000)), ((137539/500000),(50017/62500)), ((71/100),(1)), ((127643/1000000),(598841/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmpmpppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmpmpppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmmpmpppStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmmpmpppm S hc hb0 hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR hHRS
+  · exact excluded_rmmpmpppp S hc hb0 hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR hHRS
+
+private theorem excluded_rmmpmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((48571/125000),(168467/200000)), ((152101/1000000),(589857/1000000)), ((93/250),(880671/1000000)), ((88717/200000),(907/1000)), ((152101/1000000),(880671/1000000)), ((546233/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((33143/100000),(880671/1000000)), ((127643/1000000),(151853/250000)), ((152101/1000000),(787671/1000000)), ((137539/500000),(50017/62500)), ((71/100),(1)), ((127643/1000000),(598841/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmmpmppm S hc hb hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR
+  · exact excluded_rmmpmppp S hc hb hAEQ hAER hBEQ hCFQ hCFR hAQS hBFR
+
+private theorem excluded_rmmpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmpmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmmpmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hCFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmmpmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmmpmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmmpmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmmpmpm S hc hb1 hAEQ hAER hBEQ hCFQ hCFR hAQS
+  · exact excluded_rmmpmpp S hc hb1 hAEQ hAER hBEQ hCFQ hCFR hAQS
+
+private theorem excluded_rmmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false)) : False := by
+  rcases sign_cases S (2,4,8) (by decide) (by decide) (by decide) (by decide) with hCFR | hCFR
+  · exact excluded_rmmpmm S hc hb hAEQ hAER hBEQ hCFQ hCFR
+  · exact excluded_rmmpmp S hc hb hAEQ hAER hBEQ hCFQ hCFR
+
+private theorem excluded_rmmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmppmStage0.Signs.signs_hold S hc ht0
+  exact RmmppmStage0.excluded S hb hs0
+
+private theorem excluded_rmmpppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((393447/1000000),(168467/200000)), ((6133/40000),(589857/1000000)), ((278231/500000),(440319/500000)), ((575731/1000000),(907/1000)), ((278231/500000),(440319/500000)), ((575731/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((134563/500000),(393819/500000)), ((127867/1000000),(298497/500000)), ((6133/40000),(147863/250000)), ((21533/62500),(787583/1000000)), ((721461/1000000),(1)), ((63931/500000),(8392/15625))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, hBFQ, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmpppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmpppmmStage0.Signs.signs_hold S hc hb ht0
+  exact RmmpppmmStage0.Coordinates.excluded S hb hs0
+
+private theorem excluded_rmmpppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((393447/1000000),(168467/200000)), ((6133/40000),(589857/1000000)), ((278231/500000),(440319/500000)), ((575731/1000000),(907/1000)), ((278231/500000),(440319/500000)), ((575731/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((134563/500000),(393819/500000)), ((127867/1000000),(298497/500000)), ((6133/40000),(147863/250000)), ((21533/62500),(787583/1000000)), ((721461/1000000),(1)), ((63931/500000),(8392/15625))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) false, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, hBFQ, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmpppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmpppmpStage0.Signs.signs_hold S hc hb ht0
+  exact RmmpppmpStage0.excluded S hb hs0
+
+private theorem excluded_rmmpppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((393447/1000000),(168467/200000)), ((6133/40000),(589857/1000000)), ((278231/500000),(440319/500000)), ((575731/1000000),(907/1000)), ((278231/500000),(440319/500000)), ((575731/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((134563/500000),(393819/500000)), ((127867/1000000),(298497/500000)), ((6133/40000),(147863/250000)), ((21533/62500),(787583/1000000)), ((721461/1000000),(1)), ((63931/500000),(8392/15625))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false)) : False := by
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmmpppmm S hc hb hAEQ hAER hBEQ hCFQ hAQS hBFQ hHRS
+  · exact excluded_rmmpppmp S hc hb hAEQ hAER hBEQ hCFQ hAQS hBFQ hHRS
+
+private theorem excluded_rmmpppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((393447/1000000),(168467/200000)), ((6133/40000),(589857/1000000)), ((278231/500000),(440319/500000)), ((575731/1000000),(907/1000)), ((278231/500000),(440319/500000)), ((575731/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((134563/500000),(393819/500000)), ((127867/1000000),(298497/500000)), ((6133/40000),(147863/250000)), ((21533/62500),(787583/1000000)), ((721461/1000000),(1)), ((63931/500000),(8392/15625))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmppppStage0.Signs.signs_hold S hc hb ht0
+  exact RmmppppStage0.excluded S hb hs0
+
+private theorem excluded_rmmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmmpppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmmpppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmmpppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hBEQ, hCFQ, hAQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmmpppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmmpppStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmmpppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,7) (by decide) (by decide) (by decide) (by decide) with hBFQ | hBFQ
+  · exact excluded_rmmpppm S hc hb1 hAEQ hAER hBEQ hCFQ hAQS hBFQ
+  · exact excluded_rmmpppp S hc hb1 hAEQ hAER hBEQ hCFQ hAQS hBFQ
+
+private theorem excluded_rmmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true)) : False := by
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmmppm S hc hb hAEQ hAER hBEQ hCFQ hAQS
+  · exact excluded_rmmppp S hc hb hAEQ hAER hBEQ hCFQ hAQS
+
+private theorem excluded_rmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true)) : False := by
+  rcases sign_cases S (2,4,7) (by decide) (by decide) (by decide) (by decide) with hCFQ | hCFQ
+  · exact excluded_rmmpm S hc hb hAEQ hAER hBEQ hCFQ
+  · exact excluded_rmmpp S hc hb hAEQ hAER hBEQ hCFQ
+
+private theorem excluded_rmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) false)) : False := by
+  rcases sign_cases S (1,3,7) (by decide) (by decide) (by decide) (by decide) with hBEQ | hBEQ
+  · exact excluded_rmmm S hc hb hAEQ hAER hBEQ
+  · exact excluded_rmmp S hc hb hAEQ hAER hBEQ
+
+private theorem excluded_rmpmmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(87531/100000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(881851/1000000)), ((119863/1000000),(683183/1000000)), ((21133/200000),(33239/40000)), ((264237/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(374243/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmmStage0.Signs.signs_hold S hc ht0
+  exact RmpmmmmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmmpmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((12129/100000),(73547/100000)), ((52917/500000),(5673/15625)), ((469133/1000000),(872549/1000000)), ((606149/1000000),(170193/200000)), ((143869/1000000),(410661/500000)), ((606149/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((389937/1000000),(854399/1000000)), ((16637/100000),(76049/125000)), ((200443/1000000),(330813/500000)), ((699149/1000000),(907/1000)), ((358273/500000),(1)), ((12129/100000),(538959/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpmmmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpmmmpmmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmpmmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmpmmmStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmpmmmpmmmStage1.excluded S hb0 hs1
+
+private theorem excluded_rmpmmmpmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((12129/100000),(73547/100000)), ((52917/500000),(5673/15625)), ((469133/1000000),(872549/1000000)), ((606149/1000000),(170193/200000)), ((143869/1000000),(410661/500000)), ((606149/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((389937/1000000),(854399/1000000)), ((16637/100000),(76049/125000)), ((200443/1000000),(330813/500000)), ((699149/1000000),(907/1000)), ((358273/500000),(1)), ((12129/100000),(538959/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpmmpStage0.Signs.signs_hold S hc hb ht0
+  exact RmpmmmpmmpStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmmpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((12061/100000),(752021/1000000)), ((21151/200000),(373807/1000000)), ((442937/1000000),(875441/1000000)), ((303051/500000),(432777/500000)), ((141737/1000000),(53503/62500)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((192473/500000),(875157/1000000)), ((41559/250000),(640719/1000000)), ((12013/62500),(337661/500000)), ((699061/1000000),(907/1000)), ((71/100),(1)), ((6031/50000),(689753/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpmmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpmmmpmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmpmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmpmmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpmmmpmmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmpmmmpmmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+  · exact excluded_rmpmmmpmmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+
+private theorem excluded_rmpmmmpmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((60449/500000),(721823/1000000)), ((105781/1000000),(74649/200000)), ((444143/1000000),(874983/1000000)), ((606119/1000000),(864777/1000000)), ((35553/250000),(795129/1000000)), ((606119/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((385311/1000000),(874983/1000000)), ((83163/500000),(5119/8000)), ((6229/31250),(67239/100000)), ((699119/1000000),(907/1000)), ((71/100),(1)), ((60449/500000),(171811/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpmpmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpmmmpmpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmpmpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmpmpmStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmpmmmpmpmStage1.excluded S hb0 hs1
+
+private theorem excluded_rmpmmmpmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((60449/500000),(721823/1000000)), ((105781/1000000),(74649/200000)), ((444143/1000000),(874983/1000000)), ((606119/1000000),(864777/1000000)), ((35553/250000),(795129/1000000)), ((606119/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((385311/1000000),(874983/1000000)), ((83163/500000),(5119/8000)), ((6229/31250),(67239/100000)), ((699119/1000000),(907/1000)), ((71/100),(1)), ((60449/500000),(171811/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpmppStage0.Signs.signs_hold S hc hb ht0
+  exact RmpmmmpmppStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmmpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((12061/100000),(752021/1000000)), ((21151/200000),(373807/1000000)), ((442937/1000000),(875441/1000000)), ((303051/500000),(432777/500000)), ((141737/1000000),(53503/62500)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((192473/500000),(875157/1000000)), ((41559/250000),(640719/1000000)), ((12013/62500),(337661/500000)), ((699061/1000000),(907/1000)), ((71/100),(1)), ((6031/50000),(689753/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpmpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpmmmpmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmpmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmpmpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpmmmpmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmpmmmpmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+  · exact excluded_rmpmmmpmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+
+private theorem excluded_rmpmmmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(87531/100000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(881851/1000000)), ((119863/1000000),(683183/1000000)), ((21133/200000),(33239/40000)), ((264237/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(374243/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmpmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmpmmmpmm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS
+  · exact excluded_rmpmmmpmp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS
+
+private theorem excluded_rmpmmmppmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(699413/1000000)), ((21139/200000),(201211/500000)), ((492549/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(32457/40000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((2609/6250),(881851/1000000)), ((176617/1000000),(682119/1000000)), ((39739/200000),(758473/1000000)), ((53647/125000),(444261/500000)), ((159939/200000),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmmmStage0.Signs.signs_hold S hc ht0
+  exact RmpmmmppmmmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmmppmmpmLmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(463351/1000000)), ((21139/200000),(201211/500000)), ((290357/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(458097/1000000)), ((614811/1000000),(1)), ((21133/200000),(675113/1000000)), ((119863/1000000),(774649/1000000)), ((154439/250000),(106281/125000)), ((212863/1000000),(545317/1000000)), ((39739/200000),(606731/1000000)), ((429431/1000000),(444261/500000)), ((221419/250000),(1)), ((119863/1000000),(579213/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmmpmlmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmmpmlmmStage0.Signs.signs_hold S hc ht0
+  exact RmpmmmppmmpmlmmStage0.Coordinates.excluded S hb hs0
+
+private theorem excluded_rmpmmmppmmpmLmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(463351/1000000)), ((21139/200000),(201211/500000)), ((290357/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(458097/1000000)), ((614811/1000000),(1)), ((21133/200000),(675113/1000000)), ((119863/1000000),(774649/1000000)), ((154439/250000),(106281/125000)), ((212863/1000000),(545317/1000000)), ((39739/200000),(606731/1000000)), ((429431/1000000),(444261/500000)), ((221419/250000),(1)), ((119863/1000000),(579213/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmmpmlmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmmpmlmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppmmpmlmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, hACP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppmmpmlmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppmmpmlmpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpmmmppmmpmlmpStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, hACP, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpmmmppmmpmlmpStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpmmmppmmpmlmpStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmpmmmppmmpmlmpStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpmmmppmmpmLm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(463351/1000000)), ((21139/200000),(201211/500000)), ((135501/250000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(458097/1000000)), ((614811/1000000),(1)), ((21133/200000),(675113/1000000)), ((119863/1000000),(774649/1000000)), ((227027/500000),(851449/1000000)), ((212863/1000000),(554559/1000000)), ((39739/200000),(60683/100000)), ((53647/125000),(444261/500000)), ((159939/200000),(1)), ((119863/1000000),(587447/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmmpmlmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmmpmlmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppmmpmlmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppmmpmlmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppmmpmlmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmppmmpmlmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,2,6) (by decide) (by decide) (by decide) (by decide) with hACP | hACP
+  · exact excluded_rmpmmmppmmpmLmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS hHRS hAFP hACP
+  · exact excluded_rmpmmmppmmpmLmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS hHRS hAFP hACP
+
+private theorem excluded_rmpmmmppmmpmLp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(463351/1000000)), ((21139/200000),(201211/500000)), ((135501/250000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(458097/1000000)), ((614811/1000000),(1)), ((21133/200000),(675113/1000000)), ((119863/1000000),(774649/1000000)), ((227027/500000),(851449/1000000)), ((212863/1000000),(554559/1000000)), ((39739/200000),(60683/100000)), ((53647/125000),(444261/500000)), ((159939/200000),(1)), ((119863/1000000),(587447/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmmpmlpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmmpmlpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppmmpmlpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppmmpmlpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppmmpmlpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpmmmppmmpmlpStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpmmmppmmpmlpStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpmmmppmmpmlpStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmpmmmppmmpmlpStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpmmmppmmpmL (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(621449/1000000)), ((21139/200000),(201211/500000)), ((123173/250000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(458097/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((208749/500000),(881851/1000000)), ((11539/62500),(340977/500000)), ((39739/200000),(758073/1000000)), ((53647/125000),(444261/500000)), ((159939/200000),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmmpmlStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmmpmlStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppmmpmlStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppmmpmlStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppmmpmlStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmppmmpmlStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,4,6) (by decide) (by decide) (by decide) (by decide) with hAFP | hAFP
+  · exact excluded_rmpmmmppmmpmLm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS hHRS hAFP
+  · exact excluded_rmpmmmppmmpmLp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS hHRS hAFP
+
+private theorem excluded_rmpmmmppmmpmHm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(277687/500000)), ((21139/200000),(285287/1000000)), ((135501/250000),(881577/1000000)), ((606061/1000000),(907/1000)), ((458097/1000000),(721003/1000000)), ((89229/125000),(1)), ((106181/1000000),(53509/125000)), ((119863/1000000),(96767/125000)), ((116437/200000),(13504/15625)), ((212863/1000000),(629457/1000000)), ((368377/1000000),(137153/200000)), ((240751/500000),(872741/1000000)), ((420967/500000),(1)), ((119863/1000000),(52619/100000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmmpmhmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmmpmhmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpmmmppmmpmhmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppmmpmhmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppmmpmhmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpmmmppmmpmhmStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpmmmppmmpmhmStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpmmmppmmpmhmStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmpmmmppmmpmhmStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpmmmppmmpmHp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(277687/500000)), ((21139/200000),(285287/1000000)), ((135501/250000),(881577/1000000)), ((606061/1000000),(907/1000)), ((458097/1000000),(721003/1000000)), ((89229/125000),(1)), ((106181/1000000),(53509/125000)), ((119863/1000000),(96767/125000)), ((116437/200000),(13504/15625)), ((212863/1000000),(629457/1000000)), ((368377/1000000),(137153/200000)), ((240751/500000),(872741/1000000)), ((420967/500000),(1)), ((119863/1000000),(52619/100000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmmpmhpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmmpmhpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpmmmppmmpmhpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppmmpmhpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppmmpmhpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpmmmppmmpmhpStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpmmmppmmpmhpStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpmmmppmmpmhpStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmpmmmppmmpmhpStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpmmmppmmpmH (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(621449/1000000)), ((21139/200000),(201211/500000)), ((123173/250000),(881577/1000000)), ((606061/1000000),(907/1000)), ((458097/1000000),(810499/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((208749/500000),(881851/1000000)), ((11539/62500),(340977/500000)), ((39739/200000),(758073/1000000)), ((53647/125000),(444261/500000)), ((159939/200000),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmmpmhStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmmpmhStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpmmmppmmpmhStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppmmpmhStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppmmpmhStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpmmmppmmpmhStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,4,6) (by decide) (by decide) (by decide) (by decide) with hAFP | hAFP
+  · exact excluded_rmpmmmppmmpmHm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS hHRS hAFP
+  · exact excluded_rmpmmmppmmpmHp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS hHRS hAFP
+
+private theorem excluded_rmpmmmppmmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(621477/1000000)), ((21139/200000),(201211/500000)), ((492549/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(32457/40000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((2609/6250),(881851/1000000)), ((11539/62500),(682119/1000000)), ((39739/200000),(758473/1000000)), ((53647/125000),(444261/500000)), ((159939/200000),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmmpmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppmmpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppmmpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppmmpmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmppmmpmStage1.Coordinates.refined S hb0 hs1
+  rcases le_total (phys 4) ((458097/1000000) : ℝ) with hL | hH
+  · exact excluded_rmpmmmppmmpmL S hc (hb1.restrict_upper 4 (458097/1000000) (by decide +kernel) hL) hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS hHRS
+  · exact excluded_rmpmmmppmmpmH S hc (hb1.restrict_lower 4 (458097/1000000) (by decide +kernel) hH) hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS hHRS
+
+private theorem excluded_rmpmmmppmmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(621477/1000000)), ((21139/200000),(201211/500000)), ((492549/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(32457/40000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((2609/6250),(881851/1000000)), ((11539/62500),(682119/1000000)), ((39739/200000),(758473/1000000)), ((53647/125000),(444261/500000)), ((159939/200000),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmmppStage0.Signs.signs_hold S hc ht0
+  exact RmpmmmppmmppStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmmppmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(699413/1000000)), ((21139/200000),(201211/500000)), ((492549/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(32457/40000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((2609/6250),(881851/1000000)), ((176617/1000000),(682119/1000000)), ((39739/200000),(758473/1000000)), ((53647/125000),(444261/500000)), ((159939/200000),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppmmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppmmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppmmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmppmmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpmmmppmmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS hHRS
+  · exact excluded_rmpmmmppmmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS hHRS
+
+private theorem excluded_rmpmmmppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((440777/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(848847/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((89521/250000),(881851/1000000)), ((151981/1000000),(683183/1000000)), ((21133/200000),(193633/250000)), ((429139/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppmmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmppmmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rmpmmmppmmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS
+  · exact excluded_rmpmmmppmmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS
+
+private theorem excluded_rmpmmmppmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((440777/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((279911/1000000),(169179/200000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((85787/200000),(881851/1000000)), ((151981/1000000),(65173/100000)), ((21133/200000),(138447/200000)), ((434661/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(148599/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmpmStage0.Signs.signs_hold S hc ht0
+  exact RmpmmmppmpmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmmppmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(658871/1000000)), ((21139/200000),(201211/500000)), ((440777/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((285539/1000000),(168893/200000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((108171/250000),(881851/1000000)), ((151981/1000000),(162803/250000)), ((21133/200000),(691893/1000000)), ((21759/50000),(448587/500000)), ((718779/1000000),(1)), ((119863/1000000),(593601/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppmppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppmppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppmppmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmppmppmStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpmmmppmppmStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpmmmppmppmStage2.Signs.signs_hold S hc ht2
+  exact RmpmmmppmppmStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpmmmppmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(658871/1000000)), ((21139/200000),(201211/500000)), ((440777/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((285539/1000000),(168893/200000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((108171/250000),(881851/1000000)), ((151981/1000000),(162803/250000)), ((21133/200000),(691893/1000000)), ((21759/50000),(448587/500000)), ((718779/1000000),(1)), ((119863/1000000),(593601/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmpppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmpppStage0.Signs.signs_hold S hc ht0
+  exact RmpmmmppmpppStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmmppmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((440777/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((279911/1000000),(169179/200000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((85787/200000),(881851/1000000)), ((151981/1000000),(65173/100000)), ((21133/200000),(138447/200000)), ((434661/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(148599/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppmppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppmppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppmppStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmppmppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpmmmppmppm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS hHRS
+  · exact excluded_rmpmmmppmppp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS hHRS
+
+private theorem excluded_rmpmmmppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((440777/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(848847/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((89521/250000),(881851/1000000)), ((151981/1000000),(683183/1000000)), ((21133/200000),(193633/250000)), ((429139/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmppmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rmpmmmppmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS
+  · exact excluded_rmpmmmppmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS
+
+private theorem excluded_rmpmmmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(87531/100000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(881851/1000000)), ((119863/1000000),(683183/1000000)), ((21133/200000),(393461/500000)), ((264237/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(374243/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmppmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmpmmmppmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+  · exact excluded_rmpmmmppmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+
+private theorem excluded_rmpmmmpppmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((138539/1000000),(699353/1000000)), ((53977/500000),(201211/500000)), ((467273/1000000),(881577/1000000)), ((151899/250000),(907/1000)), ((53977/500000),(156541/200000)), ((151899/250000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((424491/1000000),(170477/200000)), ((146909/1000000),(140433/250000)), ((100477/500000),(145587/200000)), ((360191/1000000),(111039/125000)), ((806377/1000000),(1)), ((60103/500000),(148559/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpppmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpppmmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmpppmmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmpppmmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmpppmmmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmpppmmmStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpmmmpppmmmStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpmmmpppmmmStage2.Signs.signs_hold S hc ht2
+  exact RmpmmmpppmmmStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpmmmpppmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((138539/1000000),(699353/1000000)), ((53977/500000),(201211/500000)), ((467273/1000000),(881577/1000000)), ((151899/250000),(907/1000)), ((53977/500000),(156541/200000)), ((151899/250000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((424491/1000000),(170477/200000)), ((146909/1000000),(140433/250000)), ((100477/500000),(145587/200000)), ((360191/1000000),(111039/125000)), ((806377/1000000),(1)), ((60103/500000),(148559/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpppmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpppmmpStage0.Signs.signs_hold S hc ht0
+  exact RmpmmmpppmmpStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmmpppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(699413/1000000)), ((21139/200000),(201211/500000)), ((464403/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(792809/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((52501/125000),(881851/1000000)), ((119863/1000000),(652827/1000000)), ((39739/200000),(148247/200000)), ((77367/250000),(444261/500000)), ((71/100),(1)), ((119863/1000000),(366681/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpppmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmpppmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmpppmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmpppmmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmpppmmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpmmmpppmmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hBQS hHRS
+  · exact excluded_rmpmmmpppmmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hBQS hHRS
+
+private theorem excluded_rmpmmmpppmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((26099/200000),(699379/1000000)), ((106957/1000000),(201211/500000)), ((123107/250000),(204899/250000)), ((60691/100000),(907/1000)), ((21391/200000),(362107/500000)), ((60691/100000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((108891/250000),(204899/250000)), ((26099/200000),(584281/1000000)), ((49987/250000),(69541/100000)), ((318753/1000000),(177681/200000)), ((101757/125000),(1)), ((78301/200000),(28951/40000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpppmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpppmpmStage0.Signs.signs_hold S hc ht0
+  exact RmpmmmpppmpmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmmpppmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((26099/200000),(699379/1000000)), ((106957/1000000),(201211/500000)), ((123107/250000),(204899/250000)), ((60691/100000),(907/1000)), ((21391/200000),(362107/500000)), ((60691/100000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((108891/250000),(204899/250000)), ((26099/200000),(584281/1000000)), ((49987/250000),(69541/100000)), ((318753/1000000),(177681/200000)), ((101757/125000),(1)), ((78301/200000),(28951/40000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpppmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpppmppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmpppmppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmpppmppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmpppmppStage1.Signs.signs_hold S hc ht1
+  exact RmpmmmpppmppStage1.Weights.excluded S hb0 hs1
+
+private theorem excluded_rmpmmmpppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(699413/1000000)), ((21139/200000),(201211/500000)), ((464403/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(792809/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((52501/125000),(881851/1000000)), ((119863/1000000),(652827/1000000)), ((39739/200000),(148247/200000)), ((77367/250000),(444261/500000)), ((71/100),(1)), ((119863/1000000),(366681/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpppmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmpppmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false, Bracket.fact (1,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmpppmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmpppmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmpppmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpmmmpppmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hBQS hHRS
+  · exact excluded_rmpmmmpppmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hBQS hHRS
+
+private theorem excluded_rmpmmmpppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(33041/40000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(881851/1000000)), ((119863/1000000),(661531/1000000)), ((21133/200000),(773427/1000000)), ((264237/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(374243/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmpppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmpppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmpppmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmpppmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,7,9) (by decide) (by decide) (by decide) (by decide) with hBQS | hBQS
+  · exact excluded_rmpmmmpppmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hBQS
+  · exact excluded_rmpmmmpppmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hBQS
+
+private theorem excluded_rmpmmmppppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((2917/15625),(721/1000)), ((114347/1000000),(201211/500000)), ((210977/500000),(881577/1000000)), ((305987/500000),(907/1000)), ((292477/1000000),(812067/1000000)), ((305987/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((27563/62500),(853609/1000000)), ((149707/1000000),(571109/1000000)), ((114347/1000000),(135323/200000)), ((41873/125000),(896367/1000000)), ((71/100),(1)), ((121213/1000000),(591983/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppppmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppppmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppppmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppppmmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmppppmmStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpmmmppppmmStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpmmmppppmmStage2.Signs.signs_hold S hc ht2
+  exact RmpmmmppppmmStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpmmmppppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((2917/15625),(721/1000)), ((114347/1000000),(201211/500000)), ((210977/500000),(881577/1000000)), ((305987/500000),(907/1000)), ((292477/1000000),(812067/1000000)), ((305987/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((27563/62500),(853609/1000000)), ((149707/1000000),(571109/1000000)), ((114347/1000000),(135323/200000)), ((41873/125000),(896367/1000000)), ((71/100),(1)), ((121213/1000000),(591983/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppppmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppppmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppppmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppppmpStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmpmmmppppmpStage1.excluded S hb0 hs1
+
+private theorem excluded_rmpmmmppppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((282637/1000000),(33041/40000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((52711/125000),(881851/1000000)), ((119863/1000000),(129503/200000)), ((21133/200000),(172367/250000)), ((264237/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(186547/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppppmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmppppmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpmmmppppmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hBQS hHRS
+  · exact excluded_rmpmmmppppmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hBQS hHRS
+
+private theorem excluded_rmpmmmpppppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((26099/200000),(721/1000)), ((106957/1000000),(201211/500000)), ((246217/500000),(204899/250000)), ((60691/100000),(907/1000)), ((300243/1000000),(183823/250000)), ((60691/100000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((9477/20000),(204899/250000)), ((26099/200000),(290277/500000)), ((21391/200000),(24321/40000)), ((274449/1000000),(448527/500000)), ((814051/1000000),(1)), ((78301/200000),(361889/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpppppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpppppmStage0.Signs.signs_hold S hc ht0
+  exact RmpmmmpppppmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmmpppppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((26099/200000),(721/1000)), ((106957/1000000),(201211/500000)), ((246217/500000),(204899/250000)), ((60691/100000),(907/1000)), ((300243/1000000),(183823/250000)), ((60691/100000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((9477/20000),(204899/250000)), ((26099/200000),(290277/500000)), ((21391/200000),(24321/40000)), ((274449/1000000),(448527/500000)), ((814051/1000000),(1)), ((78301/200000),(361889/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppppppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppppppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppppppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppppppStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmppppppStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpmmmppppppStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpmmmppppppStage2.Signs.signs_hold S hc ht2
+  exact RmpmmmppppppStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpmmmppppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((282637/1000000),(33041/40000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((52711/125000),(881851/1000000)), ((119863/1000000),(129503/200000)), ((21133/200000),(172367/250000)), ((264237/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(186547/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpppppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmpppppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmpppppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmpppppStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmpppppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpmmmpppppm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hBQS hHRS
+  · exact excluded_rmpmmmpppppp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hBQS hHRS
+
+private theorem excluded_rmpmmmpppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(33041/40000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(881851/1000000)), ((119863/1000000),(661531/1000000)), ((21133/200000),(773427/1000000)), ((264237/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(374243/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmppppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmppppStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmppppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,7,9) (by decide) (by decide) (by decide) (by decide) with hBQS | hBQS
+  · exact excluded_rmpmmmppppm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hBQS
+  · exact excluded_rmpmmmppppp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hBQS
+
+private theorem excluded_rmpmmmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(87531/100000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(881851/1000000)), ((119863/1000000),(683183/1000000)), ((21133/200000),(393461/500000)), ((264237/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(374243/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmpppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmpppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmpppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmpppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmpppStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmpppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmpmmmpppm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+  · exact excluded_rmpmmmpppp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+
+private theorem excluded_rmpmmmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(87531/100000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(881851/1000000)), ((119863/1000000),(683183/1000000)), ((21133/200000),(33239/40000)), ((264237/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(374243/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmppStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmpmmmppm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS
+  · exact excluded_rmpmmmppp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS
+
+private theorem excluded_rmpmmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((21139/200000),(87531/100000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(881851/1000000)), ((119863/1000000),(683183/1000000)), ((21133/200000),(33239/40000)), ((264237/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(374243/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true)) : False := by
+  rcases sign_cases S (3,5,8) (by decide) (by decide) (by decide) (by decide) with hEHR | hEHR
+  · exact excluded_rmpmmmpm S hc hb hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR
+  · exact excluded_rmpmmmpp S hc hb hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR
+
+private theorem excluded_rmpmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmmmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (2,4,8) (by decide) (by decide) (by decide) (by decide) with hCFR | hCFR
+  · exact excluded_rmpmmmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR
+  · exact excluded_rmpmmmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR
+
+private theorem excluded_rmpmmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(117717/200000)), ((21133/200000),(602577/1000000)), ((264237/1000000),(55223/62500)), ((365581/500000),(1)), ((119863/1000000),(689673/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmpmStage0.Signs.signs_hold S hc hb ht0
+  exact RmpmmpmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((101381/250000),(788577/1000000)), ((100047/500000),(117717/200000)), ((139/1250),(590479/1000000)), ((21503/50000),(865749/1000000)), ((731501/1000000),(1)), ((119863/1000000),(426107/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmppmmStage0.Signs.signs_hold S hc hb ht0
+  exact RmpmmppmmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((101381/250000),(788577/1000000)), ((100047/500000),(117717/200000)), ((139/1250),(590479/1000000)), ((21503/50000),(865749/1000000)), ((731501/1000000),(1)), ((119863/1000000),(426107/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmppmpStage0.Signs.signs_hold S hc hb ht0
+  exact RmpmmppmpStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(117717/200000)), ((21133/200000),(602577/1000000)), ((264237/1000000),(55223/62500)), ((365581/500000),(1)), ((119863/1000000),(689673/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmppmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpmmppmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmpmmppmm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFR
+  · exact excluded_rmpmmppmp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFR
+
+private theorem excluded_rmpmmpppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(117717/200000)), ((21133/200000),(588147/1000000)), ((302423/1000000),(862161/1000000)), ((365581/500000),(1)), ((119863/1000000),(344117/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmpppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmpppmStage0.Signs.signs_hold S hc hb ht0
+  exact RmpmmpppmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmppppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((180661/1000000),(721/1000)), ((113503/1000000),(201211/500000)), ((574777/1000000),(881577/1000000)), ((611399/1000000),(907/1000)), ((574777/1000000),(881577/1000000)), ((611399/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((334383/1000000),(788577/1000000)), ((60541/500000),(575311/1000000)), ((113503/1000000),(568169/1000000)), ((67401/200000),(208749/250000)), ((367029/500000),(1)), ((60541/500000),(140857/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmppppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmppppmmStage0.Signs.signs_hold S hc hb ht0
+  exact RmpmmppppmmStage0.Coordinates.excluded S hb hs0
+
+private theorem excluded_rmpmmppppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((180661/1000000),(721/1000)), ((113503/1000000),(201211/500000)), ((574777/1000000),(881577/1000000)), ((611399/1000000),(907/1000)), ((574777/1000000),(881577/1000000)), ((611399/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((334383/1000000),(788577/1000000)), ((60541/500000),(575311/1000000)), ((113503/1000000),(568169/1000000)), ((67401/200000),(208749/250000)), ((367029/500000),(1)), ((60541/500000),(140857/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFR, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmppppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmppppmpStage0.Signs.signs_hold S hc hb ht0
+  exact RmpmmppppmpStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmppppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(117717/200000)), ((21133/200000),(568803/1000000)), ((156123/500000),(417923/500000)), ((365581/500000),(1)), ((119863/1000000),(663527/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmppppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmppppmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpmmppppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmppppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmppppmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpmmppppmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpmmppppmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFR hBQS hHRS
+  · exact excluded_rmpmmppppmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFR hBQS hHRS
+
+private theorem excluded_rmpmmppppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(117717/200000)), ((21133/200000),(568803/1000000)), ((156123/500000),(417923/500000)), ((365581/500000),(1)), ((119863/1000000),(663527/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (1,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFR, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmpppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmpppppStage0.Signs.signs_hold S hc hb ht0
+  exact RmpmmpppppStage0.excluded S hb hs0
+
+private theorem excluded_rmpmmpppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(117717/200000)), ((21133/200000),(588147/1000000)), ((302423/1000000),(862161/1000000)), ((365581/500000),(1)), ((119863/1000000),(344117/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmppppStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpmmppppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmppppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmppppStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpmmppppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,7,9) (by decide) (by decide) (by decide) (by decide) with hBQS | hBQS
+  · exact excluded_rmpmmppppm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFR hBQS
+  · exact excluded_rmpmmppppp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFR hBQS
+
+private theorem excluded_rmpmmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(117717/200000)), ((21133/200000),(602577/1000000)), ((264237/1000000),(55223/62500)), ((365581/500000),(1)), ((119863/1000000),(689673/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmpppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmpppStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpmmpppStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmpmmpppm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFR
+  · exact excluded_rmpmmpppp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFR
+
+private theorem excluded_rmpmmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7689/10000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(117717/200000)), ((21133/200000),(602577/1000000)), ((264237/1000000),(55223/62500)), ((365581/500000),(1)), ((119863/1000000),(689673/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true)) : False := by
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmpmmppm S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+  · exact excluded_rmpmmppp S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+
+private theorem excluded_rmpmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmmpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpmmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (3,5,8) (by decide) (by decide) (by decide) (by decide) with hEHR | hEHR
+  · exact excluded_rmpmmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR
+  · exact excluded_rmpmmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR
+
+private theorem excluded_rmpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false)) : False := by
+  rcases sign_cases S (2,4,7) (by decide) (by decide) (by decide) (by decide) with hCFQ | hCFQ
+  · exact excluded_rmpmmm S hc hb hAEQ hAER hAFR hBEQ hCFQ
+  · exact excluded_rmpmmp S hc hb hAEQ hAER hAFR hBEQ hCFQ
+
+private theorem excluded_rmpmpmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((249829/1000000),(907/1000)), ((119863/1000000),(807987/1000000)), ((21133/200000),(907/1000)), ((4883/20000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) false, Bracket.fact (3,5,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmmmStage0.Signs.signs_hold S hc ht0
+  exact RmpmpmmmStage0.Coordinates.excluded S hb hs0
+
+private theorem excluded_rmpmpmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((249829/1000000),(907/1000)), ((119863/1000000),(807987/1000000)), ((21133/200000),(907/1000)), ((4883/20000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) false, Bracket.fact (3,5,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmmpStage0.Signs.signs_hold S hc ht0
+  exact RmpmpmmpStage0.excluded S hb hs0
+
+private theorem excluded_rmpmpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((249829/1000000),(907/1000)), ((119863/1000000),(807987/1000000)), ((21133/200000),(907/1000)), ((4883/20000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) false)) : False := by
+  rcases sign_cases S (3,5,8) (by decide) (by decide) (by decide) (by decide) with hEHR | hEHR
+  · exact excluded_rmpmpmmm S hc hb hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR
+  · exact excluded_rmpmpmmp S hc hb hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR
+
+private theorem excluded_rmpmpmpmmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(13861/25000)), ((21139/200000),(122539/250000)), ((124279/250000),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(285841/500000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((88119/200000),(907/1000)), ((2919/15625),(375767/500000)), ((39739/200000),(630859/1000000)), ((101793/200000),(907/1000)), ((159939/200000),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmpmmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmpmmmmStage0.Signs.signs_hold S hc hb ht0
+  exact RmpmpmpmmmmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmpmpmmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(13861/25000)), ((21139/200000),(122539/250000)), ((124279/250000),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(285841/500000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((88119/200000),(907/1000)), ((2919/15625),(375767/500000)), ((39739/200000),(630859/1000000)), ((101793/200000),(907/1000)), ((159939/200000),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmpmmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmpmmmpStage0.Signs.signs_hold S hc hb ht0
+  exact RmpmpmpmmmpStage0.excluded S hb hs0
+
+private theorem excluded_rmpmpmpmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((249829/1000000),(907/1000)), ((3761/31250),(807987/1000000)), ((21133/200000),(788577/1000000)), ((101793/200000),(907/1000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmpmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmpmmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmpmmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmpmpmmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmpmpmmmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpmpmpmmmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rmpmpmpmmmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS
+  · exact excluded_rmpmpmpmmmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS
+
+private theorem excluded_rmpmpmpmmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((249829/1000000),(907/1000)), ((121491/1000000),(807987/1000000)), ((21133/200000),(95181/125000)), ((101793/200000),(907/1000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmpmmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmpmmpmStage0.Signs.signs_hold S hc ht0
+  exact RmpmpmpmmpmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmpmpmmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((249829/1000000),(907/1000)), ((121491/1000000),(807987/1000000)), ((21133/200000),(95181/125000)), ((101793/200000),(907/1000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmpmmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmpmmppStage0.Signs.signs_hold S hc ht0
+  exact RmpmpmpmmppStage0.excluded S hb hs0
+
+private theorem excluded_rmpmpmpmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((249829/1000000),(907/1000)), ((3761/31250),(807987/1000000)), ((21133/200000),(788577/1000000)), ((101793/200000),(907/1000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmpmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmpmmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmpmmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmpmpmmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmpmpmmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmpmpmmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rmpmpmpmmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS
+  · exact excluded_rmpmpmpmmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS
+
+private theorem excluded_rmpmpmpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((249829/1000000),(907/1000)), ((119863/1000000),(807987/1000000)), ((21133/200000),(788577/1000000)), ((101793/200000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmpmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmpmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmpmpmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmpmpmmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmpmpmmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmpmpmpmmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+  · exact excluded_rmpmpmpmmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+
+private theorem excluded_rmpmpmpmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((32/125),(907/1000)), ((119863/1000000),(196203/250000)), ((21133/200000),(788577/1000000)), ((101793/200000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmpmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmpmpmStage0.Signs.signs_hold S hc ht0
+  exact RmpmpmpmpmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmpmpmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((32/125),(907/1000)), ((119863/1000000),(196203/250000)), ((21133/200000),(788577/1000000)), ((101793/200000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmpmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmpmppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmpmppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmpmpmppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmpmpmppStage1.Signs.signs_hold S hc ht1
+  exact RmpmpmpmppStage1.Weights.excluded S hb0 hs1
+
+private theorem excluded_rmpmpmpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((249829/1000000),(907/1000)), ((119863/1000000),(807987/1000000)), ((21133/200000),(788577/1000000)), ((101793/200000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmpmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmpmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmpmpmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmpmpmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmpmpmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmpmpmpmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+  · exact excluded_rmpmpmpmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+
+private theorem excluded_rmpmpmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((249829/1000000),(907/1000)), ((119863/1000000),(807987/1000000)), ((21133/200000),(907/1000)), ((4883/20000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmpmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmpmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmpmpmpmm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS
+  · exact excluded_rmpmpmpmp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS
+
+private theorem excluded_rmpmpmppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((28043/100000),(907/1000)), ((120139/1000000),(138613/200000)), ((21133/200000),(788577/1000000)), ((398863/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmppmmStage0.Signs.signs_hold S hc ht0
+  exact RmpmpmppmmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmpmppmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((229817/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((56281/200000),(907/1000)), ((120309/1000000),(689413/1000000)), ((21133/200000),(758581/1000000)), ((402099/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmppmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmppmpmStage0.Signs.signs_hold S hc ht0
+  exact RmpmpmppmpmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmpmppmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(682417/1000000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((460309/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((17589/62500),(907/1000)), ((121541/1000000),(344671/500000)), ((21133/200000),(758581/1000000)), ((201059/500000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmppmppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmppmppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmppmppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmpmppmppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmpmppmppmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmpmppmppmStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpmpmppmppmStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpmpmppmppmStage2.Signs.signs_hold S hc ht2
+  exact RmpmpmppmppmStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpmpmppmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(682417/1000000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((460309/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((17589/62500),(907/1000)), ((121541/1000000),(344671/500000)), ((21133/200000),(758581/1000000)), ((201059/500000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmppmpppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmppmpppStage0.Signs.signs_hold S hc ht0
+  exact RmpmpmppmpppStage0.excluded S hb hs0
+
+private theorem excluded_rmpmpmppmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((229817/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((56281/200000),(907/1000)), ((120309/1000000),(689413/1000000)), ((21133/200000),(758581/1000000)), ((402099/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmppmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmppmppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmppmppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmpmppmppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmpmppmppStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmpmppmppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpmpmppmppm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS hHRS
+  · exact excluded_rmpmpmppmppp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS hHRS
+
+private theorem excluded_rmpmpmppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((28043/100000),(907/1000)), ((120139/1000000),(138613/200000)), ((21133/200000),(788577/1000000)), ((398863/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmppmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmppmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmpmppmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmpmppmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmpmppmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rmpmpmppmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS
+  · exact excluded_rmpmpmppmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHQS
+
+private theorem excluded_rmpmpmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((27991/100000),(907/1000)), ((119863/1000000),(694969/1000000)), ((21133/200000),(788577/1000000)), ((4883/20000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmpmppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmpmppmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmpmppmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmpmpmppmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+  · exact excluded_rmpmpmppmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+
+private theorem excluded_rmpmpmpppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((143963/500000),(907/1000)), ((119863/1000000),(664909/1000000)), ((21133/200000),(788577/1000000)), ((4883/20000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmpppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmpppmStage0.Signs.signs_hold S hc ht0
+  exact RmpmpmpppmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmpmppppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((23551/50000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((72219/250000),(907/1000)), ((119863/1000000),(661359/1000000)), ((21133/200000),(758581/1000000)), ((4883/20000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmppppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmppppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmppppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmpmppppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmpmppppmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmpmppppmStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHRS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpmpmppppmStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpmpmppppmStage2.Signs.signs_hold S hc ht2
+  exact RmpmpmppppmStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpmpmppppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((23551/50000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((72219/250000),(907/1000)), ((119863/1000000),(661359/1000000)), ((21133/200000),(758581/1000000)), ((4883/20000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmpppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmpppppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmpppppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmpmpppppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmpmpppppStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmpmpppppStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, hHRS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpmpmpppppStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpmpmpppppStage2.Signs.signs_hold S hc ht2
+  exact RmpmpmpppppStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpmpmpppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((143963/500000),(907/1000)), ((119863/1000000),(664909/1000000)), ((21133/200000),(788577/1000000)), ((4883/20000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmppppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmppppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, hBFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmpmppppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmpmppppStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmpmppppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpmpmppppm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHRS
+  · exact excluded_rmpmpmppppp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR hHRS
+
+private theorem excluded_rmpmpmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((27991/100000),(907/1000)), ((119863/1000000),(694969/1000000)), ((21133/200000),(788577/1000000)), ((4883/20000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmpppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmpppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmpppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmpmpppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmpmpppStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmpmpppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmpmpmpppm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+  · exact excluded_rmpmpmpppp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS hBFR
+
+private theorem excluded_rmpmpmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((249829/1000000),(907/1000)), ((119863/1000000),(807987/1000000)), ((21133/200000),(907/1000)), ((4883/20000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hCFR, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmppStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmpmpmppm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS
+  · exact excluded_rmpmpmppp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR hAQS
+
+private theorem excluded_rmpmpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((249829/1000000),(907/1000)), ((119863/1000000),(807987/1000000)), ((21133/200000),(907/1000)), ((4883/20000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true)) : False := by
+  rcases sign_cases S (3,5,8) (by decide) (by decide) (by decide) (by decide) with hEHR | hEHR
+  · exact excluded_rmpmpmpm S hc hb hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR
+  · exact excluded_rmpmpmpp S hc hb hAEQ hAER hAFR hBEQ hCFQ hCFR hEHR
+
+private theorem excluded_rmpmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmpmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmpmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (2,4,8) (by decide) (by decide) (by decide) (by decide) with hCFR | hCFR
+  · exact excluded_rmpmpmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR
+  · exact excluded_rmpmpmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hCFR
+
+private theorem excluded_rmpmppmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((226591/500000),(881577/1000000)), ((83193/200000),(907/1000)), ((226591/500000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((198337/1000000),(788577/1000000)), ((170891/1000000),(187473/250000)), ((21133/200000),(118871/200000)), ((101793/200000),(907/1000)), ((71/100),(1)), ((119863/1000000),(257763/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmppmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmppmmmStage0.Signs.signs_hold S hc ht0
+  exact RmpmppmmmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmppmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((226591/500000),(881577/1000000)), ((83193/200000),(907/1000)), ((226591/500000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((198337/1000000),(788577/1000000)), ((170891/1000000),(187473/250000)), ((21133/200000),(118871/200000)), ((101793/200000),(907/1000)), ((71/100),(1)), ((119863/1000000),(257763/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmppmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmppmmpStage0.Signs.signs_hold S hc ht0
+  exact RmpmppmmpStage0.excluded S hb hs0
+
+private theorem excluded_rmpmppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((53829/125000),(881577/1000000)), ((83193/200000),(907/1000)), ((53829/125000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(788577/1000000)), ((119863/1000000),(800329/1000000)), ((21133/200000),(602577/1000000)), ((4883/20000),(907/1000)), ((71/100),(1)), ((119863/1000000),(45073/62500))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmppmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmppmmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (1,4,7) (by decide) (by decide) (by decide) (by decide) with hBFQ | hBFQ
+  · exact excluded_rmpmppmmm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ
+  · exact excluded_rmpmppmmp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ
+
+private theorem excluded_rmpmppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((53829/125000),(881577/1000000)), ((83193/200000),(907/1000)), ((53829/125000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(788577/1000000)), ((119863/1000000),(800329/1000000)), ((21133/200000),(602577/1000000)), ((4883/20000),(907/1000)), ((71/100),(1)), ((119863/1000000),(45073/62500))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmppmpStage0.Signs.signs_hold S hc ht0
+  exact RmpmppmpStage0.excluded S hb hs0
+
+private theorem excluded_rmpmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((53829/125000),(881577/1000000)), ((83193/200000),(907/1000)), ((53829/125000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(788577/1000000)), ((119863/1000000),(800329/1000000)), ((21133/200000),(602577/1000000)), ((4883/20000),(907/1000)), ((71/100),(1)), ((119863/1000000),(45073/62500))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false)) : False := by
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmpmppmm S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+  · exact excluded_rmpmppmp S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+
+private theorem excluded_rmpmpppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((53829/125000),(881577/1000000)), ((83193/200000),(907/1000)), ((53829/125000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((69101/500000),(788577/1000000)), ((184319/1000000),(177037/250000)), ((21133/200000),(602577/1000000)), ((99879/250000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(110421/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpppmmStage0.Signs.signs_hold S hc ht0
+  exact RmpmpppmmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmpppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((53829/125000),(881577/1000000)), ((83193/200000),(907/1000)), ((53829/125000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((69101/500000),(788577/1000000)), ((184319/1000000),(177037/250000)), ((21133/200000),(602577/1000000)), ((99879/250000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(110421/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpppmpStage0.Signs.signs_hold S hc ht0
+  exact RmpmpppmpStage0.excluded S hb hs0
+
+private theorem excluded_rmpmpppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((53829/125000),(881577/1000000)), ((83193/200000),(907/1000)), ((53829/125000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(788577/1000000)), ((119863/1000000),(800329/1000000)), ((21133/200000),(602577/1000000)), ((4883/20000),(907/1000)), ((71/100),(1)), ((119863/1000000),(45073/62500))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmpppmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (1,4,7) (by decide) (by decide) (by decide) (by decide) with hBFQ | hBFQ
+  · exact excluded_rmpmpppmm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ
+  · exact excluded_rmpmpppmp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ
+
+private theorem excluded_rmpmppppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((216189/500000),(881577/1000000)), ((83193/200000),(907/1000)), ((216189/500000),(881577/1000000)), ((208791/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((145063/500000),(788577/1000000)), ((119863/1000000),(121769/200000)), ((21133/200000),(116067/200000)), ((8063/25000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(163743/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) false, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmppppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmppppmmStage0.Signs.signs_hold S hc ht0
+  exact RmpmppppmmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmppppmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((54087/125000),(881577/1000000)), ((83193/200000),(907/1000)), ((54087/125000),(881577/1000000)), ((417877/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((290493/1000000),(788577/1000000)), ((119863/1000000),(304341/500000)), ((21133/200000),(145027/250000)), ((323531/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(654497/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) false, Bracket.fact (1,4,8) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hBFR, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmppppmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmppppmpmStage0.Signs.signs_hold S hc ht0
+  exact RmpmppppmpmStage0.excluded S hb hs0
+
+private theorem excluded_rmpmppppmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((54087/125000),(881577/1000000)), ((83193/200000),(907/1000)), ((54087/125000),(881577/1000000)), ((417877/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((290493/1000000),(788577/1000000)), ((119863/1000000),(304341/500000)), ((21133/200000),(145027/250000)), ((323531/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(654497/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) false, Bracket.fact (1,4,8) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hBFR, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmppppmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmppppmppStage0.Signs.signs_hold S hc ht0
+  exact RmpmppppmppStage0.excluded S hb hs0
+
+private theorem excluded_rmpmppppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((216189/500000),(881577/1000000)), ((83193/200000),(907/1000)), ((216189/500000),(881577/1000000)), ((208791/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((145063/500000),(788577/1000000)), ((119863/1000000),(121769/200000)), ((21133/200000),(116067/200000)), ((8063/25000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(163743/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) false, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmppppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmppppmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmppppmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) false, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hBFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmppppmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmppppmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmppppmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpmppppmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hBFR hHRS
+  · exact excluded_rmpmppppmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hBFR hHRS
+
+private theorem excluded_rmpmppppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((53829/125000),(881577/1000000)), ((83193/200000),(907/1000)), ((53829/125000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((151097/1000000),(788577/1000000)), ((119863/1000000),(311633/500000)), ((21133/200000),(73241/125000)), ((271899/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(172417/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmppppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmppppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmppppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmppppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmppppmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmppppmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rmpmppppmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hBFR
+  · exact excluded_rmpmppppmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hBFR
+
+private theorem excluded_rmpmppppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(721/1000)), ((21139/200000),(589857/1000000)), ((53829/125000),(881577/1000000)), ((83193/200000),(907/1000)), ((53829/125000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((151097/1000000),(788577/1000000)), ((119863/1000000),(311633/500000)), ((21133/200000),(73241/125000)), ((271899/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(172417/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmpppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmpppppStage0.Signs.signs_hold S hc ht0
+  exact RmpmpppppStage0.excluded S hb hs0
+
+private theorem excluded_rmpmpppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((53829/125000),(881577/1000000)), ((83193/200000),(907/1000)), ((53829/125000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(788577/1000000)), ((119863/1000000),(800329/1000000)), ((21133/200000),(602577/1000000)), ((4883/20000),(907/1000)), ((71/100),(1)), ((119863/1000000),(45073/62500))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmppppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmppppStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (1,4,7) (by decide) (by decide) (by decide) (by decide) with hBFQ | hBFQ
+  · exact excluded_rmpmppppm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ
+  · exact excluded_rmpmppppp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ
+
+private theorem excluded_rmpmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((53829/125000),(881577/1000000)), ((83193/200000),(907/1000)), ((53829/125000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(788577/1000000)), ((119863/1000000),(800329/1000000)), ((21133/200000),(602577/1000000)), ((4883/20000),(907/1000)), ((71/100),(1)), ((119863/1000000),(45073/62500))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true)) : False := by
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmpmpppm S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+  · exact excluded_rmpmpppp S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+
+private theorem excluded_rmpmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpmppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpmppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpmppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpmppStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpmppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (3,5,8) (by decide) (by decide) (by decide) (by decide) with hEHR | hEHR
+  · exact excluded_rmpmppm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR
+  · exact excluded_rmpmppp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR
+
+private theorem excluded_rmpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true)) : False := by
+  rcases sign_cases S (2,4,7) (by decide) (by decide) (by decide) (by decide) with hCFQ | hCFQ
+  · exact excluded_rmpmpm S hc hb hAEQ hAER hAFR hBEQ hCFQ
+  · exact excluded_rmpmpp S hc hb hAEQ hAER hAFR hBEQ hCFQ
+
+private theorem excluded_rmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false)) : False := by
+  rcases sign_cases S (1,3,7) (by decide) (by decide) (by decide) (by decide) with hBEQ | hBEQ
+  · exact excluded_rmpmm S hc hb hAEQ hAER hAFR hBEQ
+  · exact excluded_rmpmp S hc hb hAEQ hAER hAFR hBEQ
+
+private theorem excluded_rmppmmmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((124351/1000000),(454817/1000000)), ((53103/500000),(131951/500000)), ((552639/1000000),(850241/1000000)), ((75801/125000),(2301/3125)), ((468293/1000000),(746013/1000000)), ((334767/500000),(492007/500000)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((151101/250000),(41297/50000)), ((115689/500000),(488877/1000000)), ((258161/1000000),(667/1250)), ((91083/125000),(437669/500000)), ((101407/125000),(1)), ((31109/250000),(433281/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmmmmStage0.Signs.signs_hold S hc ht0
+  exact RmppmmmmmStage0.excluded S hb hs0
+
+private theorem excluded_rmppmmmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((124351/1000000),(454817/1000000)), ((53103/500000),(131951/500000)), ((552639/1000000),(850241/1000000)), ((75801/125000),(2301/3125)), ((468293/1000000),(746013/1000000)), ((334767/500000),(492007/500000)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((151101/250000),(41297/50000)), ((115689/500000),(488877/1000000)), ((258161/1000000),(667/1250)), ((91083/125000),(437669/500000)), ((101407/125000),(1)), ((31109/250000),(433281/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmmmpStage0.Signs.signs_hold S hc ht0
+  exact RmppmmmmpStage0.excluded S hb hs0
+
+private theorem excluded_rmppmmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(85193/125000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((158663/500000),(175403/200000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((110183/250000),(881851/1000000)), ((119863/1000000),(683183/1000000)), ((21199/200000),(16967/25000)), ((83069/250000),(907/1000)), ((71/100),(1)), ((119863/1000000),(92589/125000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmmmmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rmppmmmmm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS
+  · exact excluded_rmppmmmmp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS
+
+private theorem excluded_rmppmmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(85193/125000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((158663/500000),(175403/200000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((110183/250000),(881851/1000000)), ((119863/1000000),(683183/1000000)), ((21199/200000),(16967/25000)), ((83069/250000),(907/1000)), ((71/100),(1)), ((119863/1000000),(92589/125000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmmpStage0.Signs.signs_hold S hc ht0
+  exact RmppmmmpStage0.excluded S hb hs0
+
+private theorem excluded_rmppmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(85193/125000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((158663/500000),(175403/200000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((110183/250000),(881851/1000000)), ((119863/1000000),(683183/1000000)), ((21199/200000),(16967/25000)), ((83069/250000),(907/1000)), ((71/100),(1)), ((119863/1000000),(92589/125000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false)) : False := by
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmppmmmm S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+  · exact excluded_rmppmmmp S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+
+private theorem excluded_rmppmmpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(128251/200000)), ((21139/200000),(201211/500000)), ((440777/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((163363/500000),(429087/500000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((459793/1000000),(881851/1000000)), ((151981/1000000),(40543/62500)), ((28849/250000),(651367/1000000)), ((455683/1000000),(896269/1000000)), ((71/100),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmmStage0.Signs.signs_hold S hc ht0
+  exact RmppmmpmmStage0.excluded S hb hs0
+
+private theorem excluded_rmppmmpmpmLLm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(95119/200000)), ((21139/200000),(201211/500000)), ((135501/250000),(881577/1000000)), ((606061/1000000),(907/1000)), ((171661/500000),(1165687/2000000)), ((161067/250000),(1)), ((21133/200000),(323581/500000)), ((119863/1000000),(8759/15625)), ((514501/1000000),(858231/1000000)), ((47813/250000),(121297/200000)), ((131993/1000000),(185757/500000)), ((627501/1000000),(420219/500000)), ((186659/250000),(1)), ((119863/1000000),(550629/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmllmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmllmStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmmpmpmllmStage0.Coordinates.excluded S hb hs0
+
+private theorem excluded_rmppmmpmpmLLpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((120109/1000000),(53277/125000)), ((21139/200000),(20901/125000)), ((135501/250000),(218387/250000)), ((606061/1000000),(907/1000)), ((444731/1000000),(1165687/2000000)), ((54389/62500),(1)), ((131607/500000),(592799/1000000)), ((190303/1000000),(523873/1000000)), ((58313/100000),(845361/1000000)), ((213109/1000000),(21331/40000)), ((216451/1000000),(74291/200000)), ((49431/62500),(420219/500000)), ((947283/1000000),(1)), ((120109/1000000),(4067/10000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmllpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmllpmmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmmpmpmllpmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpmpmllpmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpmpmllpmmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmmpmpmllpmmStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmppmmpmpmllpmmStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmppmmpmpmllpmmStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmppmmpmpmllpmmStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmppmmpmpmLLpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((120109/1000000),(53277/125000)), ((21139/200000),(20901/125000)), ((135501/250000),(218387/250000)), ((606061/1000000),(907/1000)), ((444731/1000000),(1165687/2000000)), ((54389/62500),(1)), ((131607/500000),(592799/1000000)), ((190303/1000000),(523873/1000000)), ((58313/100000),(845361/1000000)), ((213109/1000000),(21331/40000)), ((216451/1000000),(74291/200000)), ((49431/62500),(420219/500000)), ((947283/1000000),(1)), ((120109/1000000),(4067/10000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmllpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmllpmpStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmmpmpmllpmpStage0.excluded S hb hs0
+
+private theorem excluded_rmppmmpmpmLLpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(118799/250000)), ((21139/200000),(201211/500000)), ((135501/250000),(881577/1000000)), ((606061/1000000),(907/1000)), ((171753/500000),(1165687/2000000)), ((644667/1000000),(1)), ((21133/200000),(323581/500000)), ((119863/1000000),(560531/1000000)), ((514651/1000000),(429103/500000)), ((47859/250000),(606293/1000000)), ((8261/62500),(185757/500000)), ((627749/1000000),(420219/500000)), ((746931/1000000),(1)), ((119863/1000000),(137507/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBHP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmllpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmllpmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmmpmpmllpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBHP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpmpmllpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpmpmllpmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmmpmpmllpmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,3,6) (by decide) (by decide) (by decide) (by decide) with hAEP | hAEP
+  · exact excluded_rmppmmpmpmLLpmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP hBHP hAEP
+  · exact excluded_rmppmmpmpmLLpmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP hBHP hAEP
+
+private theorem excluded_rmppmmpmpmLLpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(118799/250000)), ((21139/200000),(201211/500000)), ((135501/250000),(881577/1000000)), ((606061/1000000),(907/1000)), ((171753/500000),(1165687/2000000)), ((644667/1000000),(1)), ((21133/200000),(323581/500000)), ((119863/1000000),(560531/1000000)), ((514651/1000000),(429103/500000)), ((47859/250000),(606293/1000000)), ((8261/62500),(185757/500000)), ((627749/1000000),(420219/500000)), ((746931/1000000),(1)), ((119863/1000000),(137507/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBHP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmllppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmllppStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmmpmpmllppStage0.Coordinates.excluded S hb hs0
+
+private theorem excluded_rmppmmpmpmLLp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(95119/200000)), ((21139/200000),(201211/500000)), ((135501/250000),(881577/1000000)), ((606061/1000000),(907/1000)), ((171661/500000),(1165687/2000000)), ((161067/250000),(1)), ((21133/200000),(323581/500000)), ((119863/1000000),(8759/15625)), ((514501/1000000),(858231/1000000)), ((47813/250000),(121297/200000)), ((131993/1000000),(185757/500000)), ((627501/1000000),(420219/500000)), ((186659/250000),(1)), ((119863/1000000),(550629/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmllpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmllpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmmpmpmllpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpmpmllpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpmpmllpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmmpmpmllpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,5,6) (by decide) (by decide) (by decide) (by decide) with hBHP | hBHP
+  · exact excluded_rmppmmpmpmLLpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP hBHP
+  · exact excluded_rmppmmpmpmLLpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP hBHP
+
+private theorem excluded_rmppmmpmpmLL (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7482/15625)), ((21139/200000),(201211/500000)), ((440777/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((171661/500000),(1165687/2000000)), ((128203/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((472133/1000000),(435477/500000)), ((42367/250000),(158127/250000)), ((131993/1000000),(750337/2000000)), ((24831/50000),(13858/15625)), ((71/100),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmllStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmllStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmmpmpmllStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpmpmllStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpmpmllStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmmpmpmllStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,2,6) (by decide) (by decide) (by decide) (by decide) with hACP | hACP
+  · exact excluded_rmppmmpmpmLLm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP
+  · exact excluded_rmppmmpmpmLLp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP
+
+private theorem excluded_rmppmmpmpmLHm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((123269/1000000),(99643/250000)), ((4243/40000),(201211/500000)), ((582843/1000000),(860139/1000000)), ((606319/1000000),(907/1000)), ((1165687/2000000),(180283/250000)), ((724697/1000000),(1)), ((4243/40000),(307283/500000)), ((123331/1000000),(587453/1000000)), ((675843/1000000),(84393/100000)), ((3931/15625),(279883/500000)), ((242567/1000000),(750337/2000000)), ((334967/500000),(871037/1000000)), ((435319/500000),(1)), ((123331/1000000),(33343/62500))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmlhmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmlhmStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmmpmpmlhmStage0.excluded S hb hs0
+
+private theorem excluded_rmppmmpmpmLHpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((123711/1000000),(397529/1000000)), ((849/8000),(201211/500000)), ((582843/1000000),(428921/500000)), ((606353/1000000),(907/1000)), ((1165687/2000000),(143121/200000)), ((363091/500000),(1)), ((34307/250000),(15219/25000)), ((28377/200000),(583243/1000000)), ((675843/1000000),(842773/1000000)), ((256031/1000000),(558057/1000000)), ((6141/25000),(750337/2000000)), ((670331/1000000),(870041/1000000)), ((54439/62500),(1)), ((123711/1000000),(53101/100000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmlhpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmlhpmmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmmpmpmlhpmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpmpmlhpmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpmpmlhpmmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmmpmpmlhpmmStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmppmmpmpmlhpmmStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmppmmpmpmlhpmmStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmppmmpmpmlhpmmStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmppmmpmpmLHpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((123711/1000000),(397529/1000000)), ((849/8000),(201211/500000)), ((582843/1000000),(428921/500000)), ((606353/1000000),(907/1000)), ((1165687/2000000),(143121/200000)), ((363091/500000),(1)), ((34307/250000),(15219/25000)), ((28377/200000),(583243/1000000)), ((675843/1000000),(842773/1000000)), ((256031/1000000),(558057/1000000)), ((6141/25000),(750337/2000000)), ((670331/1000000),(870041/1000000)), ((54439/62500),(1)), ((123711/1000000),(53101/100000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmlhpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmlhpmpStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmmpmpmlhpmpStage0.Coordinates.excluded S hb hs0
+
+private theorem excluded_rmppmmpmpmLHpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((123711/1000000),(397587/1000000)), ((849/8000),(201211/500000)), ((582843/1000000),(857873/1000000)), ((606353/1000000),(907/1000)), ((1165687/2000000),(89459/125000)), ((181531/250000),(1)), ((849/8000),(304403/500000)), ((141843/1000000),(583303/1000000)), ((675843/1000000),(842789/1000000)), ((255983/1000000),(558081/1000000)), ((245611/1000000),(750337/2000000)), ((670307/1000000),(870053/1000000)), ((54439/62500),(1)), ((123711/1000000),(531047/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBHP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmlhpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmlhpmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmmpmpmlhpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBHP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpmpmlhpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpmpmlhpmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmmpmpmlhpmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,3,6) (by decide) (by decide) (by decide) (by decide) with hAEP | hAEP
+  · exact excluded_rmppmmpmpmLHpmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP hBHP hAEP
+  · exact excluded_rmppmmpmpmLHpmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP hBHP hAEP
+
+private theorem excluded_rmppmmpmpmLHpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((123711/1000000),(397587/1000000)), ((849/8000),(201211/500000)), ((582843/1000000),(857873/1000000)), ((606353/1000000),(907/1000)), ((1165687/2000000),(89459/125000)), ((181531/250000),(1)), ((849/8000),(304403/500000)), ((141843/1000000),(583303/1000000)), ((675843/1000000),(842789/1000000)), ((255983/1000000),(558081/1000000)), ((245611/1000000),(750337/2000000)), ((670307/1000000),(870053/1000000)), ((54439/62500),(1)), ((123711/1000000),(531047/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBHP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmlhppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmlhppStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmmpmpmlhppStage0.excluded S hb hs0
+
+private theorem excluded_rmppmmpmpmLHp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((123269/1000000),(99643/250000)), ((4243/40000),(201211/500000)), ((582843/1000000),(860139/1000000)), ((606319/1000000),(907/1000)), ((1165687/2000000),(180283/250000)), ((724697/1000000),(1)), ((4243/40000),(307283/500000)), ((123331/1000000),(587453/1000000)), ((675843/1000000),(84393/100000)), ((3931/15625),(279883/500000)), ((242567/1000000),(750337/2000000)), ((334967/500000),(871037/1000000)), ((435319/500000),(1)), ((123331/1000000),(33343/62500))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmlhpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmlhpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmmpmpmlhpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpmpmlhpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpmpmlhpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmmpmpmlhpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,5,6) (by decide) (by decide) (by decide) (by decide) with hBHP | hBHP
+  · exact excluded_rmppmmpmpmLHpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP hBHP
+  · exact excluded_rmppmmpmpmLHpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP hBHP
+
+private theorem excluded_rmppmmpmpmLH (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7482/15625)), ((21139/200000),(201211/500000)), ((440777/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((1165687/2000000),(164473/200000)), ((128203/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((472133/1000000),(435477/500000)), ((42367/250000),(158127/250000)), ((131993/1000000),(750337/2000000)), ((24831/50000),(13858/15625)), ((71/100),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmlhStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmlhStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmmpmpmlhStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpmpmlhStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpmpmlhStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmmpmpmlhStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,2,6) (by decide) (by decide) (by decide) (by decide) with hACP | hACP
+  · exact excluded_rmppmmpmpmLHm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP
+  · exact excluded_rmppmmpmpmLHp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP
+
+private theorem excluded_rmppmmpmpmL (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7482/15625)), ((21139/200000),(201211/500000)), ((440777/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((171661/500000),(164473/200000)), ((128203/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((472133/1000000),(34839/40000)), ((169457/1000000),(632531/1000000)), ((131993/1000000),(750337/2000000)), ((457831/1000000),(447367/500000)), ((71/100),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmlStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmlStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmmpmpmlStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpmpmlStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpmpmlStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppmmpmpmlStage1.Coordinates.refined S hb0 hs1
+  rcases le_total (phys 4) ((1165687/2000000) : ℝ) with hL | hH
+  · exact excluded_rmppmmpmpmLL S hc (hb1.restrict_upper 4 (1165687/2000000) (by decide +kernel) hL) hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+  · exact excluded_rmppmmpmpmLH S hc (hb1.restrict_lower 4 (1165687/2000000) (by decide +kernel) hH) hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+
+private theorem excluded_rmppmmpmpmHLm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((140459/1000000),(345503/1000000)), ((108197/1000000),(401859/1000000)), ((289127/500000),(770049/1000000)), ((636371/1000000),(907/1000)), ((289127/500000),(131871/200000)), ((103631/125000),(1)), ((108197/1000000),(20953/40000)), ((165683/1000000),(543709/1000000)), ((6711/10000),(395969/500000)), ((139329/500000),(92821/200000)), ((750337/2000000),(221481/500000)), ((385289/500000),(429477/500000)), ((883989/1000000),(1)), ((28093/200000),(170023/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,5,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hBHP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmhlmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmhlmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmmpmpmhlmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,5,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hBHP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpmpmhlmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpmpmhlmStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmppmmpmpmhlmStage1.excluded S hb0 hs1
+
+private theorem excluded_rmppmmpmpmHLp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((140459/1000000),(345503/1000000)), ((108197/1000000),(401859/1000000)), ((289127/500000),(770049/1000000)), ((636371/1000000),(907/1000)), ((289127/500000),(131871/200000)), ((103631/125000),(1)), ((108197/1000000),(20953/40000)), ((165683/1000000),(543709/1000000)), ((6711/10000),(395969/500000)), ((139329/500000),(92821/200000)), ((750337/2000000),(221481/500000)), ((385289/500000),(429477/500000)), ((883989/1000000),(1)), ((28093/200000),(170023/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,5,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hBHP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmhlpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmhlpStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmmpmpmhlpStage0.excluded S hb hs0
+
+private theorem excluded_rmppmmpmpmHL (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(83101/200000)), ((21139/200000),(201211/500000)), ((281507/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((281507/500000),(361947/500000)), ((352179/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((328007/500000),(855991/1000000)), ((212863/1000000),(117827/200000)), ((750337/2000000),(256287/500000)), ((70447/100000),(87153/100000)), ((106177/125000),(1)), ((119863/1000000),(170023/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmhlStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmhlStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmmpmpmhlStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpmpmhlStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpmpmhlStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmmpmpmhlStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,5,6) (by decide) (by decide) (by decide) (by decide) with hBHP | hBHP
+  · exact excluded_rmppmmpmpmHLm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hBHP
+  · exact excluded_rmppmmpmpmHLp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hBHP
+
+private theorem excluded_rmppmmpmpmHH (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(83101/200000)), ((21139/200000),(201211/500000)), ((281507/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((281507/500000),(361947/500000)), ((352179/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((328007/500000),(855991/1000000)), ((212863/1000000),(117827/200000)), ((750337/2000000),(256287/500000)), ((70447/100000),(87153/100000)), ((106177/125000),(1)), ((170023/500000),(560229/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmhhStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmhhStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmmpmpmhhStage0.Coordinates.excluded S hb hs0
+
+private theorem excluded_rmppmmpmpmH (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(7482/15625)), ((21139/200000),(201211/500000)), ((440777/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((171661/500000),(164473/200000)), ((128203/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((472133/1000000),(34839/40000)), ((169457/1000000),(632531/1000000)), ((750337/2000000),(77293/125000)), ((457831/1000000),(447367/500000)), ((71/100),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmhStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmhStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmmpmpmhStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpmpmhStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpmpmhStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppmmpmpmhStage1.Coordinates.refined S hb0 hs1
+  rcases le_total (phys 13) ((170023/500000) : ℝ) with hL | hH
+  · exact excluded_rmppmmpmpmHL S hc (hb1.restrict_upper 13 (170023/500000) (by decide +kernel) hL) hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+  · exact excluded_rmppmmpmpmHH S hc (hb1.restrict_lower 13 (170023/500000) (by decide +kernel) hH) hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+
+private theorem excluded_rmppmmpmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(121769/250000)), ((21139/200000),(201211/500000)), ((440777/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((334353/1000000),(418307/500000)), ((632787/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((465039/1000000),(881851/1000000)), ((161967/1000000),(645881/1000000)), ((61513/500000),(631673/1000000)), ((114201/250000),(895559/1000000)), ((71/100),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmmpmpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpmpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpmpmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppmmpmpmStage1.Coordinates.refined S hb0 hs1
+  rcases le_total (phys 10) ((750337/2000000) : ℝ) with hL | hH
+  · exact excluded_rmppmmpmpmL S hc (hb1.restrict_upper 10 (750337/2000000) (by decide +kernel) hL) hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+  · exact excluded_rmppmmpmpmH S hc (hb1.restrict_lower 10 (750337/2000000) (by decide +kernel) hH) hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+
+private theorem excluded_rmppmmpmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(121769/250000)), ((21139/200000),(201211/500000)), ((440777/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((334353/1000000),(418307/500000)), ((632787/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((465039/1000000),(881851/1000000)), ((161967/1000000),(645881/1000000)), ((61513/500000),(631673/1000000)), ((114201/250000),(895559/1000000)), ((71/100),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmppStage0.Signs.signs_hold S hc ht0
+  exact RmppmmpmppStage0.excluded S hb hs0
+
+private theorem excluded_rmppmmpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(128251/200000)), ((21139/200000),(201211/500000)), ((440777/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((163363/500000),(429087/500000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((459793/1000000),(881851/1000000)), ((151981/1000000),(40543/62500)), ((28849/250000),(651367/1000000)), ((455683/1000000),(896269/1000000)), ((71/100),(1)), ((119863/1000000),(297513/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmmpmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppmmpmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmppmmpmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+  · exact excluded_rmppmmpmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+
+private theorem excluded_rmppmmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(85193/125000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((158663/500000),(175403/200000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((110183/250000),(881851/1000000)), ((119863/1000000),(683183/1000000)), ((21199/200000),(16967/25000)), ((83069/250000),(907/1000)), ((71/100),(1)), ((119863/1000000),(92589/125000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmmpmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rmppmmpmm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS
+  · exact excluded_rmppmmpmp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS
+
+private theorem excluded_rmppmmppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((139519/1000000),(154863/250000)), ((108079/1000000),(201211/500000)), ((207843/500000),(881577/1000000)), ((607681/1000000),(907/1000)), ((42763/125000),(416559/500000)), ((607681/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((116983/250000),(42567/50000)), ((152777/1000000),(110747/200000)), ((125967/1000000),(77957/125000)), ((95313/250000),(895287/1000000)), ((71/100),(1)), ((12023/100000),(297099/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmppmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmmppmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmppmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmppmmStage1.Signs.signs_hold S hc ht1
+  exact RmppmmppmmStage1.excluded S hb0 hs1
+
+private theorem excluded_rmppmmppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((139519/1000000),(154863/250000)), ((108079/1000000),(201211/500000)), ((207843/500000),(881577/1000000)), ((607681/1000000),(907/1000)), ((42763/125000),(416559/500000)), ((607681/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((116983/250000),(42567/50000)), ((152777/1000000),(110747/200000)), ((125967/1000000),(77957/125000)), ((95313/250000),(895287/1000000)), ((71/100),(1)), ((12023/100000),(297099/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmppmpStage0.Signs.signs_hold S hc ht0
+  exact RmppmmppmpStage0.excluded S hb hs0
+
+private theorem excluded_rmppmmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(631243/1000000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((66159/200000),(849749/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((454911/1000000),(862817/1000000)), ((119863/1000000),(38929/62500)), ((119471/1000000),(643569/1000000)), ((7061/20000),(89589/100000)), ((71/100),(1)), ((119863/1000000),(368199/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmmppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmppmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppmmppmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmppmmppmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBQS hHRS
+  · exact excluded_rmppmmppmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBQS hHRS
+
+private theorem excluded_rmppmmpppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((26099/200000),(293471/500000)), ((106957/1000000),(201211/500000)), ((61809/125000),(204899/250000)), ((60691/100000),(907/1000)), ((87079/250000),(732687/1000000)), ((60691/100000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((503457/1000000),(204899/250000)), ((26099/200000),(143699/250000)), ((26881/200000),(8388/15625)), ((13029/31250),(894501/1000000)), ((407609/500000),(1)), ((78301/200000),(719839/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpppmStage0.Signs.signs_hold S hc ht0
+  exact RmppmmpppmStage0.excluded S hb hs0
+
+private theorem excluded_rmppmmpppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((26099/200000),(293471/500000)), ((106957/1000000),(201211/500000)), ((61809/125000),(204899/250000)), ((60691/100000),(907/1000)), ((87079/250000),(732687/1000000)), ((60691/100000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((503457/1000000),(204899/250000)), ((26099/200000),(143699/250000)), ((26881/200000),(8388/15625)), ((13029/31250),(894501/1000000)), ((407609/500000),(1)), ((78301/200000),(719839/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmppppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmmppppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmppppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmppppStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmmppppStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmppmmppppStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmppmmppppStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmppmmppppStage2.excluded S hb1 hs2
+
+private theorem excluded_rmppmmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(631243/1000000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((66159/200000),(849749/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((454911/1000000),(862817/1000000)), ((119863/1000000),(38929/62500)), ((119471/1000000),(643569/1000000)), ((7061/20000),(89589/100000)), ((71/100),(1)), ((119863/1000000),(368199/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmpppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmpppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmmpppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmpppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmpppStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppmmpppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmppmmpppm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBQS hHRS
+  · exact excluded_rmppmmpppp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBQS hHRS
+
+private theorem excluded_rmppmmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(85193/125000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((158663/500000),(175403/200000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((110183/250000),(881851/1000000)), ((119863/1000000),(683183/1000000)), ((21199/200000),(16967/25000)), ((83069/250000),(907/1000)), ((71/100),(1)), ((119863/1000000),(92589/125000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmmppStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (1,7,9) (by decide) (by decide) (by decide) (by decide) with hBQS | hBQS
+  · exact excluded_rmppmmppm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBQS
+  · exact excluded_rmppmmppp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBQS
+
+private theorem excluded_rmppmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(85193/125000)), ((21139/200000),(201211/500000)), ((206651/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((158663/500000),(175403/200000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((110183/250000),(881851/1000000)), ((119863/1000000),(683183/1000000)), ((21199/200000),(16967/25000)), ((83069/250000),(907/1000)), ((71/100),(1)), ((119863/1000000),(92589/125000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true)) : False := by
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmppmmpm S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+  · exact excluded_rmppmmpp S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+
+private theorem excluded_rmppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppmmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (3,5,8) (by decide) (by decide) (by decide) (by decide) with hEHR | hEHR
+  · exact excluded_rmppmmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR
+  · exact excluded_rmppmmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR
+
+private theorem excluded_rmppmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(117717/200000)), ((21133/200000),(143449/250000)), ((10339/31250),(223627/250000)), ((365581/500000),(1)), ((119863/1000000),(689673/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmpmStage0.Signs.signs_hold S hc ht0
+  exact RmppmpmStage0.excluded S hb hs0
+
+private theorem excluded_rmppmppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((102047/250000),(788577/1000000)), ((50699/250000),(117717/200000)), ((21133/200000),(143449/250000)), ((441321/1000000),(223627/250000)), ((365581/500000),(1)), ((119863/1000000),(566703/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmmStage0.Signs.signs_hold S hc ht0
+  exact RmppmppmmStage0.excluded S hb hs0
+
+private theorem excluded_rmppmppmpmLLmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((576479/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((576479/1000000),(881577/1000000)), ((614811/1000000),(1)), ((21133/200000),(299641/500000)), ((119863/1000000),(341761/500000)), ((209057/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((21133/200000),(679461/2000000)), ((9681/15625),(223627/250000)), ((91873/125000),(1)), ((119863/1000000),(67389/125000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllmmStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmppmpmllmmStage0.excluded S hb hs0
+
+private theorem excluded_rmppmppmpmLLmpmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((626817/1000000),(881577/1000000)), ((736291/1000000),(907/1000)), ((626817/1000000),(881577/1000000)), ((736291/1000000),(1)), ((422/3125),(29941/50000)), ((143937/1000000),(150561/250000)), ((209057/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((27467/200000),(679461/2000000)), ((640433/1000000),(223557/250000)), ((77867/100000),(1)), ((119863/1000000),(63819/125000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllmpmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllmpmmmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmllmpmmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllmpmmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllmpmmmStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmppmppmpmllmpmmmStage1.excluded S hb0 hs1
+
+private theorem excluded_rmppmppmpmLLmpmmpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((347/500),(881577/1000000)), ((736291/1000000),(907/1000)), ((347/500),(881577/1000000)), ((736291/1000000),(1)), ((136911/1000000),(565281/1000000)), ((148497/1000000),(584541/1000000)), ((17583/40000),(788577/1000000)), ((234629/1000000),(117717/200000)), ((13893/100000),(679461/2000000)), ((12857/20000),(894087/1000000)), ((418487/500000),(1)), ((119863/1000000),(503731/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) true))
+    (hPQS : SFact.Holds W (Bracket.fact (6,7,9) false))
+    (hAPS : SFact.Holds W (Bracket.fact (0,6,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true, Bracket.fact (6,7,9) false, Bracket.fact (0,6,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, hPQS, hAPS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllmpmmpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllmpmmpmmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmllmpmmpmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true, Bracket.fact (6,7,9) false, Bracket.fact (0,6,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, hPQS, hAPS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllmpmmpmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllmpmmpmmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmllmpmmpmmStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true, Bracket.fact (6,7,9) false, Bracket.fact (0,6,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, hPQS, hAPS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmppmppmpmllmpmmpmmStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmppmppmpmllmpmmpmmStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmppmppmpmllmpmmpmmStage2.excluded S hb1 hs2
+
+private theorem excluded_rmppmppmpmLLmpmmpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((347/500),(881577/1000000)), ((736291/1000000),(907/1000)), ((347/500),(881577/1000000)), ((736291/1000000),(1)), ((136911/1000000),(565281/1000000)), ((148497/1000000),(584541/1000000)), ((17583/40000),(788577/1000000)), ((234629/1000000),(117717/200000)), ((13893/100000),(679461/2000000)), ((12857/20000),(894087/1000000)), ((418487/500000),(1)), ((119863/1000000),(503731/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) true))
+    (hPQS : SFact.Holds W (Bracket.fact (6,7,9) false))
+    (hAPS : SFact.Holds W (Bracket.fact (0,6,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true, Bracket.fact (6,7,9) false, Bracket.fact (0,6,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, hPQS, hAPS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllmpmmpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllmpmmpmpStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmppmpmllmpmmpmpStage0.Coordinates.excluded S hb hs0
+
+private theorem excluded_rmppmppmpmLLmpmmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((347/500),(881577/1000000)), ((736291/1000000),(907/1000)), ((347/500),(881577/1000000)), ((736291/1000000),(1)), ((13659/100000),(114209/200000)), ((73857/500000),(9181/15625)), ((209057/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((13893/100000),(679461/2000000)), ((321399/500000),(894087/1000000)), ((418487/500000),(1)), ((119863/1000000),(251971/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) true))
+    (hPQS : SFact.Holds W (Bracket.fact (6,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true, Bracket.fact (6,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, hPQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllmpmmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllmpmmpmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmllmpmmpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true, Bracket.fact (6,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, hPQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllmpmmpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllmpmmpmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmllmpmmpmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,6,9) (by decide) (by decide) (by decide) (by decide) with hAPS | hAPS
+  · exact excluded_rmppmppmpmLLmpmmpmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP hBFP hPQS hAPS
+  · exact excluded_rmppmppmpmLLmpmmpmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP hBFP hPQS hAPS
+
+private theorem excluded_rmppmppmpmLLmpmmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((347/500),(881577/1000000)), ((736291/1000000),(907/1000)), ((347/500),(881577/1000000)), ((736291/1000000),(1)), ((13659/100000),(114209/200000)), ((73857/500000),(9181/15625)), ((209057/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((13893/100000),(679461/2000000)), ((321399/500000),(894087/1000000)), ((418487/500000),(1)), ((119863/1000000),(251971/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) true))
+    (hPQS : SFact.Holds W (Bracket.fact (6,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true, Bracket.fact (6,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, hPQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllmpmmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllmpmmppStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmppmpmllmpmmppStage0.excluded S hb hs0
+
+private theorem excluded_rmppmppmpmLLmpmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((626817/1000000),(881577/1000000)), ((736291/1000000),(907/1000)), ((626817/1000000),(881577/1000000)), ((736291/1000000),(1)), ((422/3125),(29941/50000)), ((143937/1000000),(150561/250000)), ((209057/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((27467/200000),(679461/2000000)), ((640433/1000000),(223557/250000)), ((77867/100000),(1)), ((119863/1000000),(63819/125000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllmpmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllmpmmpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmllmpmmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllmpmmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllmpmmpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmllmpmmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (6,7,9) (by decide) (by decide) (by decide) (by decide) with hPQS | hPQS
+  · exact excluded_rmppmppmpmLLmpmmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP hBFP hPQS
+  · exact excluded_rmppmppmpmLLmpmmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP hBFP hPQS
+
+private theorem excluded_rmppmppmpmLLmpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((619403/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((619403/1000000),(881577/1000000)), ((178867/250000),(1)), ((2529/20000),(299641/500000)), ((71937/500000),(341761/500000)), ((209057/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((1914/15625),(679461/2000000)), ((634133/1000000),(223627/250000)), ((193059/250000),(1)), ((119863/1000000),(512337/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllmpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllmpmmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmllmpmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllmpmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllmpmmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmllmpmmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,6) (by decide) (by decide) (by decide) (by decide) with hBFP | hBFP
+  · exact excluded_rmppmppmpmLLmpmmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP hBFP
+  · exact excluded_rmppmppmpmLLmpmmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP hBFP
+
+private theorem excluded_rmppmppmpmLLmpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((619403/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((619403/1000000),(881577/1000000)), ((178867/250000),(1)), ((2529/20000),(299641/500000)), ((71937/500000),(341761/500000)), ((209057/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((1914/15625),(679461/2000000)), ((634133/1000000),(223627/250000)), ((193059/250000),(1)), ((119863/1000000),(512337/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllmpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllmpmpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmllmpmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllmpmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllmpmpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmllmpmpStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmppmppmpmllmpmpStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmppmppmpmllmpmpStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmppmppmpmllmpmpStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmppmppmpmLLmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((579439/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((576479/1000000),(881577/1000000)), ((614811/1000000),(1)), ((21133/200000),(299641/500000)), ((71937/500000),(341761/500000)), ((209057/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((21133/200000),(679461/2000000)), ((619991/1000000),(223627/250000)), ((737553/1000000),(1)), ((119863/1000000),(537743/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllmpmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmllmpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllmpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllmpmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmllmpmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,3,6) (by decide) (by decide) (by decide) (by decide) with hAEP | hAEP
+  · exact excluded_rmppmppmpmLLmpmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP
+  · exact excluded_rmppmppmpmLLmpmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP
+
+private theorem excluded_rmppmppmpmLLmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((579439/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((576479/1000000),(881577/1000000)), ((614811/1000000),(1)), ((21133/200000),(299641/500000)), ((71937/500000),(341761/500000)), ((209057/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((21133/200000),(679461/2000000)), ((619991/1000000),(223627/250000)), ((737553/1000000),(1)), ((119863/1000000),(537743/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllmppStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmllmppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllmppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllmppStage1.Signs.signs_hold S hc ht1
+  exact RmppmppmpmllmppStage1.excluded S hb0 hs1
+
+private theorem excluded_rmppmppmpmLLmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((576479/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((576479/1000000),(881577/1000000)), ((614811/1000000),(1)), ((21133/200000),(299641/500000)), ((119863/1000000),(341761/500000)), ((209057/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((21133/200000),(679461/2000000)), ((9681/15625),(223627/250000)), ((91873/125000),(1)), ((119863/1000000),(67389/125000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllmpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmllmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllmpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmllmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,5,6) (by decide) (by decide) (by decide) (by decide) with hBHP | hBHP
+  · exact excluded_rmppmppmpmLLmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP
+  · exact excluded_rmppmppmpmLLmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP
+
+private theorem excluded_rmppmppmpmLLm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((576479/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((576479/1000000),(881577/1000000)), ((614811/1000000),(1)), ((21133/200000),(301067/500000)), ((119863/1000000),(774649/1000000)), ((209057/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((21133/200000),(679461/2000000)), ((102513/200000),(223627/250000)), ((91873/125000),(1)), ((119863/1000000),(276443/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmllmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmllmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,2,6) (by decide) (by decide) (by decide) (by decide) with hACP | hACP
+  · exact excluded_rmppmppmpmLLmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP
+  · exact excluded_rmppmppmpmLLmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP
+
+private theorem excluded_rmppmppmpmLLpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((12087/100000),(207043/1000000)), ((13223/125000),(401789/1000000)), ((98677/125000),(175041/200000)), ((122473/200000),(906027/1000000)), ((98677/125000),(175041/200000)), ((913827/1000000),(1)), ((127039/1000000),(449029/1000000)), ((354739/1000000),(678173/1000000)), ((233743/500000),(156441/200000)), ((240559/1000000),(18069/31250)), ((53951/250000),(679461/2000000)), ((738661/1000000),(88673/100000)), ((116181/125000),(1)), ((32171/200000),(218603/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hPQS : SFact.Holds W (Bracket.fact (6,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) false, Bracket.fact (6,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, hPQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllpmmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmllpmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) false, Bracket.fact (6,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, hPQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllpmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllpmmStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmppmppmpmllpmmStage1.excluded S hb0 hs1
+
+private theorem excluded_rmppmppmpmLLpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((12087/100000),(207043/1000000)), ((13223/125000),(401789/1000000)), ((98677/125000),(175041/200000)), ((122473/200000),(906027/1000000)), ((98677/125000),(175041/200000)), ((913827/1000000),(1)), ((127039/1000000),(449029/1000000)), ((354739/1000000),(678173/1000000)), ((233743/500000),(156441/200000)), ((240559/1000000),(18069/31250)), ((53951/250000),(679461/2000000)), ((738661/1000000),(88673/100000)), ((116181/125000),(1)), ((32171/200000),(218603/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hPQS : SFact.Holds W (Bracket.fact (6,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) false, Bracket.fact (6,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, hPQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllpmpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmllpmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) false, Bracket.fact (6,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, hPQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllpmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllpmpStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmppmppmpmllpmpStage1.excluded S hb0 hs1
+
+private theorem excluded_rmppmppmpmLLpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((24157/200000),(41503/200000)), ((105769/1000000),(401833/1000000)), ((39467/50000),(875281/1000000)), ((306167/500000),(906107/1000000)), ((39467/50000),(875281/1000000)), ((91327/100000),(1)), ((105769/1000000),(17989/40000)), ((83293/250000),(678499/1000000)), ((23287/50000),(782539/1000000)), ((59903/250000),(579479/1000000)), ((107527/500000),(679461/2000000)), ((14763/20000),(110851/125000)), ((929279/1000000),(1)), ((2508/15625),(438287/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllpmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmllpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllpmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmllpmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (6,7,9) (by decide) (by decide) (by decide) (by decide) with hPQS | hPQS
+  · exact excluded_rmppmppmpmLLpmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hBHP hPQS
+  · exact excluded_rmppmppmpmLLpmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hBHP hPQS
+
+private theorem excluded_rmppmppmpmLLpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((24157/200000),(41503/200000)), ((105769/1000000),(401833/1000000)), ((39467/50000),(875281/1000000)), ((306167/500000),(906107/1000000)), ((39467/50000),(875281/1000000)), ((91327/100000),(1)), ((105769/1000000),(17989/40000)), ((83293/250000),(678499/1000000)), ((23287/50000),(782539/1000000)), ((59903/250000),(579479/1000000)), ((107527/500000),(679461/2000000)), ((14763/20000),(110851/125000)), ((929279/1000000),(1)), ((2508/15625),(438287/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllppStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmllppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllppStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmppmppmpmllppStage1.excluded S hb0 hs1
+
+private theorem excluded_rmppmppmpmLLp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((576479/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((576479/1000000),(881577/1000000)), ((614811/1000000),(1)), ((21133/200000),(301067/500000)), ((119863/1000000),(774649/1000000)), ((209057/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((21133/200000),(679461/2000000)), ((102513/200000),(223627/250000)), ((91873/125000),(1)), ((119863/1000000),(276443/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmppmpmllpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmllpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,5,6) (by decide) (by decide) (by decide) (by decide) with hBHP | hBHP
+  · exact excluded_rmppmppmpmLLpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hBHP
+  · exact excluded_rmppmppmpmLLpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hBHP
+
+private theorem excluded_rmppmppmpmLL (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((209057/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((21133/200000),(679461/2000000)), ((89497/200000),(223627/250000)), ((365581/500000),(1)), ((119863/1000000),(276621/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmllStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmllStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmppmpmllStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmllStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmllStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmllStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,4,6) (by decide) (by decide) (by decide) (by decide) with hAFP | hAFP
+  · exact excluded_rmppmppmpmLLm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP
+  · exact excluded_rmppmppmpmLLp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP
+
+private theorem excluded_rmppmppmpmLHmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((576479/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((576479/1000000),(881577/1000000)), ((614811/1000000),(1)), ((21133/200000),(598571/1000000)), ((119863/1000000),(341761/500000)), ((12551/25000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((679461/2000000),(143449/250000)), ((622619/1000000),(437703/500000)), ((745937/1000000),(1)), ((119863/1000000),(8623/15625))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhmmStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmppmpmlhmmStage0.excluded S hb hs0
+
+private theorem excluded_rmppmppmpmLHmpmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((626817/1000000),(881577/1000000)), ((736291/1000000),(907/1000)), ((626817/1000000),(881577/1000000)), ((736291/1000000),(1)), ((135111/1000000),(74679/125000)), ((72063/500000),(75189/125000)), ((63143/125000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((679461/2000000),(283429/500000)), ((312209/500000),(437703/500000)), ((77867/100000),(1)), ((119863/1000000),(545331/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhmpmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhmpmmmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmlhmpmmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhmpmmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhmpmmmStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmppmppmpmlhmpmmmStage1.excluded S hb0 hs1
+
+private theorem excluded_rmppmppmpmLHmpmmpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((347/500),(881577/1000000)), ((736291/1000000),(907/1000)), ((347/500),(881577/1000000)), ((736291/1000000),(1)), ((136907/1000000),(282671/500000)), ((148487/1000000),(584579/1000000)), ((254873/500000),(788577/1000000)), ((117313/500000),(117717/200000)), ((679461/2000000),(557033/1000000)), ((313483/500000),(437703/500000)), ((418487/500000),(1)), ((119863/1000000),(10293/20000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) true))
+    (hPQS : SFact.Holds W (Bracket.fact (6,7,9) false))
+    (hAPS : SFact.Holds W (Bracket.fact (0,6,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true, Bracket.fact (6,7,9) false, Bracket.fact (0,6,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, hPQS, hAPS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhmpmmpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhmpmmpmmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmlhmpmmpmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true, Bracket.fact (6,7,9) false, Bracket.fact (0,6,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, hPQS, hAPS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhmpmmpmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhmpmmpmmStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmppmppmpmlhmpmmpmmStage1.excluded S hb0 hs1
+
+private theorem excluded_rmppmppmpmLHmpmmpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((347/500),(881577/1000000)), ((736291/1000000),(907/1000)), ((347/500),(881577/1000000)), ((736291/1000000),(1)), ((136907/1000000),(282671/500000)), ((148487/1000000),(584579/1000000)), ((254873/500000),(788577/1000000)), ((117313/500000),(117717/200000)), ((679461/2000000),(557033/1000000)), ((313483/500000),(437703/500000)), ((418487/500000),(1)), ((119863/1000000),(10293/20000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) true))
+    (hPQS : SFact.Holds W (Bracket.fact (6,7,9) false))
+    (hAPS : SFact.Holds W (Bracket.fact (0,6,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true, Bracket.fact (6,7,9) false, Bracket.fact (0,6,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, hPQS, hAPS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhmpmmpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhmpmmpmpStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmppmpmlhmpmmpmpStage0.Coordinates.excluded S hb hs0
+
+private theorem excluded_rmppmppmpmLHmpmmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((347/500),(881577/1000000)), ((736291/1000000),(907/1000)), ((347/500),(881577/1000000)), ((736291/1000000),(1)), ((13659/100000),(285519/500000)), ((73857/500000),(29379/50000)), ((254873/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((679461/2000000),(17409/31250)), ((626951/1000000),(437703/500000)), ((418487/500000),(1)), ((119863/1000000),(106969/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) true))
+    (hPQS : SFact.Holds W (Bracket.fact (6,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true, Bracket.fact (6,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, hPQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhmpmmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhmpmmpmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmlhmpmmpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true, Bracket.fact (6,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, hPQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhmpmmpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhmpmmpmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmlhmpmmpmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,6,9) (by decide) (by decide) (by decide) (by decide) with hAPS | hAPS
+  · exact excluded_rmppmppmpmLHmpmmpmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP hBFP hPQS hAPS
+  · exact excluded_rmppmppmpmLHmpmmpmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP hBFP hPQS hAPS
+
+private theorem excluded_rmppmppmpmLHmpmmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((347/500),(881577/1000000)), ((736291/1000000),(907/1000)), ((347/500),(881577/1000000)), ((736291/1000000),(1)), ((13659/100000),(285519/500000)), ((73857/500000),(29379/50000)), ((254873/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((679461/2000000),(17409/31250)), ((626951/1000000),(437703/500000)), ((418487/500000),(1)), ((119863/1000000),(106969/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) true))
+    (hPQS : SFact.Holds W (Bracket.fact (6,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true, Bracket.fact (6,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, hPQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhmpmmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhmpmmppStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmppmpmlhmpmmppStage0.excluded S hb hs0
+
+private theorem excluded_rmppmppmpmLHmpmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((626817/1000000),(881577/1000000)), ((736291/1000000),(907/1000)), ((626817/1000000),(881577/1000000)), ((736291/1000000),(1)), ((135111/1000000),(74679/125000)), ((72063/500000),(75189/125000)), ((63143/125000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((679461/2000000),(283429/500000)), ((312209/500000),(437703/500000)), ((77867/100000),(1)), ((119863/1000000),(545331/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhmpmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhmpmmpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmlhmpmmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false, Bracket.fact (1,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, hBFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhmpmmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhmpmmpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmlhmpmmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (6,7,9) (by decide) (by decide) (by decide) (by decide) with hPQS | hPQS
+  · exact excluded_rmppmppmpmLHmpmmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP hBFP hPQS
+  · exact excluded_rmppmppmpmLHmpmmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP hBFP hPQS
+
+private theorem excluded_rmppmppmpmLHmpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((308913/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((308913/500000),(881577/1000000)), ((88899/125000),(1)), ((2529/20000),(597551/1000000)), ((14411/100000),(341761/500000)), ((63049/125000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((679461/2000000),(571709/1000000)), ((38947/62500),(437703/500000)), ((770867/1000000),(1)), ((119863/1000000),(137127/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhmpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhmpmmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmlhmpmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhmpmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhmpmmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmlhmpmmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,6) (by decide) (by decide) (by decide) (by decide) with hBFP | hBFP
+  · exact excluded_rmppmppmpmLHmpmmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP hBFP
+  · exact excluded_rmppmppmpmLHmpmmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP hBFP
+
+private theorem excluded_rmppmppmpmLHmpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((308913/500000),(881577/1000000)), ((606061/1000000),(907/1000)), ((308913/500000),(881577/1000000)), ((88899/125000),(1)), ((2529/20000),(597551/1000000)), ((14411/100000),(341761/500000)), ((63049/125000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((679461/2000000),(571709/1000000)), ((38947/62500),(437703/500000)), ((770867/1000000),(1)), ((119863/1000000),(137127/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hAEP : SFact.Holds W (Bracket.fact (0,3,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhmpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhmpmpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmlhmpmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false, Bracket.fact (0,3,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, hAEP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhmpmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhmpmpStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmppmppmpmlhmpmpStage1.excluded S hb0 hs1
+
+private theorem excluded_rmppmppmpmLHmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((579439/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((576479/1000000),(881577/1000000)), ((614811/1000000),(1)), ((21133/200000),(597551/1000000)), ((14411/100000),(341761/500000)), ((125567/250000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((679461/2000000),(285871/500000)), ((38947/62500),(437703/500000)), ((186837/250000),(1)), ((119863/1000000),(110143/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhmpmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmlhmpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhmpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhmpmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmlhmpmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,3,6) (by decide) (by decide) (by decide) (by decide) with hAEP | hAEP
+  · exact excluded_rmppmppmpmLHmpmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP
+  · exact excluded_rmppmppmpmLHmpmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP hAEP
+
+private theorem excluded_rmppmppmpmLHmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((579439/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((576479/1000000),(881577/1000000)), ((614811/1000000),(1)), ((21133/200000),(597551/1000000)), ((14411/100000),(341761/500000)), ((125567/250000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((679461/2000000),(285871/500000)), ((38947/62500),(437703/500000)), ((186837/250000),(1)), ((119863/1000000),(110143/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true, Bracket.fact (1,5,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, hBHP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhmppStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmppmpmlhmppStage0.Coordinates.excluded S hb hs0
+
+private theorem excluded_rmppmppmpmLHmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((576479/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((576479/1000000),(881577/1000000)), ((614811/1000000),(1)), ((21133/200000),(598571/1000000)), ((119863/1000000),(341761/500000)), ((12551/25000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((679461/2000000),(143449/250000)), ((622619/1000000),(437703/500000)), ((745937/1000000),(1)), ((119863/1000000),(8623/15625))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhmpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmlhmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hACP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhmpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmlhmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,5,6) (by decide) (by decide) (by decide) (by decide) with hBHP | hBHP
+  · exact excluded_rmppmppmpmLHmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP
+  · exact excluded_rmppmppmpmLHmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP hBHP
+
+private theorem excluded_rmppmppmpmLHm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((576479/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((576479/1000000),(881577/1000000)), ((614811/1000000),(1)), ((21133/200000),(149917/250000)), ((119863/1000000),(774649/1000000)), ((481381/1000000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((679461/2000000),(143449/250000)), ((564531/1000000),(437703/500000)), ((745937/1000000),(1)), ((119863/1000000),(8623/15625))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmlhmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmlhmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,2,6) (by decide) (by decide) (by decide) (by decide) with hACP | hACP
+  · exact excluded_rmppmppmpmLHmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP
+  · exact excluded_rmppmppmpmLHmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hACP
+
+private theorem excluded_rmppmppmpmLHpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((24489/200000),(99067/500000)), ((26493/250000),(198051/500000)), ((790833/1000000),(865481/1000000)), ((131523/200000),(113039/125000)), ((790833/1000000),(865481/1000000)), ((924311/1000000),(1)), ((118951/1000000),(234561/500000)), ((35051/100000),(755107/1000000)), ((273979/500000),(772489/1000000)), ((279471/1000000),(570161/1000000)), ((679461/2000000),(271277/500000)), ((625387/1000000),(218623/250000)), ((235733/250000),(1)), ((42599/200000),(114923/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hPQS : SFact.Holds W (Bracket.fact (6,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) false, Bracket.fact (6,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, hPQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhpmmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmlhpmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) false, Bracket.fact (6,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, hPQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhpmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhpmmStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmppmppmpmlhpmmStage1.excluded S hb0 hs1
+
+private theorem excluded_rmppmppmpmLHpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((24489/200000),(99067/500000)), ((26493/250000),(198051/500000)), ((790833/1000000),(865481/1000000)), ((131523/200000),(113039/125000)), ((790833/1000000),(865481/1000000)), ((924311/1000000),(1)), ((118951/1000000),(234561/500000)), ((35051/100000),(755107/1000000)), ((273979/500000),(772489/1000000)), ((279471/1000000),(570161/1000000)), ((679461/2000000),(271277/500000)), ((625387/1000000),(218623/250000)), ((235733/250000),(1)), ((42599/200000),(114923/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false))
+    (hPQS : SFact.Holds W (Bracket.fact (6,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) false, Bracket.fact (6,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, hPQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhpmpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmlhpmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) false, Bracket.fact (6,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, hPQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhpmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhpmpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmlhpmpStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) false, Bracket.fact (6,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, hPQS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmppmppmpmlhpmpStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmppmppmpmlhpmpStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmppmppmpmlhpmpStage2.excluded S hb1 hs2
+
+private theorem excluded_rmppmppmpmLHpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((1913/15625),(198221/1000000)), ((26493/250000),(396603/1000000)), ((790821/1000000),(173099/200000)), ((657519/1000000),(452163/500000)), ((790821/1000000),(173099/200000)), ((924211/1000000),(1)), ((26493/250000),(96117/200000)), ((67463/200000),(770107/1000000)), ((273053/500000),(772541/1000000)), ((278441/1000000),(570311/1000000)), ((679461/2000000),(543879/1000000)), ((623933/1000000),(874503/1000000)), ((235727/250000),(1)), ((212977/1000000),(459749/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhpmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmlhpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhpmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmlhpmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (6,7,9) (by decide) (by decide) (by decide) (by decide) with hPQS | hPQS
+  · exact excluded_rmppmppmpmLHpmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hBHP hPQS
+  · exact excluded_rmppmppmpmLHpmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hBHP hPQS
+
+private theorem excluded_rmppmppmpmLHpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((1913/15625),(198221/1000000)), ((26493/250000),(396603/1000000)), ((790821/1000000),(173099/200000)), ((657519/1000000),(452163/500000)), ((790821/1000000),(173099/200000)), ((924211/1000000),(1)), ((26493/250000),(96117/200000)), ((67463/200000),(770107/1000000)), ((273053/500000),(772541/1000000)), ((278441/1000000),(570311/1000000)), ((679461/2000000),(543879/1000000)), ((623933/1000000),(874503/1000000)), ((235727/250000),(1)), ((212977/1000000),(459749/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) true))
+    (hBHP : SFact.Holds W (Bracket.fact (1,5,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhppStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmlhppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true, Bracket.fact (1,5,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, hBHP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhppStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmppmppmpmlhppStage1.excluded S hb0 hs1
+
+private theorem excluded_rmppmppmpmLHp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((576479/1000000),(881577/1000000)), ((606061/1000000),(907/1000)), ((576479/1000000),(881577/1000000)), ((614811/1000000),(1)), ((21133/200000),(149917/250000)), ((119863/1000000),(774649/1000000)), ((481381/1000000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((679461/2000000),(143449/250000)), ((564531/1000000),(437703/500000)), ((745937/1000000),(1)), ((119863/1000000),(8623/15625))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmppmpmlhpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hAFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmlhpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,5,6) (by decide) (by decide) (by decide) (by decide) with hBHP | hBHP
+  · exact excluded_rmppmppmpmLHpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hBHP
+  · exact excluded_rmppmppmpmLHpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP hBHP
+
+private theorem excluded_rmppmppmpmLH (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((209057/500000),(788577/1000000)), ((212863/1000000),(117717/200000)), ((679461/2000000),(143449/250000)), ((89497/200000),(223627/250000)), ((365581/500000),(1)), ((119863/1000000),(276621/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlhStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlhStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmppmpmlhStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlhStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlhStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmlhStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,4,6) (by decide) (by decide) (by decide) (by decide) with hAFP | hAFP
+  · exact excluded_rmppmppmpmLHm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP
+  · exact excluded_rmppmppmpmLHp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hAFP
+
+private theorem excluded_rmppmppmpmL (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(379167/1000000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((16467/40000),(788577/1000000)), ((206333/1000000),(117717/200000)), ((21133/200000),(143449/250000)), ((89497/200000),(223627/250000)), ((365581/500000),(1)), ((119863/1000000),(276621/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmlStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmlStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmppmpmlStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmlStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmlStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppmppmpmlStage1.Coordinates.refined S hb0 hs1
+  rcases le_total (phys 10) ((679461/2000000) : ℝ) with hL | hH
+  · exact excluded_rmppmppmpmLL S hc (hb1.restrict_upper 10 (679461/2000000) (by decide +kernel) hL) hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+  · exact excluded_rmppmppmpmLH S hc (hb1.restrict_lower 10 (679461/2000000) (by decide +kernel) hH) hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+
+private theorem excluded_rmppmppmpmHLmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((384123/1000000),(298059/500000)), ((150999/1000000),(201211/500000)), ((128753/200000),(440351/500000)), ((319201/500000),(907/1000)), ((128753/200000),(440351/500000)), ((157601/200000),(1)), ((110279/500000),(533787/1000000)), ((64609/500000),(341233/1000000)), ((514143/1000000),(393851/500000)), ((265953/1000000),(570659/1000000)), ((158617/1000000),(70551/200000)), ((649441/1000000),(3569/4000)), ((398177/500000),(1)), ((1593/12500),(453591/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false, Bracket.fact (1,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmhlmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmhlmmStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmppmpmhlmmStage0.excluded S hb hs0
+
+private theorem excluded_rmppmppmpmHLmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((385703/1000000),(595199/1000000)), ((151389/1000000),(201211/500000)), ((347/500),(880691/1000000)), ((127739/200000),(907/1000)), ((347/500),(880691/1000000)), ((98813/125000),(1)), ((44223/200000),(236059/500000)), ((6533/50000),(85041/250000)), ((259837/500000),(787691/1000000)), ((266759/1000000),(570493/1000000)), ((32201/200000),(70551/200000)), ((649823/1000000),(892027/1000000)), ((167911/200000),(1)), ((15939/125000),(444453/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) true))
+    (hBPR : SFact.Holds W (Bracket.fact (1,6,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false, Bracket.fact (1,4,6) true, Bracket.fact (1,6,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBFP, hBPR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmhlmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmhlmpmStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmppmpmhlmpmStage0.excluded S hb hs0
+
+private theorem excluded_rmppmppmpmHLmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((385703/1000000),(595199/1000000)), ((151389/1000000),(201211/500000)), ((347/500),(880691/1000000)), ((127739/200000),(907/1000)), ((347/500),(880691/1000000)), ((98813/125000),(1)), ((44223/200000),(236059/500000)), ((6533/50000),(85041/250000)), ((259837/500000),(787691/1000000)), ((266759/1000000),(570493/1000000)), ((32201/200000),(70551/200000)), ((649823/1000000),(892027/1000000)), ((167911/200000),(1)), ((15939/125000),(444453/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) true))
+    (hBPR : SFact.Holds W (Bracket.fact (1,6,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false, Bracket.fact (1,4,6) true, Bracket.fact (1,6,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBFP, hBPR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmhlmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmhlmppStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmppmpmhlmppStage0.excluded S hb hs0
+
+private theorem excluded_rmppmppmpmHLmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((384123/1000000),(298059/500000)), ((150999/1000000),(201211/500000)), ((128753/200000),(440351/500000)), ((319201/500000),(907/1000)), ((128753/200000),(440351/500000)), ((157601/200000),(1)), ((110279/500000),(533787/1000000)), ((64609/500000),(341233/1000000)), ((514143/1000000),(393851/500000)), ((265953/1000000),(570659/1000000)), ((158617/1000000),(70551/200000)), ((649441/1000000),(3569/4000)), ((398177/500000),(1)), ((1593/12500),(453591/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false, Bracket.fact (1,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmhlmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmhlmpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmhlmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false, Bracket.fact (1,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmhlmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmhlmpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmhlmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,6,8) (by decide) (by decide) (by decide) (by decide) with hBPR | hBPR
+  · exact excluded_rmppmppmpmHLmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP hBFP hBPR
+  · exact excluded_rmppmppmpmHLmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP hBFP hBPR
+
+private theorem excluded_rmppmppmpmHLm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((379167/1000000),(597411/1000000)), ((74899/500000),(201211/500000)), ((641869/1000000),(440367/500000)), ((51/80),(907/1000)), ((641869/1000000),(440367/500000)), ((195439/250000),(1)), ((171849/1000000),(592529/1000000)), ((63617/500000),(473627/1000000)), ((49613/100000),(393867/500000)), ((246457/1000000),(17849/31250)), ((38497/250000),(70551/200000)), ((324287/500000),(892681/1000000)), ((794643/1000000),(1)), ((127233/1000000),(93217/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmhlmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmhlmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmhlmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmhlmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmhlmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmhlmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,6) (by decide) (by decide) (by decide) (by decide) with hBFP | hBFP
+  · exact excluded_rmppmppmpmHLmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP hBFP
+  · exact excluded_rmppmppmpmHLmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP hBFP
+
+private theorem excluded_rmppmppmpmHLp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((379167/1000000),(597411/1000000)), ((74899/500000),(201211/500000)), ((641869/1000000),(440367/500000)), ((51/80),(907/1000)), ((641869/1000000),(440367/500000)), ((195439/250000),(1)), ((171849/1000000),(592529/1000000)), ((63617/500000),(473627/1000000)), ((49613/100000),(393867/500000)), ((246457/1000000),(17849/31250)), ((38497/250000),(70551/200000)), ((324287/500000),(892681/1000000)), ((794643/1000000),(1)), ((127233/1000000),(93217/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmhlpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmhlpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmhlpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmhlpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmhlpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmhlpStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmppmppmpmhlpStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmppmppmpmhlpStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmppmppmpmhlpStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmppmppmpmHL (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((379167/1000000),(15019/25000)), ((74899/500000),(201211/500000)), ((640841/1000000),(440367/500000)), ((51/80),(907/1000)), ((640841/1000000),(440367/500000)), ((778407/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((241609/500000),(393867/500000)), ((246309/1000000),(17849/31250)), ((74899/500000),(70551/200000)), ((590353/1000000),(893069/1000000)), ((793759/1000000),(1)), ((127233/1000000),(516141/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmhlStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmhlStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmhlStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmhlStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmhlStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmhlStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,2,6) (by decide) (by decide) (by decide) (by decide) with hACP | hACP
+  · exact excluded_rmppmppmpmHLm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP
+  · exact excluded_rmppmppmpmHLp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP
+
+private theorem excluded_rmppmppmpmHHmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((192061/500000),(298083/500000)), ((75499/500000),(201211/500000)), ((103/160),(880703/1000000)), ((638401/1000000),(907/1000)), ((103/160),(880703/1000000)), ((196989/250000),(1)), ((220539/1000000),(533817/1000000)), ((129217/1000000),(170641/500000)), ((4369/8000),(787703/1000000)), ((266041/1000000),(28533/50000)), ((70551/200000),(270413/500000)), ((736401/1000000),(437097/500000)), ((405953/500000),(1)), ((127439/1000000),(453611/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false, Bracket.fact (1,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmhhmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmhhmmStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmppmpmhhmmStage0.excluded S hb hs0
+
+private theorem excluded_rmppmppmpmHHmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((192061/500000),(298083/500000)), ((75499/500000),(201211/500000)), ((103/160),(880703/1000000)), ((638401/1000000),(907/1000)), ((103/160),(880703/1000000)), ((196989/250000),(1)), ((220539/1000000),(533817/1000000)), ((129217/1000000),(170641/500000)), ((4369/8000),(787703/1000000)), ((266041/1000000),(28533/50000)), ((70551/200000),(270413/500000)), ((736401/1000000),(437097/500000)), ((405953/500000),(1)), ((127439/1000000),(453611/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) false))
+    (hBFP : SFact.Holds W (Bracket.fact (1,4,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false, Bracket.fact (1,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmhhmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmhhmpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmhhmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false, Bracket.fact (1,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmhhmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmhhmpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmhhmpStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false, Bracket.fact (1,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, hBFP, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmppmppmpmhhmpStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmppmppmpmhhmpStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmppmppmpmhhmpStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmppmppmpmHHm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((379167/1000000),(597411/1000000)), ((74899/500000),(201211/500000)), ((641869/1000000),(440367/500000)), ((51/80),(907/1000)), ((641869/1000000),(440367/500000)), ((195439/250000),(1)), ((171849/1000000),(592529/1000000)), ((63617/500000),(473627/1000000)), ((543517/1000000),(393867/500000)), ((248293/1000000),(17849/31250)), ((70551/200000),(272747/500000)), ((733419/1000000),(437097/500000)), ((10073/12500),(1)), ((127233/1000000),(469217/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmhhmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmhhmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmhhmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmhhmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmhhmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmhhmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,6) (by decide) (by decide) (by decide) (by decide) with hBFP | hBFP
+  · exact excluded_rmppmppmpmHHmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP hBFP
+  · exact excluded_rmppmppmpmHHmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP hBFP
+
+private theorem excluded_rmppmppmpmHHp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((379167/1000000),(597411/1000000)), ((74899/500000),(201211/500000)), ((641869/1000000),(440367/500000)), ((51/80),(907/1000)), ((641869/1000000),(440367/500000)), ((195439/250000),(1)), ((171849/1000000),(592529/1000000)), ((63617/500000),(473627/1000000)), ((543517/1000000),(393867/500000)), ((248293/1000000),(17849/31250)), ((70551/200000),(272747/500000)), ((733419/1000000),(437097/500000)), ((10073/12500),(1)), ((127233/1000000),(469217/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmhhpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmhhpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmhhpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmhhpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmhhpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmhhpStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, hACP, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmppmppmpmhhpStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmppmppmpmhhpStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmppmppmpmhhpStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmppmppmpmHH (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((379167/1000000),(15019/25000)), ((74899/500000),(201211/500000)), ((640841/1000000),(440367/500000)), ((51/80),(907/1000)), ((640841/1000000),(440367/500000)), ((778407/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((241609/500000),(393867/500000)), ((246309/1000000),(17849/31250)), ((70551/200000),(8683/15625)), ((590353/1000000),(893069/1000000)), ((793759/1000000),(1)), ((127233/1000000),(516141/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmhhStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmhhStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmppmppmpmhhStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmhhStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmhhStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppmpmhhStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,2,6) (by decide) (by decide) (by decide) (by decide) with hACP | hACP
+  · exact excluded_rmppmppmpmHHm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP
+  · exact excluded_rmppmppmpmHHp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS hACP
+
+private theorem excluded_rmppmppmpmH (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((379167/1000000),(638471/1000000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((16467/40000),(788577/1000000)), ((206333/1000000),(117717/200000)), ((21133/200000),(143449/250000)), ((89497/200000),(223627/250000)), ((365581/500000),(1)), ((119863/1000000),(276621/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmhStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmhStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmppmpmhStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmhStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmhStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppmppmpmhStage1.Coordinates.refined S hb0 hs1
+  rcases le_total (phys 10) ((70551/200000) : ℝ) with hL | hH
+  · exact excluded_rmppmppmpmHL S hc (hb1.restrict_upper 10 (70551/200000) (by decide +kernel) hL) hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+  · exact excluded_rmppmppmpmHH S hc (hb1.restrict_lower 10 (70551/200000) (by decide +kernel) hH) hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+
+private theorem excluded_rmppmppmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(20467/31250)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((513/1250),(788577/1000000)), ((2563/12500),(117717/200000)), ((21133/200000),(143449/250000)), ((220693/500000),(223627/250000)), ((365581/500000),(1)), ((119863/1000000),(566703/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmppmpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppmppmpmStage1.Coordinates.refined S hb0 hs1
+  rcases le_total (phys 0) ((379167/1000000) : ℝ) with hL | hH
+  · exact excluded_rmppmppmpmL S hc (hb1.restrict_upper 0 (379167/1000000) (by decide +kernel) hL) hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+  · exact excluded_rmppmppmpmH S hc (hb1.restrict_lower 0 (379167/1000000) (by decide +kernel) hH) hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+
+private theorem excluded_rmppmppmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(20467/31250)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((513/1250),(788577/1000000)), ((2563/12500),(117717/200000)), ((21133/200000),(143449/250000)), ((220693/500000),(223627/250000)), ((365581/500000),(1)), ((119863/1000000),(566703/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmppStage0.Signs.signs_hold S hc ht0
+  exact RmppmppmppStage0.excluded S hb hs0
+
+private theorem excluded_rmppmppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((102047/250000),(788577/1000000)), ((50699/250000),(117717/200000)), ((21133/200000),(143449/250000)), ((441321/1000000),(223627/250000)), ((365581/500000),(1)), ((119863/1000000),(566703/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmppmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppmppmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmppmppmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+  · exact excluded_rmppmppmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+
+private theorem excluded_rmppmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(117717/200000)), ((21133/200000),(143449/250000)), ((10339/31250),(223627/250000)), ((365581/500000),(1)), ((119863/1000000),(689673/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmppmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rmppmppmm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS
+  · exact excluded_rmppmppmp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS
+
+private theorem excluded_rmppmpppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((148759/1000000),(341761/500000)), ((27313/250000),(201211/500000)), ((573301/1000000),(881577/1000000)), ((608481/1000000),(907/1000)), ((573301/1000000),(881577/1000000)), ((608481/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((330043/1000000),(788577/1000000)), ((120413/1000000),(275737/500000)), ((27313/250000),(561247/1000000)), ((5621/15625),(223627/250000)), ((2289/3125),(1)), ((120413/1000000),(141301/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmpppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmpppmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmpppmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmpppmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmpppmmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppmpppmmStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmppmpppmmStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmppmpppmmStage2.Signs.signs_hold S hc ht2
+  exact RmppmpppmmStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmppmpppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((148759/1000000),(341761/500000)), ((27313/250000),(201211/500000)), ((573301/1000000),(881577/1000000)), ((608481/1000000),(907/1000)), ((573301/1000000),(881577/1000000)), ((608481/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((330043/1000000),(788577/1000000)), ((120413/1000000),(275737/500000)), ((27313/250000),(561247/1000000)), ((5621/15625),(223627/250000)), ((2289/3125),(1)), ((120413/1000000),(141301/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) false, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmpppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmpppmpStage0.Signs.signs_hold S hc ht0
+  exact RmppmpppmpStage0.excluded S hb hs0
+
+private theorem excluded_rmppmpppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(117717/200000)), ((21133/200000),(282323/500000)), ((10339/31250),(223627/250000)), ((365581/500000),(1)), ((119863/1000000),(689673/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmpppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmpppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmpppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmpppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmpppmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppmpppmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmppmpppmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBQS hHRS
+  · exact excluded_rmppmpppmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBQS hHRS
+
+private theorem excluded_rmppmppppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((33297/250000),(653629/1000000)), ((26821/250000),(69127/200000)), ((128743/200000),(20137/25000)), ((689149/1000000),(907/1000)), ((128743/200000),(20137/25000)), ((689149/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((4787/10000),(142497/200000)), ((81297/500000),(369837/1000000)), ((107289/1000000),(435751/1000000)), ((419423/1000000),(884551/1000000)), ((114271/125000),(1)), ((428901/1000000),(20211/31250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppppmStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmppppmStage0.excluded S hb hs0
+
+private theorem excluded_rmppmppppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((33297/250000),(653629/1000000)), ((26821/250000),(69127/200000)), ((128743/200000),(20137/25000)), ((689149/1000000),(907/1000)), ((128743/200000),(20137/25000)), ((689149/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((4787/10000),(142497/200000)), ((81297/500000),(369837/1000000)), ((107289/1000000),(435751/1000000)), ((419423/1000000),(884551/1000000)), ((114271/125000),(1)), ((428901/1000000),(20211/31250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmpppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmpppppStage0.Signs.signs_hold S hc hb ht0
+  exact RmppmpppppStage0.excluded S hb hs0
+
+private theorem excluded_rmppmpppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(117717/200000)), ((21133/200000),(282323/500000)), ((10339/31250),(223627/250000)), ((365581/500000),(1)), ((119863/1000000),(689673/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBQS : SFact.Holds W (Bracket.fact (1,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmppppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmppppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmppppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmppppStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmppmppppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmppmppppm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBQS hHRS
+  · exact excluded_rmppmppppp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBQS hHRS
+
+private theorem excluded_rmppmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(117717/200000)), ((21133/200000),(143449/250000)), ((10339/31250),(223627/250000)), ((365581/500000),(1)), ((119863/1000000),(689673/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmpppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmpppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmpppStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (1,7,9) (by decide) (by decide) (by decide) (by decide) with hBQS | hBQS
+  · exact excluded_rmppmpppm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBQS
+  · exact excluded_rmppmpppp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBQS
+
+private theorem excluded_rmppmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(201211/500000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(907/1000)), ((22883/40000),(881577/1000000)), ((606061/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((20401/62500),(788577/1000000)), ((119863/1000000),(117717/200000)), ((21133/200000),(143449/250000)), ((10339/31250),(223627/250000)), ((365581/500000),(1)), ((119863/1000000),(689673/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true)) : False := by
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmppmppm S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+  · exact excluded_rmppmppp S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+
+private theorem excluded_rmppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) false, Bracket.fact (2,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (3,5,8) (by decide) (by decide) (by decide) (by decide) with hEHR | hEHR
+  · exact excluded_rmppmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR
+  · exact excluded_rmppmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR
+
+private theorem excluded_rmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) false)) : False := by
+  rcases sign_cases S (2,4,7) (by decide) (by decide) (by decide) (by decide) with hCFQ | hCFQ
+  · exact excluded_rmppmm S hc hb hAEQ hAER hAFR hBEQ hCFQ
+  · exact excluded_rmppmp S hc hb hAEQ hAER hAFR hBEQ hCFQ
+
+private theorem excluded_rmpppmmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((79249/250000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((421369/1000000),(907/1000)), ((119863/1000000),(793217/1000000)), ((21133/200000),(17069/25000)), ((515429/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppmmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppmmmmStage0.Signs.signs_hold S hc ht0
+  exact RmpppmmmmStage0.excluded S hb hs0
+
+private theorem excluded_rmpppmmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((79249/250000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((421369/1000000),(907/1000)), ((119863/1000000),(793217/1000000)), ((21133/200000),(17069/25000)), ((515429/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppmmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppmmmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppmmmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppmmmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppmmmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpppmmmpStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpppmmmpStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpppmmmpStage2.Signs.signs_hold S hc ht2
+  exact RmpppmmmpStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpppmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((79249/250000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((421369/1000000),(907/1000)), ((119863/1000000),(793217/1000000)), ((21133/200000),(17069/25000)), ((10339/31250),(907/1000)), ((71/100),(1)), ((119863/1000000),(186569/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppmmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppmmmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rmpppmmmm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS
+  · exact excluded_rmpppmmmp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS
+
+private theorem excluded_rmpppmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((79249/250000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((421369/1000000),(907/1000)), ((119863/1000000),(793217/1000000)), ((21133/200000),(17069/25000)), ((10339/31250),(907/1000)), ((71/100),(1)), ((119863/1000000),(186569/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppmmpStage0.Signs.signs_hold S hc ht0
+  exact RmpppmmpStage0.excluded S hb hs0
+
+private theorem excluded_rmpppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((79249/250000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((421369/1000000),(907/1000)), ((119863/1000000),(793217/1000000)), ((21133/200000),(17069/25000)), ((10339/31250),(907/1000)), ((71/100),(1)), ((119863/1000000),(186569/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false)) : False := by
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmpppmmm S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+  · exact excluded_rmpppmmp S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+
+private theorem excluded_rmpppmpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(639163/1000000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((163943/500000),(881577/1000000)), ((497311/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((218141/500000),(907/1000)), ((120233/1000000),(325489/500000)), ((116557/1000000),(671903/1000000)), ((444897/1000000),(896161/1000000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppmpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppmpmmStage0.Signs.signs_hold S hc ht0
+  exact RmpppmpmmStage0.excluded S hb hs0
+
+private theorem excluded_rmpppmpmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(487657/1000000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((167511/500000),(218651/250000)), ((316103/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((440973/1000000),(907/1000)), ((148799/1000000),(2599/4000)), ((123701/1000000),(665099/1000000)), ((446293/1000000),(895503/1000000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppmpmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppmpmpmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppmpmpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppmpmpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppmpmpmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpppmpmpmStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpppmpmpmStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpppmpmpmStage2.Signs.signs_hold S hc ht2
+  exact RmpppmpmpmStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpppmpmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(487657/1000000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((167511/500000),(218651/250000)), ((316103/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((440973/1000000),(907/1000)), ((148799/1000000),(2599/4000)), ((123701/1000000),(665099/1000000)), ((446293/1000000),(895503/1000000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppmpmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppmpmppStage0.Signs.signs_hold S hc ht0
+  exact RmpppmpmppStage0.excluded S hb hs0
+
+private theorem excluded_rmpppmpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(639163/1000000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((163943/500000),(881577/1000000)), ((497311/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((218141/500000),(907/1000)), ((120233/1000000),(325489/500000)), ((116557/1000000),(671903/1000000)), ((444897/1000000),(896161/1000000)), ((71/100),(1)), ((119863/1000000),(157/250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppmpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppmpmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppmpmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppmpmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppmpmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpppmpmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpppmpmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+  · exact excluded_rmpppmpmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS hHRS
+
+private theorem excluded_rmpppmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((79249/250000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((421369/1000000),(907/1000)), ((119863/1000000),(793217/1000000)), ((21133/200000),(17069/25000)), ((10339/31250),(907/1000)), ((71/100),(1)), ((119863/1000000),(186569/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppmpmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppmpmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rmpppmpmm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS
+  · exact excluded_rmpppmpmp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHQS
+
+private theorem excluded_rmpppmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(614759/1000000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((337299/1000000),(881577/1000000)), ((514471/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((221749/500000),(221343/250000)), ((119863/1000000),(309807/500000)), ((3939/31250),(671019/1000000)), ((351197/1000000),(447639/500000)), ((71/100),(1)), ((119863/1000000),(73989/100000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppmppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppmppmStage0.Signs.signs_hold S hc ht0
+  exact RmpppmppmStage0.excluded S hb hs0
+
+private theorem excluded_rmpppmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(614759/1000000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((337299/1000000),(881577/1000000)), ((514471/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((221749/500000),(221343/250000)), ((119863/1000000),(309807/500000)), ((3939/31250),(671019/1000000)), ((351197/1000000),(447639/500000)), ((71/100),(1)), ((119863/1000000),(73989/100000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppmpppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppmpppStage0.Signs.signs_hold S hc ht0
+  exact RmpppmpppStage0.excluded S hb hs0
+
+private theorem excluded_rmpppmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((79249/250000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((421369/1000000),(907/1000)), ((119863/1000000),(793217/1000000)), ((21133/200000),(17069/25000)), ((10339/31250),(907/1000)), ((71/100),(1)), ((119863/1000000),(186569/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppmppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppmppStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpppmppm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHRS
+  · exact excluded_rmpppmppp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hHRS
+
+private theorem excluded_rmpppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((79249/250000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((421369/1000000),(907/1000)), ((119863/1000000),(793217/1000000)), ((21133/200000),(17069/25000)), ((10339/31250),(907/1000)), ((71/100),(1)), ((119863/1000000),(186569/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true)) : False := by
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmpppmpm S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+  · exact excluded_rmpppmpp S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+
+private theorem excluded_rmpppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpppmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (3,5,8) (by decide) (by decide) (by decide) (by decide) with hEHR | hEHR
+  · exact excluded_rmpppmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR
+  · exact excluded_rmpppmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR
+
+private theorem excluded_rmppppmmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(290301/500000)), ((471817/1000000),(881577/1000000)), ((83193/200000),(907/1000)), ((471817/1000000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((16731/62500),(788577/1000000)), ((188467/1000000),(336001/500000)), ((21133/200000),(57221/100000)), ((517677/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(121213/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppppmmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppppmmmmStage0.Signs.signs_hold S hc ht0
+  exact RmppppmmmmStage0.excluded S hb hs0
+
+private theorem excluded_rmppppmmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(290301/500000)), ((471817/1000000),(881577/1000000)), ((83193/200000),(907/1000)), ((471817/1000000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((16731/62500),(788577/1000000)), ((188467/1000000),(336001/500000)), ((21133/200000),(57221/100000)), ((517677/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(121213/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppppmmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppppmmmpStage0.Signs.signs_hold S hc ht0
+  exact RmppppmmmpStage0.excluded S hb hs0
+
+private theorem excluded_rmppppmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((471817/1000000),(881577/1000000)), ((83193/200000),(907/1000)), ((471817/1000000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((3731/20000),(788577/1000000)), ((188467/1000000),(336219/500000)), ((21133/200000),(35777/62500)), ((517677/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(121213/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppppmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppppmmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppppmmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppppmmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppppmmmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppppmmmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rmppppmmmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS
+  · exact excluded_rmppppmmmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS
+
+private theorem excluded_rmppppmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((471817/1000000),(881577/1000000)), ((83193/200000),(907/1000)), ((471817/1000000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((3731/20000),(788577/1000000)), ((188467/1000000),(336219/500000)), ((21133/200000),(35777/62500)), ((517677/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(121213/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppppmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppppmmpStage0.Signs.signs_hold S hc ht0
+  exact RmppppmmpStage0.excluded S hb hs0
+
+private theorem excluded_rmppppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((45169/100000),(881577/1000000)), ((83193/200000),(907/1000)), ((45169/100000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((170457/1000000),(788577/1000000)), ((119863/1000000),(188523/250000)), ((21133/200000),(580613/1000000)), ((10339/31250),(907/1000)), ((71/100),(1)), ((119863/1000000),(184347/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppppmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppppmmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (1,4,7) (by decide) (by decide) (by decide) (by decide) with hBFQ | hBFQ
+  · exact excluded_rmppppmmm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ
+  · exact excluded_rmppppmmp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ
+
+private theorem excluded_rmppppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((45169/100000),(881577/1000000)), ((83193/200000),(907/1000)), ((45169/100000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((170457/1000000),(788577/1000000)), ((119863/1000000),(188523/250000)), ((21133/200000),(580613/1000000)), ((10339/31250),(907/1000)), ((71/100),(1)), ((119863/1000000),(184347/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppppmpStage0.Signs.signs_hold S hc ht0
+  exact RmppppmpStage0.excluded S hb hs0
+
+private theorem excluded_rmppppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((45169/100000),(881577/1000000)), ((83193/200000),(907/1000)), ((45169/100000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((170457/1000000),(788577/1000000)), ((119863/1000000),(188523/250000)), ((21133/200000),(580613/1000000)), ((10339/31250),(907/1000)), ((71/100),(1)), ((119863/1000000),(184347/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false)) : False := by
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmppppmm S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+  · exact excluded_rmppppmp S hc hb hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+
+private theorem excluded_rmpppppmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(290301/500000)), ((463943/1000000),(881577/1000000)), ((83193/200000),(907/1000)), ((463943/1000000),(881577/1000000)), ((449143/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((66553/250000),(788577/1000000)), ((188467/1000000),(667593/1000000)), ((21133/200000),(580613/1000000)), ((426129/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(121213/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmmStage0.Signs.signs_hold S hc ht0
+  exact RmpppppmmmStage0.excluded S hb hs0
+
+private theorem excluded_rmpppppmmpmLm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(756997/2000000)), ((21139/200000),(290301/500000)), ((576479/1000000),(881577/1000000)), ((469191/1000000),(907/1000)), ((576479/1000000),(881577/1000000)), ((614811/1000000),(1)), ((21133/200000),(682909/1000000)), ((119863/1000000),(774649/1000000)), ((298907/1000000),(788577/1000000)), ((212863/1000000),(65741/100000)), ((21133/200000),(579557/1000000)), ((44629/100000),(223627/250000)), ((91873/125000),(1)), ((119863/1000000),(277863/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hBEP : SFact.Holds W (Bracket.fact (1,3,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmpmlmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmpmlmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpppppmmpmlmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmmpmlmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmmpmlmStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmpppppmmpmlmStage1.excluded S hb0 hs1
+
+private theorem excluded_rmpppppmmpmLpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(153/500)), ((21139/200000),(72207/125000)), ((651099/1000000),(881577/1000000)), ((21201/40000),(907/1000)), ((651099/1000000),(881577/1000000)), ((813863/1000000),(1)), ((21133/200000),(140679/250000)), ((128101/500000),(774649/1000000)), ((8207/25000),(788577/1000000)), ((212863/1000000),(164277/250000)), ((91009/500000),(579291/1000000)), ((233989/500000),(890073/1000000)), ((799743/1000000),(1)), ((119863/1000000),(549573/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hBEP : SFact.Holds W (Bracket.fact (1,3,6) true))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) true, Bracket.fact (0,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, hAFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmpmlpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmpmlpmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpppppmmpmlpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) true, Bracket.fact (0,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, hAFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmmpmlpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmmpmlpmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpppppmmpmlpmStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) true, Bracket.fact (0,4,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, hAFP, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpppppmmpmlpmStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpppppmmpmlpmStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmpppppmmpmlpmStage2.excluded S hb1 hs2
+
+private theorem excluded_rmpppppmmpmLpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(153/500)), ((21139/200000),(72207/125000)), ((651099/1000000),(881577/1000000)), ((21201/40000),(907/1000)), ((651099/1000000),(881577/1000000)), ((813863/1000000),(1)), ((21133/200000),(140679/250000)), ((128101/500000),(774649/1000000)), ((8207/25000),(788577/1000000)), ((212863/1000000),(164277/250000)), ((91009/500000),(579291/1000000)), ((233989/500000),(890073/1000000)), ((799743/1000000),(1)), ((119863/1000000),(549573/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hBEP : SFact.Holds W (Bracket.fact (1,3,6) true))
+    (hAFP : SFact.Holds W (Bracket.fact (0,4,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) true, Bracket.fact (0,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, hAFP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmpmlppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmpmlppStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpppppmmpmlppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) true, Bracket.fact (0,4,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, hAFP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmmpmlppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmmpmlppStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmpppppmmpmlppStage1.excluded S hb0 hs1
+
+private theorem excluded_rmpppppmmpmLp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(756997/2000000)), ((21139/200000),(290301/500000)), ((576479/1000000),(881577/1000000)), ((469191/1000000),(907/1000)), ((576479/1000000),(881577/1000000)), ((614811/1000000),(1)), ((21133/200000),(682909/1000000)), ((119863/1000000),(774649/1000000)), ((298907/1000000),(788577/1000000)), ((212863/1000000),(65741/100000)), ((21133/200000),(579557/1000000)), ((44629/100000),(223627/250000)), ((91873/125000),(1)), ((119863/1000000),(277863/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hBEP : SFact.Holds W (Bracket.fact (1,3,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmpmlpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmpmlpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpppppmmpmlpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmmpmlpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmmpmlpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpppppmmpmlpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,4,6) (by decide) (by decide) (by decide) (by decide) with hAFP | hAFP
+  · exact excluded_rmpppppmmpmLpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS hHRS hBEP hAFP
+  · exact excluded_rmpppppmmpmLpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS hHRS hBEP hAFP
+
+private theorem excluded_rmpppppmmpmL (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(756997/2000000)), ((21139/200000),(290301/500000)), ((493/1000),(881577/1000000)), ((83193/200000),(907/1000)), ((493/1000),(881577/1000000)), ((482729/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((8811/31250),(788577/1000000)), ((193601/1000000),(666129/1000000)), ((21133/200000),(580459/1000000)), ((85523/200000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(557673/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmpmlStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmpmlStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppppmmpmlStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmmpmlStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmmpmlStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpppppmmpmlStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,3,6) (by decide) (by decide) (by decide) (by decide) with hBEP | hBEP
+  · exact excluded_rmpppppmmpmLm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS hHRS hBEP
+  · exact excluded_rmpppppmmpmLp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS hHRS hBEP
+
+private theorem excluded_rmpppppmmpmHm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((756997/2000000),(318567/500000)), ((149637/1000000),(57867/100000)), ((78003/125000),(880739/1000000)), ((254817/500000),(907/1000)), ((78003/125000),(880739/1000000)), ((363709/500000),(1)), ((149637/1000000),(675709/1000000)), ((127201/1000000),(26569/50000)), ((356969/1000000),(787739/1000000)), ((241011/1000000),(644421/1000000)), ((149637/1000000),(57959/100000)), ((589679/1000000),(223271/250000)), ((779289/1000000),(1)), ((127201/1000000),(551901/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hBEP : SFact.Holds W (Bracket.fact (1,3,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmpmhmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmpmhmStage0.Signs.signs_hold S hc hb ht0
+  exact RmpppppmmpmhmStage0.Coordinates.excluded S hb hs0
+
+private theorem excluded_rmpppppmmpmHpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((410779/1000000),(318567/500000)), ((210719/1000000),(114151/200000)), ((639127/1000000),(878879/1000000)), ((368383/500000),(907/1000)), ((639127/1000000),(866667/1000000)), ((771127/1000000),(1)), ((31567/200000),(268019/500000)), ((34797/250000),(3237/6250)), ((103857/250000),(782703/1000000)), ((52151/200000),(635173/1000000)), ((31567/200000),(135863/250000)), ((625393/1000000),(446161/500000)), ((398521/500000),(1)), ((34797/250000),(548559/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hBEP : SFact.Holds W (Bracket.fact (1,3,6) true))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) true, Bracket.fact (0,2,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmpmhpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmpmhpmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpppppmmpmhpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) true, Bracket.fact (0,2,6) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, hACP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmmpmhpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmmpmhpmStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmpppppmmpmhpmStage1.excluded S hb0 hs1
+
+private theorem excluded_rmpppppmmpmHpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((410779/1000000),(318567/500000)), ((210719/1000000),(114151/200000)), ((639127/1000000),(878879/1000000)), ((368383/500000),(907/1000)), ((639127/1000000),(866667/1000000)), ((771127/1000000),(1)), ((31567/200000),(268019/500000)), ((34797/250000),(3237/6250)), ((103857/250000),(782703/1000000)), ((52151/200000),(635173/1000000)), ((31567/200000),(135863/250000)), ((625393/1000000),(446161/500000)), ((398521/500000),(1)), ((34797/250000),(548559/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hBEP : SFact.Holds W (Bracket.fact (1,3,6) true))
+    (hACP : SFact.Holds W (Bracket.fact (0,2,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) true, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, hACP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmpmhppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmpmhppStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpppppmmpmhppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) true, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, hACP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmmpmhppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmmpmhppStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpppppmmpmhppStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) true, Bracket.fact (0,2,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, hACP, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpppppmmpmhppStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpppppmmpmhppStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmpppppmmpmhppStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpppppmmpmHp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((756997/2000000),(318567/500000)), ((149637/1000000),(57867/100000)), ((78003/125000),(880739/1000000)), ((254817/500000),(907/1000)), ((78003/125000),(880739/1000000)), ((363709/500000),(1)), ((149637/1000000),(675709/1000000)), ((127201/1000000),(26569/50000)), ((356969/1000000),(787739/1000000)), ((241011/1000000),(644421/1000000)), ((149637/1000000),(57959/100000)), ((589679/1000000),(223271/250000)), ((779289/1000000),(1)), ((127201/1000000),(551901/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false))
+    (hBEP : SFact.Holds W (Bracket.fact (1,3,6) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmpmhpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmpmhpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpppppmmpmhpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false, Bracket.fact (1,3,6) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, hBEP, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmmpmhpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmmpmhpStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpppppmmpmhpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,2,6) (by decide) (by decide) (by decide) (by decide) with hACP | hACP
+  · exact excluded_rmpppppmmpmHpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS hHRS hBEP hACP
+  · exact excluded_rmpppppmmpmHpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS hHRS hBEP hACP
+
+private theorem excluded_rmpppppmmpmH (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((756997/2000000),(318567/500000)), ((21139/200000),(290301/500000)), ((493/1000),(881577/1000000)), ((83193/200000),(907/1000)), ((493/1000),(881577/1000000)), ((482729/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((8811/31250),(788577/1000000)), ((193601/1000000),(666129/1000000)), ((21133/200000),(580459/1000000)), ((85523/200000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(557673/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmpmhStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmpmhStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpppppmmpmhStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmmpmhStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmmpmhStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpppppmmpmhStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,3,6) (by decide) (by decide) (by decide) (by decide) with hBEP | hBEP
+  · exact excluded_rmpppppmmpmHm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS hHRS hBEP
+  · exact excluded_rmpppppmmpmHp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS hHRS hBEP
+
+private theorem excluded_rmpppppmmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(32739/50000)), ((21139/200000),(290301/500000)), ((478257/1000000),(881577/1000000)), ((83193/200000),(907/1000)), ((478257/1000000),(881577/1000000)), ((465083/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((54019/200000),(788577/1000000)), ((5989/31250),(20851/31250)), ((21133/200000),(290259/500000)), ((213563/500000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(121213/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmpmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppppmmpmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmmpmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmmpmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpppppmmpmStage1.Coordinates.refined S hb0 hs1
+  rcases le_total (phys 0) ((756997/2000000) : ℝ) with hL | hH
+  · exact excluded_rmpppppmmpmL S hc (hb1.restrict_upper 0 (756997/2000000) (by decide +kernel) hL) hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS hHRS
+  · exact excluded_rmpppppmmpmH S hc (hb1.restrict_lower 0 (756997/2000000) (by decide +kernel) hH) hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS hHRS
+
+private theorem excluded_rmpppppmmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(32739/50000)), ((21139/200000),(290301/500000)), ((478257/1000000),(881577/1000000)), ((83193/200000),(907/1000)), ((478257/1000000),(881577/1000000)), ((465083/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((54019/200000),(788577/1000000)), ((5989/31250),(20851/31250)), ((21133/200000),(290259/500000)), ((213563/500000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(121213/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmppStage0.Signs.signs_hold S hc ht0
+  exact RmpppppmmppStage0.excluded S hb hs0
+
+private theorem excluded_rmpppppmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(290301/500000)), ((463943/1000000),(881577/1000000)), ((83193/200000),(907/1000)), ((463943/1000000),(881577/1000000)), ((449143/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((66553/250000),(788577/1000000)), ((188467/1000000),(667593/1000000)), ((21133/200000),(580613/1000000)), ((426129/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(121213/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppppmmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpppppmmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpppppmmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS hHRS
+  · exact excluded_rmpppppmmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS hHRS
+
+private theorem excluded_rmpppppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((45169/100000),(881577/1000000)), ((83193/200000),(907/1000)), ((45169/100000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((541/3125),(788577/1000000)), ((188467/1000000),(543/800)), ((21133/200000),(580613/1000000)), ((419329/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(121213/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppppmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpppppmmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rmpppppmmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS
+  · exact excluded_rmpppppmmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS
+
+private theorem excluded_rmpppppmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((350851/500000),(881577/1000000)), ((563917/1000000),(907/1000)), ((350851/500000),(881577/1000000)), ((563917/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((284847/1000000),(687953/1000000)), ((106511/500000),(327533/500000)), ((21133/200000),(67233/125000)), ((89267/200000),(223627/250000)), ((843659/1000000),(1)), ((119863/1000000),(18601/31250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) true, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmpmStage0.Signs.signs_hold S hc hb ht0
+  exact RmpppppmpmStage0.excluded S hb hs0
+
+private theorem excluded_rmpppppmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(648549/1000000)), ((21139/200000),(589857/1000000)), ((702827/1000000),(881577/1000000)), ((112923/200000),(907/1000)), ((702827/1000000),(881577/1000000)), ((112923/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((290933/1000000),(687737/1000000)), ((215731/1000000),(26173/40000)), ((21133/200000),(6701/12500)), ((111841/250000),(223627/250000)), ((168927/200000),(1)), ((119863/1000000),(594051/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) true, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmppmStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpppppmppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) true, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmppmStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpppppmppmStage1.Coordinates.refined S hb0 hs1
+  have ha2 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) true, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht2 : AllHold (SFact.Holds W) RmpppppmppmStage2.Signs.holds0 := (root_signs S hc).append ha2
+  have hs2 := RmpppppmppmStage2.Signs.signs_hold S hc hb1 ht2
+  exact RmpppppmppmStage2.Weights.excluded S hb1 hs2
+
+private theorem excluded_rmpppppmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(648549/1000000)), ((21139/200000),(589857/1000000)), ((702827/1000000),(881577/1000000)), ((112923/200000),(907/1000)), ((702827/1000000),(881577/1000000)), ((112923/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((290933/1000000),(687737/1000000)), ((215731/1000000),(26173/40000)), ((21133/200000),(6701/12500)), ((111841/250000),(223627/250000)), ((168927/200000),(1)), ((119863/1000000),(594051/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) true, Bracket.fact (5,7,9) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmpppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmpppStage0.Signs.signs_hold S hc hb ht0
+  exact RmpppppmpppStage0.excluded S hb hs0
+
+private theorem excluded_rmpppppmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((350851/500000),(881577/1000000)), ((563917/1000000),(907/1000)), ((350851/500000),(881577/1000000)), ((563917/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((284847/1000000),(687953/1000000)), ((106511/500000),(327533/500000)), ((21133/200000),(67233/125000)), ((89267/200000),(223627/250000)), ((843659/1000000),(1)), ((119863/1000000),(18601/31250))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) true, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmppStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RmpppppmppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) true, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmppStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpppppmppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpppppmppm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS hHRS
+  · exact excluded_rmpppppmppp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS hHRS
+
+private theorem excluded_rmpppppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((45169/100000),(881577/1000000)), ((83193/200000),(907/1000)), ((45169/100000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((541/3125),(788577/1000000)), ((188467/1000000),(543/800)), ((21133/200000),(580613/1000000)), ((419329/1000000),(448587/500000)), ((71/100),(1)), ((119863/1000000),(121213/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppppmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false, Bracket.fact (1,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmpppppmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rmpppppmpm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS
+  · exact excluded_rmpppppmpp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHQS
+
+private theorem excluded_rmpppppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((45169/100000),(881577/1000000)), ((83193/200000),(907/1000)), ((45169/100000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((541/3125),(788577/1000000)), ((119863/1000000),(543/800)), ((21133/200000),(580613/1000000)), ((10339/31250),(448587/500000)), ((71/100),(1)), ((119863/1000000),(10856/15625))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppppmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (1,4,7) (by decide) (by decide) (by decide) (by decide) with hBFQ | hBFQ
+  · exact excluded_rmpppppmm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ
+  · exact excluded_rmpppppmp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ
+
+private theorem excluded_rmppppppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((457237/1000000),(881577/1000000)), ((83193/200000),(907/1000)), ((457237/1000000),(881577/1000000)), ((88409/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((281823/1000000),(788577/1000000)), ((119863/1000000),(626253/1000000)), ((21133/200000),(140899/250000)), ((10339/31250),(448587/500000)), ((71/100),(1)), ((119863/1000000),(10856/15625))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppppppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppppppmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppppppmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) false, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHRS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppppppmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppppppmmStage1.Signs.signs_hold S hc hb0 ht1
+  exact RmppppppmmStage1.excluded S hb0 hs1
+
+private theorem excluded_rmppppppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((457237/1000000),(881577/1000000)), ((83193/200000),(907/1000)), ((457237/1000000),(881577/1000000)), ((88409/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((281823/1000000),(788577/1000000)), ((119863/1000000),(626253/1000000)), ((21133/200000),(140899/250000)), ((10339/31250),(448587/500000)), ((71/100),(1)), ((119863/1000000),(10856/15625))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) false, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppppppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppppppmpStage0.Signs.signs_hold S hc ht0
+  exact RmppppppmpStage0.excluded S hb hs0
+
+private theorem excluded_rmppppppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((45169/100000),(881577/1000000)), ((83193/200000),(907/1000)), ((45169/100000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((2876/15625),(788577/1000000)), ((119863/1000000),(313713/500000)), ((21133/200000),(282321/500000)), ((10339/31250),(448587/500000)), ((71/100),(1)), ((119863/1000000),(10856/15625))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppppppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppppppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppppppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppppppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppppppmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppppppmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmppppppmm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHRS
+  · exact excluded_rmppppppmp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHRS
+
+private theorem excluded_rmpppppppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((63897/500000),(335227/500000)), ((14861/125000),(589857/1000000)), ((713113/1000000),(845931/1000000)), ((78443/125000),(907/1000)), ((713113/1000000),(845931/1000000)), ((78443/125000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((388551/1000000),(19887/31250)), ((280107/1000000),(33963/62500)), ((2743/25000),(113759/250000)), ((58689/125000),(111269/125000)), ((911607/1000000),(1)), ((2427/8000),(582831/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) true, Bracket.fact (5,8,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppppmStage0.Signs.signs_hold S hc hb ht0
+  exact RmpppppppmStage0.excluded S hb hs0
+
+private theorem excluded_rmpppppppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((63897/500000),(335227/500000)), ((14861/125000),(589857/1000000)), ((713113/1000000),(845931/1000000)), ((78443/125000),(907/1000)), ((713113/1000000),(845931/1000000)), ((78443/125000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((388551/1000000),(19887/31250)), ((280107/1000000),(33963/62500)), ((2743/25000),(113759/250000)), ((58689/125000),(111269/125000)), ((911607/1000000),(1)), ((2427/8000),(582831/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true))
+    (hHRS : SFact.Holds W (Bracket.fact (5,8,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) true, Bracket.fact (5,8,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, hHRS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppppppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppppppppStage0.Signs.signs_hold S hc hb ht0
+  exact RmppppppppStage0.excluded S hb hs0
+
+private theorem excluded_rmppppppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((45169/100000),(881577/1000000)), ((83193/200000),(907/1000)), ((45169/100000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((2876/15625),(788577/1000000)), ((119863/1000000),(313713/500000)), ((21133/200000),(282321/500000)), ((10339/31250),(448587/500000)), ((71/100),(1)), ((119863/1000000),(10856/15625))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppppppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true, Bracket.fact (1,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, hBFQ, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmpppppppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmpppppppStage1.Signs.signs_hold S hc hb0 ht1
+  have hb1 := RmpppppppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,8,9) (by decide) (by decide) (by decide) (by decide) with hHRS | hHRS
+  · exact excluded_rmpppppppm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHRS
+  · exact excluded_rmpppppppp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ hHRS
+
+private theorem excluded_rmpppppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((45169/100000),(881577/1000000)), ((83193/200000),(907/1000)), ((45169/100000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((541/3125),(788577/1000000)), ((119863/1000000),(543/800)), ((21133/200000),(580613/1000000)), ((10339/31250),(448587/500000)), ((71/100),(1)), ((119863/1000000),(10856/15625))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true))
+    (hAQS : SFact.Holds W (Bracket.fact (0,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true, Bracket.fact (0,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, hAQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppppppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppppppStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (1,4,7) (by decide) (by decide) (by decide) (by decide) with hBFQ | hBFQ
+  · exact excluded_rmppppppm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ
+  · exact excluded_rmppppppp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS hBFQ
+
+private theorem excluded_rmppppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(341761/500000)), ((21139/200000),(589857/1000000)), ((45169/100000),(881577/1000000)), ((83193/200000),(907/1000)), ((45169/100000),(881577/1000000)), ((436341/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((170457/1000000),(788577/1000000)), ((119863/1000000),(188523/250000)), ((21133/200000),(580613/1000000)), ((10339/31250),(907/1000)), ((71/100),(1)), ((119863/1000000),(184347/250000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmpppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmpppppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmpppppStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (0,7,9) (by decide) (by decide) (by decide) (by decide) with hAQS | hAQS
+  · exact excluded_rmpppppm S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+  · exact excluded_rmpppppp S hc hb0 hAEQ hAER hAFR hBEQ hCFQ hEHR hAQS
+
+private theorem excluded_rmpppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RmppppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RmppppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RmppppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) false, Bracket.fact (0,3,8) true, Bracket.fact (0,4,8) true, Bracket.fact (1,3,7) true, Bracket.fact (2,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAER, hAFR, hBEQ, hCFQ, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RmppppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RmppppStage1.Signs.signs_hold S hc ht1
+  have hb1 := RmppppStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (3,5,8) (by decide) (by decide) (by decide) (by decide) with hEHR | hEHR
+  · exact excluded_rmppppm S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR
+  · exact excluded_rmppppp S hc hb1 hAEQ hAER hAFR hBEQ hCFQ hEHR
+
+private theorem excluded_rmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hBEQ : SFact.Holds W (Bracket.fact (1,3,7) true)) : False := by
+  rcases sign_cases S (2,4,7) (by decide) (by decide) (by decide) (by decide) with hCFQ | hCFQ
+  · exact excluded_rmpppm S hc hb hAEQ hAER hAFR hBEQ hCFQ
+  · exact excluded_rmpppp S hc hb hAEQ hAER hAFR hBEQ hCFQ
+
+private theorem excluded_rmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true)) : False := by
+  rcases sign_cases S (1,3,7) (by decide) (by decide) (by decide) (by decide) with hBEQ | hBEQ
+  · exact excluded_rmppm S hc hb hAEQ hAER hAFR hBEQ
+  · exact excluded_rmppp S hc hb hAEQ hAER hAFR hBEQ
+
+private theorem excluded_rmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false))
+    (hAER : SFact.Holds W (Bracket.fact (0,3,8) true)) : False := by
+  rcases sign_cases S (0,4,8) (by decide) (by decide) (by decide) (by decide) with hAFR | hAFR
+  · exact excluded_rmpm S hc hb hAEQ hAER hAFR
+  · exact excluded_rmpp S hc hb hAEQ hAER hAFR
+
+private theorem excluded_rm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) false)) : False := by
+  rcases sign_cases S (0,3,8) (by decide) (by decide) (by decide) (by decide) with hAER | hAER
+  · exact excluded_rmm S hc hb hAEQ hAER
+  · exact excluded_rmp S hc hb hAEQ hAER
+
+private theorem excluded_rpmmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hCFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmmmmStage0.Signs.signs_hold S hc ht0
+  exact RpmmmmStage0.excluded S hb hs0
+
+private theorem excluded_rpmmmpmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((30509/250000),(285053/1000000)), ((106177/1000000),(375891/1000000)), ((127039/250000),(867503/1000000)), ((416189/1000000),(821691/1000000)), ((106177/1000000),(569451/1000000)), ((63201/125000),(498559/500000)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((428043/1000000),(226703/250000)), ((85199/250000),(92963/125000)), ((199177/1000000),(612731/1000000)), ((543731/1000000),(907/1000)), ((800177/1000000),(1)), ((24417/200000),(317451/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hCFR, hEHR, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmmmpmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmmmpmmmStage0.Signs.signs_hold S hc hb ht0
+  exact RpmmmpmmmStage0.excluded S hb hs0
+
+private theorem excluded_rpmmmpmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((30509/250000),(285053/1000000)), ((106177/1000000),(375891/1000000)), ((127039/250000),(867503/1000000)), ((416189/1000000),(821691/1000000)), ((106177/1000000),(569451/1000000)), ((63201/125000),(498559/500000)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((428043/1000000),(226703/250000)), ((85199/250000),(92963/125000)), ((199177/1000000),(612731/1000000)), ((543731/1000000),(907/1000)), ((800177/1000000),(1)), ((24417/200000),(317451/500000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hCFR, hEHR, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmmmpmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmmmpmmpStage0.Signs.signs_hold S hc hb ht0
+  have hb0 := RpmmmpmmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (1,4,8) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hCFR, hEHR, hBFR, hHQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RpmmmpmmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RpmmmpmmpStage1.Signs.signs_hold S hc hb0 ht1
+  exact RpmmmpmmpStage1.excluded S hb0 hs1
+
+private theorem excluded_rpmmmpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(11491/40000)), ((21139/200000),(278923/500000)), ((214713/500000),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(15283/25000)), ((438147/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((36521/100000),(907/1000)), ((320993/1000000),(873039/1000000)), ((153327/1000000),(324461/500000)), ((2067/4000),(907/1000)), ((788513/1000000),(1)), ((119863/1000000),(744007/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (1,4,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hCFR, hEHR, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmmmpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmmmpmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RpmmmpmmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rpmmmpmmm S hc hb0 hAEQ hAFQ hAFR hCFQ hCFR hEHR hBFR hHQS
+  · exact excluded_rpmmmpmmp S hc hb0 hAEQ hAFQ hAFR hCFQ hCFR hEHR hBFR hHQS
+
+private theorem excluded_rpmmmpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(11491/40000)), ((21139/200000),(278923/500000)), ((214713/500000),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(15283/25000)), ((438147/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((36521/100000),(907/1000)), ((320993/1000000),(873039/1000000)), ((153327/1000000),(324461/500000)), ((2067/4000),(907/1000)), ((788513/1000000),(1)), ((119863/1000000),(744007/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hBFR : SFact.Holds W (Bracket.fact (1,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false, Bracket.fact (1,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hCFR, hEHR, hBFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmmmpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmmmpmpStage0.Signs.signs_hold S hc ht0
+  exact RpmmmpmpStage0.excluded S hb hs0
+
+private theorem excluded_rpmmmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(58137/200000)), ((21139/200000),(140411/250000)), ((106407/250000),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(621621/1000000)), ((106987/250000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((170127/500000),(907/1000)), ((78403/250000),(875357/1000000)), ((144701/1000000),(672917/1000000)), ((444933/1000000),(907/1000)), ((788513/1000000),(1)), ((119863/1000000),(149017/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hCFR, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmmmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmmmpmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RpmmmpmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (1,4,8) (by decide) (by decide) (by decide) (by decide) with hBFR | hBFR
+  · exact excluded_rpmmmpmm S hc hb0 hAEQ hAFQ hAFR hCFQ hCFR hEHR hBFR
+  · exact excluded_rpmmmpmp S hc hb0 hAEQ hAFQ hAFR hCFQ hCFR hEHR hBFR
+
+private theorem excluded_rpmmmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(58137/200000)), ((21139/200000),(140411/250000)), ((106407/250000),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(621621/1000000)), ((106987/250000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((170127/500000),(907/1000)), ((78403/250000),(875357/1000000)), ((144701/1000000),(672917/1000000)), ((444933/1000000),(907/1000)), ((788513/1000000),(1)), ((119863/1000000),(149017/200000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true, Bracket.fact (3,5,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hCFR, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmmmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmmmppStage0.Signs.signs_hold S hc ht0
+  exact RpmmmppStage0.excluded S hb hs0
+
+private theorem excluded_rpmmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hCFR : SFact.Holds W (Bracket.fact (2,4,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hCFR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmmmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RpmmmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) false, Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hCFR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RpmmmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RpmmmpStage1.Signs.signs_hold S hc ht1
+  have hb1 := RpmmmpStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (3,5,8) (by decide) (by decide) (by decide) (by decide) with hEHR | hEHR
+  · exact excluded_rpmmmpm S hc hb1 hAEQ hAFQ hAFR hCFQ hCFR hEHR
+  · exact excluded_rpmmmpp S hc hb1 hAEQ hAFQ hAFR hCFQ hCFR hEHR
+
+private theorem excluded_rpmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false)) : False := by
+  rcases sign_cases S (2,4,8) (by decide) (by decide) (by decide) (by decide) with hCFR | hCFR
+  · exact excluded_rpmmmm S hc hb hAEQ hAFQ hAFR hCFQ hCFR
+  · exact excluded_rpmmmp S hc hb hAEQ hAFQ hAFR hCFQ hCFR
+
+private theorem excluded_rpmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) false, Bracket.fact (2,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmmpStage0.Signs.signs_hold S hc ht0
+  exact RpmmpStage0.excluded S hb hs0
+
+private theorem excluded_rpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) false)) : False := by
+  rcases sign_cases S (2,4,7) (by decide) (by decide) (by decide) (by decide) with hCFQ | hCFQ
+  · exact excluded_rpmmm S hc hb hAEQ hAFQ hAFR hCFQ
+  · exact excluded_rpmmp S hc hb hAEQ hAFQ hAFR hCFQ
+
+private theorem excluded_rpmpmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((61707/500000),(110567/250000)), ((106093/1000000),(65509/125000)), ((96859/250000),(107397/125000)), ((8323/20000),(78163/100000)), ((96859/250000),(809809/1000000)), ((340573/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((120109/250000),(907/1000)), ((89213/250000),(28299/40000)), ((175251/1000000),(617801/1000000)), ((305193/500000),(907/1000)), ((71/100),(1)), ((123439/1000000),(602831/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmpmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmpmmmStage0.Signs.signs_hold S hc ht0
+  exact RpmpmmmStage0.excluded S hb hs0
+
+private theorem excluded_rpmpmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((61707/500000),(110567/250000)), ((106093/1000000),(65509/125000)), ((96859/250000),(107397/125000)), ((8323/20000),(78163/100000)), ((96859/250000),(809809/1000000)), ((340573/500000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((120109/250000),(907/1000)), ((89213/250000),(28299/40000)), ((175251/1000000),(617801/1000000)), ((305193/500000),(907/1000)), ((71/100),(1)), ((123439/1000000),(602831/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmpmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmpmmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RpmpmmpStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, hHQS, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RpmpmmpStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RpmpmmpStage1.Signs.signs_hold S hc ht1
+  exact RpmpmmpStage1.Weights.excluded S hb0 hs1
+
+private theorem excluded_rpmpmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmpmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmpmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RpmpmmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RpmpmmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RpmpmmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RpmpmmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rpmpmmm S hc hb1 hAEQ hAFQ hAFR hCFQ hEHR hHQS
+  · exact excluded_rpmpmmp S hc hb1 hAEQ hAFQ hAFR hCFQ hEHR hHQS
+
+private theorem excluded_rpmpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) false, Bracket.fact (3,5,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmpmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmpmpStage0.Signs.signs_hold S hc ht0
+  exact RpmpmpStage0.excluded S hb hs0
+
+private theorem excluded_rpmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) false)) : False := by
+  rcases sign_cases S (3,5,8) (by decide) (by decide) (by decide) (by decide) with hEHR | hEHR
+  · exact excluded_rpmpmm S hc hb hAEQ hAFQ hAFR hCFQ hEHR
+  · exact excluded_rpmpmp S hc hb hAEQ hAFQ hAFR hCFQ hEHR
+
+private theorem excluded_rpmppmmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(12531/20000)), ((21139/200000),(282587/500000)), ((501337/1000000),(881577/1000000)), ((83193/200000),(907/1000)), ((501337/1000000),(881577/1000000)), ((493313/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((8007/25000),(788577/1000000)), ((307313/1000000),(366897/500000)), ((12267/100000),(602577/1000000)), ((67463/125000),(907/1000)), ((71/100),(1)), ((119863/1000000),(7159/10000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, hBFQ, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmppmmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmppmmmStage0.Signs.signs_hold S hc ht0
+  exact RpmppmmmStage0.excluded S hb hs0
+
+private theorem excluded_rpmppmmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(12531/20000)), ((21139/200000),(282587/500000)), ((501337/1000000),(881577/1000000)), ((83193/200000),(907/1000)), ((501337/1000000),(881577/1000000)), ((493313/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((8007/25000),(788577/1000000)), ((307313/1000000),(366897/500000)), ((12267/100000),(602577/1000000)), ((67463/125000),(907/1000)), ((71/100),(1)), ((119863/1000000),(7159/10000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (1,4,7) false, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, hBFQ, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmppmmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmppmmpStage0.Signs.signs_hold S hc ht0
+  exact RpmppmmpStage0.excluded S hb hs0
+
+private theorem excluded_rpmppmm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(313341/500000)), ((21139/200000),(589857/1000000)), ((100247/200000),(881577/1000000)), ((83193/200000),(907/1000)), ((100247/200000),(881577/1000000)), ((493181/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((42569/200000),(788577/1000000)), ((137943/500000),(366959/500000)), ((122549/1000000),(602577/1000000)), ((134913/250000),(907/1000)), ((71/100),(1)), ((119863/1000000),(35801/50000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (1,4,7) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmppmmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmppmmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RpmppmmStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rpmppmmm S hc hb0 hAEQ hAFQ hAFR hCFQ hEHR hBFQ hHQS
+  · exact excluded_rpmppmmp S hc hb0 hAEQ hAFQ hAFR hCFQ hEHR hBFQ hHQS
+
+private theorem excluded_rpmppmpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((24701/200000),(156089/250000)), ((13263/125000),(102733/200000)), ((699047/1000000),(857899/1000000)), ((43259/100000),(95613/125000)), ((699047/1000000),(857899/1000000)), ((65751/125000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((44853/125000),(163777/250000)), ((81853/250000),(134333/200000)), ((32993/250000),(534041/1000000)), ((283559/500000),(891697/1000000)), ((866377/1000000),(1)), ((30893/250000),(469017/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (1,4,7) true, Bracket.fact (5,7,9) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, hBFQ, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmppmpmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmppmpmStage0.Signs.signs_hold S hc ht0
+  exact RpmppmpmStage0.excluded S hb hs0
+
+private theorem excluded_rpmppmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((24701/200000),(156089/250000)), ((13263/125000),(102733/200000)), ((699047/1000000),(857899/1000000)), ((43259/100000),(95613/125000)), ((699047/1000000),(857899/1000000)), ((65751/125000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((44853/125000),(163777/250000)), ((81853/250000),(134333/200000)), ((32993/250000),(534041/1000000)), ((283559/500000),(891697/1000000)), ((866377/1000000),(1)), ((30893/250000),(469017/1000000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true))
+    (hHQS : SFact.Holds W (Bracket.fact (5,7,9) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (1,4,7) true, Bracket.fact (5,7,9) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, hBFQ, hHQS, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmppmppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmppmppStage0.Signs.signs_hold S hc ht0
+  exact RpmppmppStage0.excluded S hb hs0
+
+private theorem excluded_rpmppmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(313341/500000)), ((21139/200000),(589857/1000000)), ((100247/200000),(881577/1000000)), ((83193/200000),(907/1000)), ((100247/200000),(881577/1000000)), ((493181/1000000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((42569/200000),(788577/1000000)), ((137943/500000),(366959/500000)), ((122549/1000000),(602577/1000000)), ((134913/250000),(907/1000)), ((71/100),(1)), ((119863/1000000),(35801/50000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false))
+    (hBFQ : SFact.Holds W (Bracket.fact (1,4,7) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false, Bracket.fact (1,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, hBFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmppmpStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmppmpStage0.Signs.signs_hold S hc ht0
+  have hb0 := RpmppmpStage0.Coordinates.refined S hb hs0
+  rcases sign_cases S (5,7,9) (by decide) (by decide) (by decide) (by decide) with hHQS | hHQS
+  · exact excluded_rpmppmpm S hc hb0 hAEQ hAFQ hAFR hCFQ hEHR hBFQ hHQS
+  · exact excluded_rpmppmpp S hc hb0 hAEQ hAFQ hAFR hCFQ hEHR hBFQ hHQS
+
+private theorem excluded_rpmppm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) false)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmppmStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmppmStage0.Signs.signs_hold S hc ht0
+  have hb0 := RpmppmStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) false] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RpmppmStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RpmppmStage1.Signs.signs_hold S hc ht1
+  have hb1 := RpmppmStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (1,4,7) (by decide) (by decide) (by decide) (by decide) with hBFQ | hBFQ
+  · exact excluded_rpmppmm S hc hb1 hAEQ hAFQ hAFR hCFQ hEHR hBFQ
+  · exact excluded_rpmppmp S hc hb1 hAEQ hAFQ hAFR hCFQ hEHR hBFQ
+
+private theorem excluded_rpmppp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true))
+    (hEHR : SFact.Holds W (Bracket.fact (3,5,8) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RpmpppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RpmpppStage0.Signs.signs_hold S hc ht0
+  have hb0 := RpmpppStage0.Coordinates.refined S hb hs0
+  have ha1 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (0,4,8) true, Bracket.fact (2,4,7) true, Bracket.fact (3,5,8) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, hAFR, hCFQ, hEHR, List.forall_mem_nil _⟩
+  have ht1 : AllHold (SFact.Holds W) RpmpppStage1.Signs.holds0 := (root_signs S hc).append ha1
+  have hs1 := RpmpppStage1.Signs.signs_hold S hc hb0 ht1
+  exact RpmpppStage1.excluded S hb0 hs1
+
+private theorem excluded_rpmpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true))
+    (hCFQ : SFact.Holds W (Bracket.fact (2,4,7) true)) : False := by
+  rcases sign_cases S (3,5,8) (by decide) (by decide) (by decide) (by decide) with hEHR | hEHR
+  · exact excluded_rpmppm S hc hb hAEQ hAFQ hAFR hCFQ hEHR
+  · exact excluded_rpmppp S hc hb hAEQ hAFQ hAFR hCFQ hEHR
+
+private theorem excluded_rpmp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false))
+    (hAFR : SFact.Holds W (Bracket.fact (0,4,8) true)) : False := by
+  rcases sign_cases S (2,4,7) (by decide) (by decide) (by decide) (by decide) with hCFQ | hCFQ
+  · exact excluded_rpmpm S hc hb hAEQ hAFQ hAFR hCFQ
+  · exact excluded_rpmpp S hc hb hAEQ hAFQ hAFR hCFQ
+
+private theorem excluded_rpm (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) false)) : False := by
+  rcases sign_cases S (0,4,8) (by decide) (by decide) (by decide) (by decide) with hAFR | hAFR
+  · exact excluded_rpmm S hc hb hAEQ hAFQ hAFR
+  · exact excluded_rpmp S hc hb hAEQ hAFQ hAFR
+
+private theorem excluded_rpp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true))
+    (hAFQ : SFact.Holds W (Bracket.fact (0,4,7) true)) : False := by
+  have ha0 : AllHold (SFact.Holds W) [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) true] := by
+    simp only [AllHold,List.forall_mem_cons]
+    exact ⟨hAEQ, hAFQ, List.forall_mem_nil _⟩
+  have ht0 : AllHold (SFact.Holds W) RppStage0.Signs.holds0 := (root_signs S hc).append ha0
+  have hs0 := RppStage0.Signs.signs_hold S hc ht0
+  exact RppStage0.excluded S hb hs0
+
+private theorem excluded_rp (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((119863/1000000),(168467/200000)), ((21139/200000),(589857/1000000)), ((93/250),(881577/1000000)), ((83193/200000),(907/1000)), ((21139/200000),(881577/1000000)), ((83193/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((21133/200000),(907/1000)), ((119863/1000000),(448587/500000)), ((21133/200000),(907/1000)), ((119863/1000000),(907/1000)), ((71/100),(1)), ((119863/1000000),(119149/157000))] phys)
+    (hAEQ : SFact.Holds W (Bracket.fact (0,3,7) true)) : False := by
+  rcases sign_cases S (0,4,7) (by decide) (by decide) (by decide) (by decide) with hAFQ | hAFQ
+  · exact excluded_rpm S hc hb hAEQ hAFQ
+  · exact excluded_rpp S hc hb hAEQ hAFQ
+
+private theorem excluded_r (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5)
+    (hb : Box.Holds [((843510/7199441),(8033/8963)), ((930/8963),(6452372/8129441)), ((93/250),(814/907)), ((3720/8963),(907/1000)), ((1037/10000),(907/1000)), ((3720/8963),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((669548013/6355931000),(907/1000)), ((756038013/6452372000),(907/1000)), ((669548013/6355931000),(907/1000)), ((756038013/6452372000),(907/1000)), ((107601/226750),(1)), ((756038013/6452372000),(119149/157000))] phys) : False := by
+  have ht0 : AllHold (SFact.Holds W) RStage0.Signs.holds0 := by
+    simpa only [RStage0.Signs.holds0,List.append_nil] using root_signs S hc
+  have hs0 := RStage0.Signs.signs_hold S hc ht0
+  have hb0 := RStage0.Coordinates.refined S hb hs0
+  have ht1 : AllHold (SFact.Holds W) RStage1.Signs.holds0 := by
+    simpa only [RStage1.Signs.holds0,List.append_nil] using root_signs S hc
+  have hs1 := RStage1.Signs.signs_hold S hc ht1
+  have hb1 := RStage1.Coordinates.refined S hb0 hs1
+  rcases sign_cases S (0,3,7) (by decide) (by decide) (by decide) (by decide) with hAEQ | hAEQ
+  · exact excluded_rm S hc hb1 hAEQ
+  · exact excluded_rp S hc hb1 hAEQ
+
+theorem excluded (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) 2 5) : False :=
+  excluded_r S hc S.coarse_box
+
+end Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSFH

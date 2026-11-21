@@ -1,0 +1,603 @@
+module
+
+public import Heilbronn.Ten.SevenBoundary.SingleExterior.ThreeFive.Factors
+public import Heilbronn.Ten.SevenBoundary.SingleExterior.ArcTrace
+meta import Heilbronn.Common.DataReader
+
+/-! Printed three-vertex arc sums, rows 46 through 50. -/
+
+@[expose] public section
+
+namespace Heilbronn.Ten.SevenBoundary.SingleExterior.ThreeFive.Projected
+
+open Cover SignTrace
+open ArcFactors (Factor)
+
+set_option maxRecDepth 16384
+set_option maxHeartbeats 0
+
+def chartEFG5 : Chart := ⟨4,true,none,false,false,true⟩
+
+def traceEFG5 : List ArcStep := [
+  .plucker ⟨0,1,4,6,9⟩ (orient 0 6 9 false),
+  .plucker ⟨1,0,4,5,9⟩ (orient 1 5 9 false),
+  .plucker ⟨2,0,4,5,8⟩ (orient 2 4 8 true),
+  .plucker ⟨3,0,5,6,8⟩ (orient 3 5 8 true),
+  .plucker ⟨4,0,1,7,8⟩ (orient 4 0 8 false),
+  .capacity ⟨3,6,7,true⟩,
+  .plucker ⟨6,0,2,3,9⟩ (orient 6 2 9 true)]
+
+def factorsEFG5 : List Factor := [
+  .tri (0,1,7) true,
+  .tri (0,1,8) true,
+  .tri (0,1,9) true,
+  .tri (0,2,3) true,
+  .tri (0,2,9) true,
+  .tri (0,3,4) true,
+  .tri (0,3,5) true,
+  .tri (0,3,7) true,
+  .tri (0,4,5) true,
+  .tri (0,4,6) true,
+  .tri (0,4,9) false,
+  .tri (0,6,7) true,
+  .tri (0,6,9) false,
+  .tri (0,7,8) false,
+  .tri (0,7,9) false,
+  .tri (1,2,3) true,
+  .tri (1,4,5) true,
+  .tri (1,4,6) true,
+  .tri (1,4,9) false,
+  .tri (1,6,9) false,
+  .tri (1,8,9) false,
+  .tri (2,3,4) true,
+  .triOne (3,4,6) 9,
+  .triOne (3,6,7) 8,
+  .tri (2,3,8) true,
+  .tri (2,3,9) true,
+  .triOne (4,5,7) 8,
+  .triOne (4,6,7) 8,
+  .tri (2,4,9) true,
+  .tri (2,5,9) true,
+  .tri (3,4,5) true,
+  .tri (3,4,6) true,
+  .tri (3,4,9) true,
+  .tri (3,5,7) true,
+  .tri (3,5,9) true,
+  .tri (3,6,8) true,
+  .tri (3,6,9) false,
+  .tri (3,7,8) false,
+  .tri (3,7,9) false,
+  .tri (3,8,9) false,
+  .tri (4,5,6) true,
+  .tri (4,5,8) true,
+  .tri (4,5,9) true,
+  .tri (4,6,9) true,
+  .tri (4,7,8) false,
+  .tri (5,7,8) true,
+  .tri (5,7,9) true,
+  .tri (6,7,8) true,
+  .tri (6,8,9) true,
+  .tri (7,8,9) false,
+  .affine 0,
+  .affine 1,
+  .affine 10,
+  .affine 11,
+  .affine 12,
+  .affine 13,
+  .affine 14,
+  .affine 15,
+  .affine 16,
+  .affine 17,
+  .affine 18,
+  .affine 19,
+  .affine 2,
+  .affine 20,
+  .affine 21,
+  .affine 22,
+  .affine 23,
+  .affine 24,
+  .affine 25,
+  .affine 26,
+  .affine 27,
+  .affine 28,
+  .affine 29,
+  .affine 3,
+  .affine 30,
+  .affine 31,
+  .affine 32,
+  .affine 33,
+  .affine 34,
+  .affine 35,
+  .affine 36,
+  .affine 37,
+  .affine 38,
+  .affine 39,
+  .affine 4,
+  .affine 40,
+  .affine 5,
+  .affine 6,
+  .affine 7,
+  .affine 8,
+  .affine 9,
+  .BCDEF,
+  .HABCD,
+  .quadBoth (3,4,6,7),
+  .spread (3,4,6,7) 4 7 false false,
+  .UABCD,
+  .triangleCap (0,1,5) (69/100),
+  .triangleCap (2,3,6) (69/100),
+  .triangleCap (2,6,7) (69/100),
+  .UGHAB]
+
+private def termsEFG5 : List (ℤ × List ℕ) :=
+  term_rows% "../../../../Data/ThreeFive/Projected/EFG5.txt"
+
+theorem rowEFG5_false {z : ℕ → ℝ} (hz : chartEFG5.Box z)
+    (hf : ∀ f ∈ factorsEFG5, 0 ≤ (f.expr chartEFG5.coord chartEFG5.affine).eval (chartEFG5.unitCoordinates z)) :
+    False := by
+  apply TableCertificate.row_false (factorsEFG5.map (Factor.expr chartEFG5.coord chartEFG5.affine)) termsEFG5
+    (by decide +kernel) _ (Chart.unit_mem (by decide +kernel) hz)
+  intro e he
+  obtain ⟨f,hm,rfl⟩ := List.mem_map.mp he
+  exact hf f hm
+
+def chartEFG6 : Chart := ⟨4,true,none,false,false,true⟩
+
+def traceEFG6 : List ArcStep := [
+  .plucker ⟨0,1,4,6,9⟩ (orient 0 6 9 false),
+  .plucker ⟨2,0,4,5,8⟩ (orient 2 4 8 true),
+  .plucker ⟨3,0,5,6,8⟩ (orient 3 5 8 true),
+  .plucker ⟨4,0,1,7,8⟩ (orient 4 0 8 false),
+  .plucker ⟨6,0,1,3,8⟩ (orient 6 0 8 true),
+  .capacity ⟨3,6,7,true⟩,
+  .plucker ⟨6,0,2,3,9⟩ (orient 6 2 9 true)]
+
+def factorsEFG6 : List Factor := [
+  .tri (0,1,7) true,
+  .tri (0,4,9) false,
+  .tri (0,6,7) true,
+  .tri (0,7,8) false,
+  .tri (0,7,9) false,
+  .tri (1,2,3) true,
+  .tri (1,2,9) true,
+  .tri (1,4,9) true,
+  .tri (1,6,8) false,
+  .triTwo (1,4,6),
+  .tri (2,3,4) true,
+  .tri (2,3,8) true,
+  .tri (2,3,9) true,
+  .triOne (4,5,7) 8,
+  .triOne (4,6,7) 8,
+  .tri (2,4,9) true,
+  .tri (2,5,7) true,
+  .tri (2,5,8) true,
+  .tri (2,5,9) true,
+  .tri (2,6,9) false,
+  .tri (2,7,9) false,
+  .tri (2,8,9) false,
+  .tri (3,4,5) true,
+  .tri (3,4,9) true,
+  .tri (3,5,8) true,
+  .tri (3,5,9) true,
+  .tri (3,6,8) true,
+  .tri (3,6,9) false,
+  .tri (4,5,7) true,
+  .tri (4,5,9) true,
+  .tri (4,7,8) false,
+  .tri (4,8,9) true,
+  .tri (5,7,8) true,
+  .tri (6,7,8) true,
+  .tri (6,8,9) true,
+  .tri (7,8,9) false,
+  .affine 0,
+  .affine 1,
+  .affine 10,
+  .affine 11,
+  .affine 12,
+  .affine 13,
+  .affine 14,
+  .affine 15,
+  .affine 16,
+  .affine 17,
+  .affine 18,
+  .affine 19,
+  .affine 2,
+  .affine 20,
+  .affine 21,
+  .affine 22,
+  .affine 23,
+  .affine 24,
+  .affine 25,
+  .affine 26,
+  .affine 27,
+  .affine 28,
+  .affine 29,
+  .affine 3,
+  .affine 30,
+  .affine 31,
+  .affine 32,
+  .affine 33,
+  .affine 34,
+  .affine 35,
+  .affine 36,
+  .affine 37,
+  .affine 38,
+  .affine 39,
+  .affine 4,
+  .affine 40,
+  .affine 5,
+  .affine 6,
+  .affine 7,
+  .affine 8,
+  .affine 9,
+  .quadBoth (3,4,5,7),
+  .spread (3,4,6,7) 4 7 false false,
+  .triangleCap (1,4,5) (69/100),
+  .UGHAB]
+
+private def termsEFG6 : List (ℤ × List ℕ) :=
+  term_rows% "../../../../Data/ThreeFive/Projected/EFG6.txt"
+
+theorem rowEFG6_false {z : ℕ → ℝ} (hz : chartEFG6.Box z)
+    (hf : ∀ f ∈ factorsEFG6, 0 ≤ (f.expr chartEFG6.coord chartEFG6.affine).eval (chartEFG6.unitCoordinates z)) :
+    False := by
+  apply TableCertificate.row_false (factorsEFG6.map (Factor.expr chartEFG6.coord chartEFG6.affine)) termsEFG6
+    (by decide +kernel) _ (Chart.unit_mem (by decide +kernel) hz)
+  intro e he
+  obtain ⟨f,hm,rfl⟩ := List.mem_map.mp he
+  exact hf f hm
+
+def chartEFG7 : Chart := ⟨4,true,none,false,true,true⟩
+
+def traceEFG7 : List ArcStep := [
+  .plucker ⟨0,1,4,6,9⟩ (orient 0 6 9 false),
+  .plucker ⟨1,0,5,6,8⟩ (orient 1 5 8 true),
+  .plucker ⟨2,0,4,5,8⟩ (orient 2 4 8 true),
+  .plucker ⟨3,0,5,6,8⟩ (orient 3 5 8 true),
+  .plucker ⟨4,0,1,7,8⟩ (orient 4 0 8 false),
+  .plucker ⟨6,1,2,3,8⟩ (orient 6 2 8 false),
+  .capacity ⟨2,6,7,true⟩,
+  .capacity ⟨3,6,7,true⟩]
+
+def factorsEFG7 : List Factor := [
+  .tri (0,3,7) true,
+  .tri (0,4,9) false,
+  .tri (0,5,7) true,
+  .tri (0,7,8) false,
+  .tri (0,8,9) false,
+  .tri (1,2,3) true,
+  .tri (1,2,5) true,
+  .tri (1,3,9) true,
+  .tri (1,4,5) true,
+  .tri (1,4,9) true,
+  .tri (1,6,8) true,
+  .triTwo (2,5,7),
+  .tri (2,3,4) true,
+  .triOne (3,4,6) 9,
+  .triTwo (3,5,7),
+  .tri (2,3,8) true,
+  .tri (2,3,9) true,
+  .triOne (4,5,7) 8,
+  .triOne (4,6,7) 8,
+  .tri (2,4,9) true,
+  .tri (2,5,9) true,
+  .tri (2,6,7) true,
+  .tri (2,6,8) true,
+  .tri (2,6,9) false,
+  .tri (2,8,9) false,
+  .tri (3,4,9) true,
+  .tri (3,5,9) true,
+  .tri (3,6,8) true,
+  .tri (3,6,9) false,
+  .tri (3,8,9) false,
+  .tri (4,5,8) true,
+  .tri (4,7,8) false,
+  .tri (4,7,9) true,
+  .tri (4,8,9) true,
+  .EP,
+  .tri (5,6,7) true,
+  .tri (5,6,8) true,
+  .tri (5,7,8) true,
+  .tri (6,7,8) true,
+  .tri (6,8,9) true,
+  .tri (7,8,9) false,
+  .affine 0,
+  .affine 1,
+  .affine 10,
+  .affine 11,
+  .affine 12,
+  .affine 13,
+  .affine 14,
+  .affine 15,
+  .affine 16,
+  .affine 17,
+  .affine 18,
+  .affine 19,
+  .affine 2,
+  .affine 20,
+  .affine 21,
+  .affine 22,
+  .affine 23,
+  .affine 24,
+  .affine 25,
+  .affine 26,
+  .affine 27,
+  .affine 28,
+  .affine 29,
+  .affine 3,
+  .affine 30,
+  .affine 31,
+  .affine 32,
+  .affine 33,
+  .affine 34,
+  .affine 35,
+  .affine 36,
+  .affine 37,
+  .affine 38,
+  .affine 39,
+  .affine 4,
+  .affine 40,
+  .affine 5,
+  .affine 6,
+  .affine 7,
+  .affine 8,
+  .affine 9,
+  .ABCDE,
+  .BCDEF,
+  .quadBoth (3,4,6,7),
+  .spread (1,4,6,7) 1 6 true false,
+  .spread (3,4,6,7) 3 6 true false,
+  .UEFGH]
+
+private def termsEFG7 : List (ℤ × List ℕ) :=
+  term_rows% "../../../../Data/ThreeFive/Projected/EFG7.txt"
+
+theorem rowEFG7_false {z : ℕ → ℝ} (hz : chartEFG7.Box z)
+    (hf : ∀ f ∈ factorsEFG7, 0 ≤ (f.expr chartEFG7.coord chartEFG7.affine).eval (chartEFG7.unitCoordinates z)) :
+    False := by
+  apply TableCertificate.row_false (factorsEFG7.map (Factor.expr chartEFG7.coord chartEFG7.affine)) termsEFG7
+    (by decide +kernel) _ (Chart.unit_mem (by decide +kernel) hz)
+  intro e he
+  obtain ⟨f,hm,rfl⟩ := List.mem_map.mp he
+  exact hf f hm
+
+def chartEFG8 : Chart := ⟨4,true,none,false,true,true⟩
+
+def traceEFG8 : List ArcStep := [
+  .plucker ⟨0,1,4,6,9⟩ (orient 0 6 9 false),
+  .plucker ⟨1,0,5,6,8⟩ (orient 1 5 8 true),
+  .plucker ⟨2,0,4,5,8⟩ (orient 2 4 8 true),
+  .plucker ⟨2,0,5,6,9⟩ (orient 2 6 9 false),
+  .plucker ⟨3,0,5,6,8⟩ (orient 3 5 8 true),
+  .plucker ⟨4,0,1,7,8⟩ (orient 4 0 8 false),
+  .plucker ⟨5,0,1,2,9⟩ (orient 5 1 9 true),
+  .plucker ⟨6,1,2,3,8⟩ (orient 6 2 8 false),
+  .capacity ⟨3,6,7,true⟩]
+
+def factorsEFG8 : List Factor := [
+  .tri (0,1,7) true,
+  .tri (0,1,8) true,
+  .tri (0,2,8) true,
+  .tri (0,3,8) true,
+  .tri (0,4,9) false,
+  .tri (0,5,6) true,
+  .tri (0,7,8) false,
+  .tri (1,2,3) true,
+  .tri (1,2,6) true,
+  .tri (1,6,8) true,
+  .tri (1,7,8) false,
+  .triOne (2,3,5) 9,
+  .triOne (3,5,6) 9,
+  .triTwo (3,5,7),
+  .tri (2,3,9) true,
+  .triOne (4,5,7) 8,
+  .tri (2,4,6) true,
+  .triOne (4,6,7) 8,
+  .tri (2,4,9) true,
+  .tri (2,5,9) false,
+  .tri (2,6,9) false,
+  .tri (3,4,9) true,
+  .tri (3,5,9) true,
+  .tri (3,6,9) false,
+  .tri (3,8,9) false,
+  .tri (4,5,6) true,
+  .tri (4,5,9) true,
+  .tri (4,6,8) true,
+  .tri (4,7,8) false,
+  .tri (4,8,9) true,
+  .ER,
+  .tri (5,6,7) true,
+  .tri (5,6,8) true,
+  .tri (5,6,9) true,
+  .tri (5,7,8) true,
+  .tri (6,7,8) true,
+  .tri (6,7,9) true,
+  .tri (7,8,9) false,
+  .affine 0,
+  .affine 1,
+  .affine 10,
+  .affine 11,
+  .affine 12,
+  .affine 13,
+  .affine 14,
+  .affine 15,
+  .affine 16,
+  .affine 17,
+  .affine 18,
+  .affine 19,
+  .affine 2,
+  .affine 20,
+  .affine 21,
+  .affine 22,
+  .affine 23,
+  .affine 24,
+  .affine 25,
+  .affine 26,
+  .affine 27,
+  .affine 28,
+  .affine 29,
+  .affine 3,
+  .affine 30,
+  .affine 31,
+  .affine 32,
+  .affine 33,
+  .affine 34,
+  .affine 35,
+  .affine 36,
+  .affine 37,
+  .affine 38,
+  .affine 39,
+  .affine 4,
+  .affine 40,
+  .affine 5,
+  .affine 6,
+  .affine 7,
+  .affine 8,
+  .affine 9,
+  .ABCDE,
+  .BCDEF,
+  .HABCD,
+  .spread (2,4,5,7) 2 5 true false,
+  .spread (2,4,5,7) 4 7 false false,
+  .spread (2,4,6,7) 2 6 true false,
+  .spread (2,4,6,7) 4 7 false false,
+  .spread (3,4,6,7) 3 6 true false,
+  .spread (3,4,6,7) 4 7 false false,
+  .triangleCap (3,6,7) (69/100)]
+
+private def termsEFG8 : List (ℤ × List ℕ) :=
+  term_rows% "../../../../Data/ThreeFive/Projected/EFG8.txt"
+
+theorem rowEFG8_false {z : ℕ → ℝ} (hz : chartEFG8.Box z)
+    (hf : ∀ f ∈ factorsEFG8, 0 ≤ (f.expr chartEFG8.coord chartEFG8.affine).eval (chartEFG8.unitCoordinates z)) :
+    False := by
+  apply TableCertificate.row_false (factorsEFG8.map (Factor.expr chartEFG8.coord chartEFG8.affine)) termsEFG8
+    (by decide +kernel) _ (Chart.unit_mem (by decide +kernel) hz)
+  intro e he
+  obtain ⟨f,hm,rfl⟩ := List.mem_map.mp he
+  exact hf f hm
+
+def chartEFG9 : Chart := ⟨4,true,none,false,false,true⟩
+
+def traceEFG9 : List ArcStep := [
+  .plucker ⟨0,1,4,6,9⟩ (orient 0 6 9 false),
+  .plucker ⟨2,0,4,5,8⟩ (orient 2 4 8 true),
+  .plucker ⟨2,0,5,6,9⟩ (orient 2 6 9 false),
+  .plucker ⟨3,0,5,6,8⟩ (orient 3 5 8 true),
+  .plucker ⟨4,0,1,7,8⟩ (orient 4 0 8 false),
+  .plucker ⟨5,0,1,2,9⟩ (orient 5 1 9 true),
+  .plucker ⟨6,0,1,3,8⟩ (orient 6 0 8 true),
+  .capacity ⟨3,6,2,true⟩]
+
+def factorsEFG9 : List Factor := [
+  .tri (0,1,2) true,
+  .tri (0,1,7) true,
+  .tri (0,2,3) true,
+  .tri (0,2,4) true,
+  .tri (0,3,9) true,
+  .tri (0,4,9) false,
+  .tri (0,5,7) true,
+  .tri (0,6,7) true,
+  .tri (1,2,3) true,
+  .tri (1,2,9) true,
+  .tri (1,3,9) true,
+  .tri (1,8,9) false,
+  .triOne (0,3,5) 9,
+  .triOne (1,3,5) 9,
+  .triOne (2,3,5) 9,
+  .triOne (2,4,5) 9,
+  .triTwo (2,4,6),
+  .triTwo (3,5,7),
+  .triOne (3,6,7) 8,
+  .tri (2,3,8) true,
+  .triOne (4,6,7) 8,
+  .tri (2,4,9) true,
+  .tri (2,5,8) true,
+  .tri (2,5,9) false,
+  .tri (2,6,8) false,
+  .tri (2,8,9) false,
+  .tri (3,4,9) true,
+  .tri (3,5,6) true,
+  .tri (3,5,9) true,
+  .tri (3,6,8) true,
+  .tri (3,6,9) false,
+  .tri (3,7,9) false,
+  .tri (3,8,9) false,
+  .tri (4,5,6) true,
+  .tri (4,5,9) true,
+  .tri (4,7,8) false,
+  .EL,
+  .tri (4,8,9) true,
+  .tri (5,6,7) true,
+  .tri (5,6,8) true,
+  .tri (5,7,8) true,
+  .tri (5,8,9) true,
+  .tri (6,7,8) true,
+  .tri (6,8,9) true,
+  .tri (7,8,9) false,
+  .affine 0,
+  .affine 1,
+  .affine 10,
+  .affine 11,
+  .affine 12,
+  .affine 13,
+  .affine 14,
+  .affine 15,
+  .affine 16,
+  .affine 17,
+  .affine 18,
+  .affine 19,
+  .affine 2,
+  .affine 20,
+  .affine 21,
+  .affine 22,
+  .affine 23,
+  .affine 24,
+  .affine 25,
+  .affine 26,
+  .affine 27,
+  .affine 28,
+  .affine 29,
+  .affine 3,
+  .affine 30,
+  .affine 31,
+  .affine 32,
+  .affine 33,
+  .affine 34,
+  .affine 35,
+  .affine 36,
+  .affine 37,
+  .affine 38,
+  .affine 39,
+  .affine 4,
+  .affine 40,
+  .affine 5,
+  .affine 6,
+  .affine 7,
+  .affine 8,
+  .affine 9,
+  .ABCDE,
+  .HABCD,
+  .quadBoth (2,3,4,6),
+  .quadBoth (2,3,5,6),
+  .quadBoth (2,4,5,6),
+  .quadBoth (3,4,6,7),
+  .spread (0,3,4,6) 0 4 true false,
+  .spread (2,3,5,6) 2 5 true false,
+  .spread (3,4,6,7) 4 7 false false,
+  .UEFGH,
+  .UGHAB]
+
+private def termsEFG9 : List (ℤ × List ℕ) :=
+  term_rows% "../../../../Data/ThreeFive/Projected/EFG9.txt"
+
+theorem rowEFG9_false {z : ℕ → ℝ} (hz : chartEFG9.Box z)
+    (hf : ∀ f ∈ factorsEFG9, 0 ≤ (f.expr chartEFG9.coord chartEFG9.affine).eval (chartEFG9.unitCoordinates z)) :
+    False := by
+  apply TableCertificate.row_false (factorsEFG9.map (Factor.expr chartEFG9.coord chartEFG9.affine)) termsEFG9
+    (by decide +kernel) _ (Chart.unit_mem (by decide +kernel) hz)
+  intro e he
+  obtain ⟨f,hm,rfl⟩ := List.mem_map.mp he
+  exact hf f hm
+
+end Heilbronn.Ten.SevenBoundary.SingleExterior.ThreeFive.Projected

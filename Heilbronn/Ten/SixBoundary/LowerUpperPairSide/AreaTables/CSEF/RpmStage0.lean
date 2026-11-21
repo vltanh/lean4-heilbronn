@@ -1,0 +1,79 @@
+module
+
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaReplay
+public import Heilbronn.Ten.SixBoundary.UpperPairSidePair.Costs
+
+/-! The scalar stage CS_EF/rpm-0 from the BIIR ledger. -/
+
+@[expose] public section
+
+noncomputable section
+namespace Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSEF.RpmStage0
+
+open IntervalCertificate Cover SignTrace AreaReplay
+open UpperPairSidePair.ScalarTrace (Clause false_of_endpoints)
+open OneCorner.LowerCentralSidePair (Endpoint Relation SignedPoly areaIndex areaVars signed_areaVars_index
+  BaryTest scalarBox scalarBox_sound)
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+
+def box : Box := [((119811/1000000),(344603/500000)), ((105659/1000000),(299233/1000000)), ((93/250),(881867/1000000)), ((415943/1000000),(907/1000)), ((105659/1000000),(299233/1000000)), ((86121/200000),(1)), ((669548013/6355931000),(814/907)), ((756038013/6452372000),(1)), ((153741/500000),(907/1000)), ((119811/1000000),(667053/1000000)), ((121787/500000),(893993/1000000)), ((120971/1000000),(907/1000)), ((557493/1000000),(1)), ((119813/1000000),(119149/157000))]
+
+def facts : List SFact :=
+  [Bracket.fact (0,1,2) true, Bracket.fact (0,1,9) true, Bracket.fact (0,1,3) true,
+   Bracket.fact (0,1,4) true, Bracket.fact (0,1,5) true, Bracket.fact (0,2,9) true,
+   Bracket.fact (0,2,3) true, Bracket.fact (0,2,4) true, Bracket.fact (0,2,5) true,
+   Bracket.fact (0,3,9) false, Bracket.fact (0,4,9) false, Bracket.fact (0,5,9) false,
+   Bracket.fact (0,3,4) true, Bracket.fact (0,3,5) true, Bracket.fact (0,4,5) true,
+   Bracket.fact (1,2,9) true, Bracket.fact (1,2,3) true, Bracket.fact (1,2,4) true,
+   Bracket.fact (1,2,5) true, Bracket.fact (1,3,9) false, Bracket.fact (1,4,9) false,
+   Bracket.fact (1,5,9) false, Bracket.fact (1,3,4) true, Bracket.fact (1,3,5) true,
+   Bracket.fact (1,4,5) true, Bracket.fact (2,3,9) false, Bracket.fact (2,4,9) false,
+   Bracket.fact (2,5,9) false, Bracket.fact (2,3,4) true, Bracket.fact (2,3,5) true,
+   Bracket.fact (2,4,5) true, Bracket.fact (3,4,9) true, Bracket.fact (3,5,9) true,
+   Bracket.fact (4,5,9) true, Bracket.fact (3,4,5) true, Bracket.fact (0,1,7) true,
+   Bracket.fact (1,2,7) true, Bracket.fact (2,7,9) false, Bracket.fact (3,7,9) true,
+   Bracket.fact (3,4,7) true, Bracket.fact (4,5,7) true, Bracket.fact (0,5,7) false,
+   Bracket.fact (2,5,7) false, Bracket.fact (2,3,7) true, Bracket.fact (0,1,8) true,
+   Bracket.fact (1,2,8) true, Bracket.fact (2,8,9) false, Bracket.fact (3,8,9) true,
+   Bracket.fact (3,4,8) true, Bracket.fact (4,5,8) true, Bracket.fact (0,5,8) false,
+   Bracket.fact (2,5,8) false, Bracket.fact (2,3,8) true, Bracket.fact (0,7,8) true,
+   Bracket.fact (1,7,8) true, Bracket.fact (2,7,8) true, Bracket.fact (7,8,9) false,
+   Bracket.fact (3,7,8) false, Bracket.fact (4,7,8) true, Bracket.fact (5,7,8) true,
+   Bracket.fact (2,4,7) false, Bracket.fact (2,4,8) false, Bracket.fact (0,2,7) true,
+   Bracket.fact (0,4,7) false, Bracket.fact (1,4,7) false, Bracket.fact (1,5,7) false,
+   Bracket.fact (0,2,8) true, Bracket.fact (0,4,8) false, Bracket.fact (1,4,8) false,
+   Bracket.fact (1,5,8) false, Bracket.fact (0,3,7) true, Bracket.fact (3,5,7) false,
+   Bracket.fact (1,3,7) true, Bracket.fact (0,7,9) false, Bracket.fact (1,7,9) false,
+   Bracket.fact (5,7,9) false, Bracket.fact (3,5,8) true, Bracket.fact (0,3,8) true,
+   Bracket.fact (0,8,9) false, Bracket.fact (1,3,8) true, Bracket.fact (1,8,9) false]
+
+def seeds : List Endpoint :=
+  []
+
+variable {a h b c e f : ℝ} {X : Fin 4 → Point}
+local notation "W" => pointAt a h b c e f X
+local notation "phys" => physical a h b c e f X
+
+theorem seeds_hold (S : Setting a h b c e f X) (hbox : box.Holds phys)
+    (hs : AllHold (SFact.Holds W) facts) :
+    ∀ e ∈ seeds, e.Holds (areaVars W) := by
+  simp only [seeds,List.forall_mem_cons]
+  exact List.forall_mem_nil _
+
+def clauses : List Clause :=
+  []
+
+theorem clauses_hold (hs : AllHold (SFact.Holds W) facts) : ∀ c ∈ clauses, c.Holds (areaVars W) := by
+  simp only [clauses,List.forall_mem_cons]
+  exact List.forall_mem_nil _
+
+theorem excluded (_S : Setting a h b c e f X) (_hbox : box.Holds phys)
+    (hs : AllHold (SFact.Holds W) facts) : False := by
+  exact UpperPairSidePair.same_plucker_sign_false W ⟨3, 0, 5, 7, 8⟩ true
+    (Product.read_sound hs (by decide +kernel)) (Product.read_sound hs (by decide +kernel))
+    (Product.read_sound hs (by decide +kernel))
+
+
+end Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.CSEF.RpmStage0

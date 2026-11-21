@@ -1,0 +1,216 @@
+module
+
+public import Heilbronn.Ten.OneCorner.TwoLowerCentralTwoTop.SignReplay
+
+/-! Literal branch paths and determinant deductions. -/
+
+@[expose] public section
+
+namespace Heilbronn.Ten.OneCorner.TwoLowerCentralTwoTop
+
+open Cover SignTrace
+open TwoLowerThreeTop (Step conclusions)
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+
+def pathTUTmmpmmmp : List SFact := [Bracket.fact (3,7,9) false,Bracket.fact (2,5,6) false,Bracket.fact (0,5,7) true,Bracket.fact (0,6,7) false,Bracket.fact (0,6,8) false,Bracket.fact (0,6,9) false,Bracket.fact (1,7,8) true]
+
+def stepsTUTmmpmmmp : List Step :=
+  [.plucker ⟨0,1,3,7,8⟩ (Bracket.fact (0,3,8) true),
+   .plucker ⟨0,1,4,8,9⟩ (Bracket.fact (0,4,8) false),
+   .plucker ⟨0,1,5,7,8⟩ (Bracket.fact (0,5,8) true),
+   .plucker ⟨0,1,5,7,9⟩ (Bracket.fact (0,5,9) true),
+   .plucker ⟨1,0,3,7,8⟩ (Bracket.fact (1,3,8) true),
+   .plucker ⟨3,0,1,6,8⟩ (Bracket.fact (3,6,8) false),
+   .plucker ⟨3,0,4,7,8⟩ (Bracket.fact (3,7,8) true),
+   .plucker ⟨3,0,4,8,9⟩ (Bracket.fact (3,8,9) false),
+   .plucker ⟨3,1,2,5,8⟩ (Bracket.fact (3,5,8) false),
+   .plucker ⟨4,0,3,7,8⟩ (Bracket.fact (4,7,8) false),
+   .plucker ⟨4,0,3,8,9⟩ (Bracket.fact (4,8,9) true),
+   .plucker ⟨5,0,1,4,6⟩ (Bracket.fact (5,4,6) true),
+   .plucker ⟨5,0,1,6,7⟩ (Bracket.fact (5,6,7) false),
+   .plucker ⟨5,0,1,6,8⟩ (Bracket.fact (5,6,8) false),
+   .plucker ⟨5,0,1,6,9⟩ (Bracket.fact (5,6,9) false),
+   .plucker ⟨5,1,2,3,6⟩ (Bracket.fact (5,3,6) true),
+   .plucker ⟨7,0,1,3,9⟩ (Bracket.fact (7,1,9) false),
+   .plucker ⟨7,0,1,6,8⟩ (Bracket.fact (7,6,8) false),
+   .plucker ⟨7,0,1,6,9⟩ (Bracket.fact (7,6,9) false),
+   .plucker ⟨7,0,2,3,8⟩ (Bracket.fact (7,2,8) false),
+   .plucker ⟨7,0,2,5,8⟩ (Bracket.fact (7,5,8) false),
+   .plucker ⟨7,0,3,4,9⟩ (Bracket.fact (7,4,9) false),
+   .plucker ⟨7,0,3,8,9⟩ (Bracket.fact (7,8,9) false),
+   .plucker ⟨8,0,1,3,9⟩ (Bracket.fact (8,1,9) false),
+   .plucker ⟨8,0,1,4,6⟩ (Bracket.fact (8,4,6) true),
+   .plucker ⟨8,0,1,6,9⟩ (Bracket.fact (8,6,9) false)]
+
+def tableTUTmmpmmmp : List SFact := conclusions (initial 1 ++ pathTUTmmpmmmp) stepsTUTmmpmmmp
+
+theorem traceTUTmmpmmmp_checked : replay (boundsList 1) (initial 1 ++ pathTUTmmpmmmp) stepsTUTmmpmmmp = some tableTUTmmpmmmp := by decide +kernel
+
+def pathTUTmmpmmp : List SFact := [Bracket.fact (3,7,9) false,Bracket.fact (2,5,6) false,Bracket.fact (0,5,7) true,Bracket.fact (0,6,7) false,Bracket.fact (0,6,8) false,Bracket.fact (0,6,9) true]
+
+def stepsTUTmmpmmp : List Step :=
+  [.plucker ⟨0,1,3,7,8⟩ (Bracket.fact (0,3,8) true),
+   .plucker ⟨0,1,4,6,9⟩ (Bracket.fact (0,4,6) false),
+   .plucker ⟨0,1,4,8,9⟩ (Bracket.fact (0,4,8) false),
+   .plucker ⟨0,1,5,6,9⟩ (Bracket.fact (0,5,9) true),
+   .plucker ⟨0,1,5,7,8⟩ (Bracket.fact (0,5,8) true),
+   .plucker ⟨3,0,4,7,8⟩ (Bracket.fact (3,7,8) true),
+   .plucker ⟨3,0,4,8,9⟩ (Bracket.fact (3,8,9) false),
+   .plucker ⟨4,0,3,7,8⟩ (Bracket.fact (4,7,8) false),
+   .plucker ⟨4,0,3,8,9⟩ (Bracket.fact (4,8,9) true),
+   .plucker ⟨5,0,1,4,6⟩ (Bracket.fact (5,4,6) true),
+   .plucker ⟨5,0,1,6,7⟩ (Bracket.fact (5,6,7) false),
+   .plucker ⟨5,0,1,6,8⟩ (Bracket.fact (5,6,8) false),
+   .plucker ⟨5,0,1,6,9⟩ (Bracket.fact (5,6,9) false),
+   .plucker ⟨5,1,2,3,6⟩ (Bracket.fact (5,3,6) true),
+   .plucker ⟨6,0,1,4,8⟩ (Bracket.fact (6,4,8) false),
+   .plucker ⟨6,0,1,7,9⟩ (Bracket.fact (6,7,9) true),
+   .plucker ⟨6,0,1,8,9⟩ (Bracket.fact (6,8,9) true),
+   .plucker ⟨7,0,1,3,9⟩ (Bracket.fact (7,1,9) false),
+   .plucker ⟨7,0,2,3,8⟩ (Bracket.fact (7,2,8) false),
+   .plucker ⟨7,0,2,5,8⟩ (Bracket.fact (7,5,8) false),
+   .plucker ⟨7,0,3,4,9⟩ (Bracket.fact (7,4,9) false),
+   .plucker ⟨7,0,3,8,9⟩ (Bracket.fact (7,8,9) false),
+   .plucker ⟨8,0,1,4,9⟩ (Bracket.fact (8,1,9) false),
+   .plucker ⟨8,0,2,3,5⟩ (Bracket.fact (8,3,5) false)]
+
+def tableTUTmmpmmp : List SFact := conclusions (initial 1 ++ pathTUTmmpmmp) stepsTUTmmpmmp
+
+theorem traceTUTmmpmmp_checked : replay (boundsList 1) (initial 1 ++ pathTUTmmpmmp) stepsTUTmmpmmp = some tableTUTmmpmmp := by decide +kernel
+
+def pathTUTmmpmp : List SFact := [Bracket.fact (3,7,9) false,Bracket.fact (2,5,6) false,Bracket.fact (0,5,7) true,Bracket.fact (0,6,7) false,Bracket.fact (0,6,8) true]
+
+def stepsTUTmmpmp : List Step :=
+  [.plucker ⟨0,1,3,6,8⟩ (Bracket.fact (0,3,8) true),
+   .plucker ⟨0,1,4,8,9⟩ (Bracket.fact (0,4,8) false),
+   .plucker ⟨0,1,5,6,8⟩ (Bracket.fact (0,5,8) true),
+   .plucker ⟨0,1,5,7,9⟩ (Bracket.fact (0,5,9) true),
+   .plucker ⟨0,1,6,8,9⟩ (Bracket.fact (0,6,9) true),
+   .plucker ⟨0,2,4,6,8⟩ (Bracket.fact (0,4,6) false),
+   .plucker ⟨3,0,4,7,8⟩ (Bracket.fact (3,7,8) true),
+   .plucker ⟨3,0,4,8,9⟩ (Bracket.fact (3,8,9) false),
+   .plucker ⟨4,0,3,7,8⟩ (Bracket.fact (4,7,8) false),
+   .plucker ⟨4,0,3,8,9⟩ (Bracket.fact (4,8,9) true),
+   .plucker ⟨5,0,1,4,6⟩ (Bracket.fact (5,4,6) true),
+   .plucker ⟨5,0,1,6,7⟩ (Bracket.fact (5,6,7) false),
+   .plucker ⟨5,0,1,6,8⟩ (Bracket.fact (5,6,8) false),
+   .plucker ⟨5,0,1,6,9⟩ (Bracket.fact (5,6,9) false),
+   .plucker ⟨5,1,2,3,6⟩ (Bracket.fact (5,3,6) true),
+   .plucker ⟨6,0,1,3,8⟩ (Bracket.fact (6,3,8) true),
+   .plucker ⟨6,0,1,7,8⟩ (Bracket.fact (6,7,8) true),
+   .plucker ⟨6,0,1,7,9⟩ (Bracket.fact (6,7,9) true),
+   .plucker ⟨7,0,1,3,9⟩ (Bracket.fact (7,1,9) false),
+   .plucker ⟨7,0,2,3,8⟩ (Bracket.fact (7,2,8) false),
+   .plucker ⟨7,0,2,5,8⟩ (Bracket.fact (7,5,8) false),
+   .plucker ⟨7,0,3,4,9⟩ (Bracket.fact (7,4,9) false),
+   .plucker ⟨7,0,3,8,9⟩ (Bracket.fact (7,8,9) false),
+   .plucker ⟨8,0,1,4,9⟩ (Bracket.fact (8,1,9) false),
+   .plucker ⟨8,0,2,3,5⟩ (Bracket.fact (8,3,5) false)]
+
+def tableTUTmmpmp : List SFact := conclusions (initial 1 ++ pathTUTmmpmp) stepsTUTmmpmp
+
+theorem traceTUTmmpmp_checked : replay (boundsList 1) (initial 1 ++ pathTUTmmpmp) stepsTUTmmpmp = some tableTUTmmpmp := by decide +kernel
+
+def pathTUTmmpp : List SFact := [Bracket.fact (3,7,9) false,Bracket.fact (2,5,6) false,Bracket.fact (0,5,7) true,Bracket.fact (0,6,7) true]
+
+def stepsTUTmmpp : List Step :=
+  [.plucker ⟨0,1,3,7,8⟩ (Bracket.fact (0,3,8) true),
+   .plucker ⟨0,1,4,6,7⟩ (Bracket.fact (0,4,6) false),
+   .plucker ⟨0,1,4,8,9⟩ (Bracket.fact (0,4,8) false),
+   .plucker ⟨0,1,5,7,8⟩ (Bracket.fact (0,5,8) true),
+   .plucker ⟨0,1,5,7,9⟩ (Bracket.fact (0,5,9) true),
+   .plucker ⟨0,1,6,7,8⟩ (Bracket.fact (0,6,8) true),
+   .plucker ⟨0,1,6,7,9⟩ (Bracket.fact (0,6,9) true),
+   .plucker ⟨3,0,4,7,8⟩ (Bracket.fact (3,7,8) true),
+   .plucker ⟨3,0,4,8,9⟩ (Bracket.fact (3,8,9) false),
+   .plucker ⟨4,0,3,7,8⟩ (Bracket.fact (4,7,8) false),
+   .plucker ⟨4,0,3,8,9⟩ (Bracket.fact (4,8,9) true),
+   .plucker ⟨5,0,1,4,6⟩ (Bracket.fact (5,4,6) true),
+   .plucker ⟨5,0,1,6,7⟩ (Bracket.fact (5,6,7) false),
+   .plucker ⟨5,0,1,6,8⟩ (Bracket.fact (5,6,8) false),
+   .plucker ⟨5,0,1,6,9⟩ (Bracket.fact (5,6,9) false),
+   .plucker ⟨5,1,2,3,6⟩ (Bracket.fact (5,3,6) true),
+   .plucker ⟨6,0,1,3,8⟩ (Bracket.fact (6,3,8) true),
+   .plucker ⟨7,0,1,3,9⟩ (Bracket.fact (7,1,9) false),
+   .plucker ⟨7,0,2,3,8⟩ (Bracket.fact (7,2,8) false),
+   .plucker ⟨7,0,2,5,8⟩ (Bracket.fact (7,5,8) false),
+   .plucker ⟨7,0,2,6,8⟩ (Bracket.fact (7,6,8) false),
+   .plucker ⟨7,0,3,4,9⟩ (Bracket.fact (7,4,9) false),
+   .plucker ⟨7,0,3,8,9⟩ (Bracket.fact (7,8,9) false),
+   .plucker ⟨8,0,1,4,9⟩ (Bracket.fact (8,1,9) false),
+   .plucker ⟨8,0,2,3,5⟩ (Bracket.fact (8,3,5) false),
+   .capacity ⟨(0,3,9),[6,7,8],5,Bracket.fact (0,3,5) false⟩ true (890506357/907000000),
+   .mesh (0,3,9,7,6,8) false,
+   .mesh (0,9,3,7,8,6) true,
+   .mesh (3,0,9,8,6,7) true,
+   .mesh (3,9,0,8,7,6) false,
+   .mesh (9,0,3,6,8,7) false,
+   .mesh (9,3,0,6,7,8) true,
+   .plucker ⟨8,0,2,6,9⟩ (Bracket.fact (8,2,9) true),
+   .plucker ⟨8,0,5,6,9⟩ (Bracket.fact (8,5,9) true)]
+
+def tableTUTmmpp : List SFact := conclusions (initial 1 ++ pathTUTmmpp) stepsTUTmmpp
+
+theorem traceTUTmmpp_checked : replay (boundsList 1) (initial 1 ++ pathTUTmmpp) stepsTUTmmpp = some tableTUTmmpp := by decide +kernel
+
+def pathTUTmpmm : List SFact := [Bracket.fact (3,7,9) false,Bracket.fact (2,5,6) true,Bracket.fact (0,5,7) false,Bracket.fact (0,5,8) false]
+
+def stepsTUTmpmm : List Step :=
+  [.plucker ⟨0,1,3,5,7⟩ (Bracket.fact (0,3,5) true),
+   .plucker ⟨0,1,3,7,8⟩ (Bracket.fact (0,3,8) true),
+   .plucker ⟨0,1,4,5,8⟩ (Bracket.fact (0,4,8) false),
+   .plucker ⟨0,1,5,6,7⟩ (Bracket.fact (0,6,7) false),
+   .plucker ⟨0,1,5,6,8⟩ (Bracket.fact (0,6,8) false),
+   .plucker ⟨3,0,4,7,8⟩ (Bracket.fact (3,7,8) true),
+   .plucker ⟨3,0,4,8,9⟩ (Bracket.fact (3,8,9) false),
+   .plucker ⟨4,0,3,7,8⟩ (Bracket.fact (4,7,8) false),
+   .plucker ⟨4,0,3,8,9⟩ (Bracket.fact (4,8,9) true),
+   .plucker ⟨5,0,1,4,6⟩ (Bracket.fact (5,4,6) true),
+   .plucker ⟨5,0,1,4,8⟩ (Bracket.fact (5,4,8) false),
+   .plucker ⟨7,0,1,3,9⟩ (Bracket.fact (7,1,9) false),
+   .plucker ⟨7,0,1,5,9⟩ (Bracket.fact (7,5,9) false),
+   .plucker ⟨7,0,1,6,9⟩ (Bracket.fact (7,6,9) false),
+   .plucker ⟨7,0,2,3,8⟩ (Bracket.fact (7,2,8) false),
+   .plucker ⟨7,0,3,4,9⟩ (Bracket.fact (7,4,9) false),
+   .plucker ⟨7,0,3,8,9⟩ (Bracket.fact (7,8,9) false),
+   .plucker ⟨8,0,1,4,6⟩ (Bracket.fact (8,4,6) true),
+   .plucker ⟨8,0,1,4,9⟩ (Bracket.fact (8,1,9) false),
+   .plucker ⟨8,0,1,5,9⟩ (Bracket.fact (8,5,9) false),
+   .plucker ⟨8,0,1,6,9⟩ (Bracket.fact (8,6,9) false)]
+
+def tableTUTmpmm : List SFact := conclusions (initial 1 ++ pathTUTmpmm) stepsTUTmpmm
+
+theorem traceTUTmpmm_checked : replay (boundsList 1) (initial 1 ++ pathTUTmpmm) stepsTUTmpmm = some tableTUTmpmm := by decide +kernel
+
+def pathTUTmpmp : List SFact := [Bracket.fact (3,7,9) false,Bracket.fact (2,5,6) true,Bracket.fact (0,5,7) false,Bracket.fact (0,5,8) true]
+
+def stepsTUTmpmp : List Step :=
+  [.plucker ⟨0,1,3,5,7⟩ (Bracket.fact (0,3,5) true),
+   .plucker ⟨0,1,3,5,8⟩ (Bracket.fact (0,3,8) true),
+   .plucker ⟨0,1,4,8,9⟩ (Bracket.fact (0,4,8) false),
+   .plucker ⟨0,1,5,6,7⟩ (Bracket.fact (0,6,7) false),
+   .plucker ⟨0,1,5,8,9⟩ (Bracket.fact (0,5,9) true),
+   .plucker ⟨3,0,4,7,8⟩ (Bracket.fact (3,7,8) true),
+   .plucker ⟨3,0,4,8,9⟩ (Bracket.fact (3,8,9) false),
+   .plucker ⟨4,0,3,7,8⟩ (Bracket.fact (4,7,8) false),
+   .plucker ⟨4,0,3,8,9⟩ (Bracket.fact (4,8,9) true),
+   .plucker ⟨5,0,1,3,8⟩ (Bracket.fact (5,3,8) true),
+   .plucker ⟨5,0,1,4,6⟩ (Bracket.fact (5,4,6) true),
+   .plucker ⟨5,0,1,6,8⟩ (Bracket.fact (5,6,8) false),
+   .plucker ⟨5,0,1,6,9⟩ (Bracket.fact (5,6,9) false),
+   .plucker ⟨5,0,1,7,8⟩ (Bracket.fact (5,7,8) true),
+   .plucker ⟨5,0,1,7,9⟩ (Bracket.fact (5,7,9) true),
+   .plucker ⟨7,0,1,3,9⟩ (Bracket.fact (7,1,9) false),
+   .plucker ⟨7,0,1,6,9⟩ (Bracket.fact (7,6,9) false),
+   .plucker ⟨7,0,2,3,8⟩ (Bracket.fact (7,2,8) false),
+   .plucker ⟨7,0,3,4,9⟩ (Bracket.fact (7,4,9) false),
+   .plucker ⟨7,0,3,8,9⟩ (Bracket.fact (7,8,9) false),
+   .plucker ⟨8,0,1,4,9⟩ (Bracket.fact (8,1,9) false)]
+
+def tableTUTmpmp : List SFact := conclusions (initial 1 ++ pathTUTmpmp) stepsTUTmpmp
+
+theorem traceTUTmpmp_checked : replay (boundsList 1) (initial 1 ++ pathTUTmpmp) stepsTUTmpmp = some tableTUTmpmp := by decide +kernel
+
+
+end Heilbronn.Ten.OneCorner.TwoLowerCentralTwoTop

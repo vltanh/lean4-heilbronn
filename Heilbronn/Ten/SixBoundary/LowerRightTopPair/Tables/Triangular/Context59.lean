@@ -1,0 +1,140 @@
+module
+
+public import Heilbronn.Ten.SixBoundary.LowerRightTopPair.InitialSigns
+
+/-! Determinant context 59 for the triangular BRTT catalogue. -/
+
+@[expose] public section
+
+noncomputable section
+namespace Heilbronn.Ten.SixBoundary.LowerRightTopPair.Tables.Triangular.Context59
+
+open Cover SignTrace
+open LowerUpperPairSide (pointAt)
+
+set_option maxRecDepth 4096
+set_option maxHeartbeats 0
+
+variable {a h b c e f : ℝ} {X : Fin 4 → Point}
+local notation "W" => pointAt a h b c e f X
+
+def given : List SFact := [Bracket.fact (0,2,6) true,
+    Bracket.fact (5,1,6) false]
+
+def signs0 : List SFact := startingSigns false
+
+def signs1 : List SFact := (Bracket.fact (0,2,6) true) :: signs0
+
+def signs2 : List SFact := (Bracket.fact (5,1,6) false) :: signs1
+
+def trace2 : List (Plucker × SFact) := [(⟨2,0,1,3,7⟩, Bracket.fact (2,0,7) false),
+    (⟨2,0,1,4,8⟩, Bracket.fact (2,0,8) false),
+    (⟨2,0,1,4,9⟩, Bracket.fact (2,0,9) false),
+    (⟨5,0,1,2,7⟩, Bracket.fact (5,1,7) true),
+    (⟨5,0,1,2,8⟩, Bracket.fact (5,1,8) true),
+    (⟨5,0,1,2,9⟩, Bracket.fact (5,1,9) true),
+    (⟨1,0,3,5,6⟩, Bracket.fact (1,3,6) true),
+    (⟨5,0,1,3,6⟩, Bracket.fact (5,3,6) false)]
+
+def signs3 : List SFact := [Bracket.fact (5,3,6) false,
+    Bracket.fact (1,3,6) true,
+    Bracket.fact (5,1,9) true,
+    Bracket.fact (5,1,8) true,
+    Bracket.fact (5,1,7) true,
+    Bracket.fact (2,0,9) false,
+    Bracket.fact (2,0,8) false,
+    Bracket.fact (2,0,7) false] ++ signs2
+
+def trace3 : List (Plucker × SFact) := [(⟨1,0,4,5,6⟩, Bracket.fact (1,4,6) true),
+    (⟨1,0,5,6,7⟩, Bracket.fact (1,6,7) false),
+    (⟨1,0,5,6,8⟩, Bracket.fact (1,6,8) false),
+    (⟨1,0,5,6,9⟩, Bracket.fact (1,6,9) false),
+    (⟨3,0,2,4,7⟩, Bracket.fact (3,0,7) true),
+    (⟨4,0,2,3,7⟩, Bracket.fact (4,0,7) true),
+    (⟨3,0,2,4,8⟩, Bracket.fact (3,0,8) false),
+    (⟨3,0,2,4,9⟩, Bracket.fact (3,0,9) false)]
+
+def signs4 : List SFact := [Bracket.fact (3,0,9) false,
+    Bracket.fact (3,0,8) false,
+    Bracket.fact (4,0,7) true,
+    Bracket.fact (3,0,7) true,
+    Bracket.fact (1,6,9) false,
+    Bracket.fact (1,6,8) false,
+    Bracket.fact (1,6,7) false,
+    Bracket.fact (1,4,6) true] ++ signs3
+
+def trace4 : List (Plucker × SFact) := [(⟨0,2,3,7,8⟩, Bracket.fact (0,7,8) true),
+    (⟨2,0,3,7,8⟩, Bracket.fact (2,7,8) true),
+    (⟨0,2,3,7,9⟩, Bracket.fact (0,7,9) true),
+    (⟨2,0,3,7,9⟩, Bracket.fact (2,7,9) true),
+    (⟨2,0,4,5,6⟩, Bracket.fact (2,4,6) true),
+    (⟨4,0,2,5,8⟩, Bracket.fact (4,0,8) true),
+    (⟨4,0,2,5,9⟩, Bracket.fact (4,0,9) true),
+    (⟨4,0,3,7,8⟩, Bracket.fact (4,7,8) true)]
+
+def signs5 : List SFact := [Bracket.fact (4,7,8) true,
+    Bracket.fact (4,0,9) true,
+    Bracket.fact (4,0,8) true,
+    Bracket.fact (2,4,6) true,
+    Bracket.fact (2,7,9) true,
+    Bracket.fact (0,7,9) true,
+    Bracket.fact (2,7,8) true,
+    Bracket.fact (0,7,8) true] ++ signs4
+
+def trace5 : List (Plucker × SFact) := [(⟨4,0,3,7,9⟩, Bracket.fact (4,7,9) true),
+    (⟨5,0,3,7,8⟩, Bracket.fact (5,7,8) true),
+    (⟨5,0,3,7,9⟩, Bracket.fact (5,7,9) true),
+    (⟨3,1,2,4,7⟩, Bracket.fact (3,1,7) true),
+    (⟨4,1,2,3,7⟩, Bracket.fact (4,1,7) true),
+    (⟨3,1,2,4,8⟩, Bracket.fact (3,1,8) false),
+    (⟨3,1,2,4,9⟩, Bracket.fact (3,1,9) false),
+    (⟨1,2,3,7,8⟩, Bracket.fact (1,7,8) true)]
+
+def signs6 : List SFact := [Bracket.fact (1,7,8) true,
+    Bracket.fact (3,1,9) false,
+    Bracket.fact (3,1,8) false,
+    Bracket.fact (4,1,7) true,
+    Bracket.fact (3,1,7) true,
+    Bracket.fact (5,7,9) true,
+    Bracket.fact (5,7,8) true,
+    Bracket.fact (4,7,9) true] ++ signs5
+
+def trace6 : List (Plucker × SFact) := [(⟨1,2,3,7,9⟩, Bracket.fact (1,7,9) true),
+    (⟨4,1,2,5,8⟩, Bracket.fact (4,1,8) true),
+    (⟨4,1,2,5,9⟩, Bracket.fact (4,1,9) true),
+    (⟨3,1,4,6,7⟩, Bracket.fact (3,6,7) true),
+    (⟨4,1,3,6,7⟩, Bracket.fact (4,6,7) true),
+    (⟨6,1,3,7,8⟩, Bracket.fact (6,7,8) true),
+    (⟨6,1,3,7,9⟩, Bracket.fact (6,7,9) true)]
+
+def signs7 : List SFact := [Bracket.fact (6,7,9) true,
+    Bracket.fact (6,7,8) true,
+    Bracket.fact (4,6,7) true,
+    Bracket.fact (3,6,7) true,
+    Bracket.fact (4,1,9) true,
+    Bracket.fact (4,1,8) true,
+    Bracket.fact (1,7,9) true] ++ signs6
+
+def facts : List SFact := signs7
+
+theorem facts_hold (S : Setting a h b c e f X)
+    (ht : OrientHolds false (sarea (f,1) (X 2) (X 3)))
+    (hgiven : AllHold (SFact.Holds W) given) : AllHold (SFact.Holds W) facts := by
+  have holds0 : AllHold (SFact.Holds W) signs0 := S.startingSigns_hold false ht
+  have holds1 : AllHold (SFact.Holds W) signs1 :=
+    List.forall_mem_cons.mpr ⟨hgiven _ (by decide +kernel), holds0⟩
+  have holds2 : AllHold (SFact.Holds W) signs2 :=
+    List.forall_mem_cons.mpr ⟨hgiven _ (by decide +kernel), holds1⟩
+  have holds3 : AllHold (SFact.Holds W) signs3 :=
+    applyTrace_sound holds2 (steps := trace2) (by decide +kernel)
+  have holds4 : AllHold (SFact.Holds W) signs4 :=
+    applyTrace_sound holds3 (steps := trace3) (by decide +kernel)
+  have holds5 : AllHold (SFact.Holds W) signs5 :=
+    applyTrace_sound holds4 (steps := trace4) (by decide +kernel)
+  have holds6 : AllHold (SFact.Holds W) signs6 :=
+    applyTrace_sound holds5 (steps := trace5) (by decide +kernel)
+  have holds7 : AllHold (SFact.Holds W) signs7 :=
+    applyTrace_sound holds6 (steps := trace6) (by decide +kernel)
+  exact holds7
+
+end Heilbronn.Ten.SixBoundary.LowerRightTopPair.Tables.Triangular.Context59

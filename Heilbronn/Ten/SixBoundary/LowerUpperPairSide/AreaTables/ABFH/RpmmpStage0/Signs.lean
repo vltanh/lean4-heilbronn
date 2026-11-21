@@ -1,0 +1,161 @@
+module
+
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.ABFH.RpmmpStage0
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.RegionFacts
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.ArcCapacity
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.Extrema
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.InitialSigns
+
+/-! The sign deductions for AB_FH/rpmmp-0 in the BIIR ledger. -/
+
+@[expose] public section
+
+noncomputable section
+namespace Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.ABFH.RpmmpStage0.Signs
+
+open IntervalCertificate Cover SignTrace
+open OneCorner.LowerCentralSidePair (Endpoint signed_areaVars_index)
+open OneCorner.Pentagon (triangleCost)
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+
+variable {a h b c e f : ℝ} {X : Fin 4 → Point}
+local notation "W" => pointAt a h b c e f X
+local notation "V" => hull a h b c e f X
+local notation "U" => (0 : Fin 7)
+local notation "V'" => (5 : Fin 7)
+
+def holds0 : List SFact := baseSigns ++ signsABFH ++ [Bracket.fact (0,3,7) true, Bracket.fact (0,4,7) false, Bracket.fact (3,5,8) false, Bracket.fact (5,7,9) true]
+
+theorem add_fact {P : ℕ → Point} {tb : List SFact} {fact : SFact}
+    (hf : SFact.Holds P fact) (ht : AllHold (SFact.Holds P) tb) :
+    AllHold (SFact.Holds P) (fact::tb) := by
+  intro f h
+  rcases List.mem_cons.mp h with rfl | h
+  · exact hf
+  · exact ht f h
+
+
+def holds1 : List SFact := (Bracket.fact (8,0,3) true) :: holds0
+
+theorem infer1 (S : Setting a h b c e f X) (hs : AllHold (SFact.Holds W) holds0) :
+    SFact.Holds W (Bracket.fact (8,0,3) true) := by
+  have hOut : ¬ InTriangle (W 3) (W 0) (W 8) (W 5) :=
+    S.vertex_not_in_triangle 4 0 8 5 (by decide) (by decide) (by decide)
+  have hne := S.domain.nonzero (a := 0) (b := 8) (c := 3)
+    (by decide) (by decide) (by decide) (by decide) (by decide) (by decide)
+  apply Bracket.fact_intro (0,8,3) false
+  change sarea (W 0) (W 8) (W 3) < 0
+  apply lt_of_le_of_ne _ hne
+  apply le_of_not_gt
+  intro hp
+  exact hOut ⟨hp, (Bracket.read_sound hs (b := (8,5,3)) (sg := true) (by decide +kernel)), (Bracket.read_sound hs (b := (5,0,3)) (sg := true) (by decide +kernel))⟩
+
+def holds2 : List SFact := (Bracket.fact (7,9,0) false) :: holds1
+
+theorem infer2 (S : Setting a h b c e f X) (hs : AllHold (SFact.Holds W) holds1) :
+    SFact.Holds W (Bracket.fact (7,9,0) false) := by
+  have hOut : ¬ InTriangle (W 0) (W 3) (W 7) (W 9) :=
+    S.vertex_not_in_triangle 0 3 7 9 (by decide) (by decide) (by decide)
+  have hne := S.domain.nonzero (a := 7) (b := 9) (c := 0)
+    (by decide) (by decide) (by decide) (by decide) (by decide) (by decide)
+  apply Bracket.fact_intro (7,9,0) false
+  change sarea (W 7) (W 9) (W 0) < 0
+  apply lt_of_le_of_ne _ hne
+  apply le_of_not_gt
+  intro hp
+  exact hOut ⟨(Bracket.read_sound hs (b := (3,7,0)) (sg := true) (by decide +kernel)), hp, (Bracket.read_sound hs (b := (9,3,0)) (sg := true) (by decide +kernel))⟩
+
+def holds3 : List SFact := (Bracket.fact (3,7,5) false) :: holds2
+
+theorem infer3 (S : Setting a h b c e f X) (hs : AllHold (SFact.Holds W) holds2) :
+    SFact.Holds W (Bracket.fact (3,7,5) false) := by
+  have hOut : ¬ InTriangle (W 5) (W 3) (W 7) (W 9) :=
+    S.vertex_not_in_triangle 6 3 7 9 (by decide) (by decide) (by decide)
+  have hne := S.domain.nonzero (a := 3) (b := 7) (c := 5)
+    (by decide) (by decide) (by decide) (by decide) (by decide) (by decide)
+  apply Bracket.fact_intro (3,7,5) false
+  change sarea (W 3) (W 7) (W 5) < 0
+  apply lt_of_le_of_ne _ hne
+  apply le_of_not_gt
+  intro hp
+  exact hOut ⟨hp, (Bracket.read_sound hs (b := (7,9,5)) (sg := true) (by decide +kernel)), (Bracket.read_sound hs (b := (9,3,5)) (sg := true) (by decide +kernel))⟩
+
+def holds4 : List SFact := (Bracket.fact (8,9,0) false) :: holds3
+
+theorem infer4 (S : Setting a h b c e f X) (hs : AllHold (SFact.Holds W) holds3) :
+    SFact.Holds W (Bracket.fact (8,9,0) false) := by
+  have hOut : ¬ InTriangle (W 0) (W 3) (W 8) (W 9) :=
+    S.vertex_not_in_triangle 0 3 8 9 (by decide) (by decide) (by decide)
+  have hne := S.domain.nonzero (a := 8) (b := 9) (c := 0)
+    (by decide) (by decide) (by decide) (by decide) (by decide) (by decide)
+  apply Bracket.fact_intro (8,9,0) false
+  change sarea (W 8) (W 9) (W 0) < 0
+  apply lt_of_le_of_ne _ hne
+  apply le_of_not_gt
+  intro hp
+  exact hOut ⟨(Bracket.read_sound hs (b := (3,8,0)) (sg := true) (by decide +kernel)), hp, (Bracket.read_sound hs (b := (9,3,0)) (sg := true) (by decide +kernel))⟩
+
+def holds5 : List SFact := (Bracket.fact (8,9,5) false) :: holds4
+
+theorem infer5 (S : Setting a h b c e f X) (hs : AllHold (SFact.Holds W) holds4) :
+    SFact.Holds W (Bracket.fact (8,9,5) false) := by
+  have hOut : ¬ InTriangle (W 5) (W 3) (W 8) (W 9) :=
+    S.vertex_not_in_triangle 6 3 8 9 (by decide) (by decide) (by decide)
+  have hne := S.domain.nonzero (a := 8) (b := 9) (c := 5)
+    (by decide) (by decide) (by decide) (by decide) (by decide) (by decide)
+  apply Bracket.fact_intro (8,9,5) false
+  change sarea (W 8) (W 9) (W 5) < 0
+  apply lt_of_le_of_ne _ hne
+  apply le_of_not_gt
+  intro hp
+  exact hOut ⟨(Bracket.read_sound hs (b := (3,8,5)) (sg := true) (by decide +kernel)), hp, (Bracket.read_sound hs (b := (9,3,5)) (sg := true) (by decide +kernel))⟩
+
+def holds6 : List SFact := (Bracket.fact (4,0,8) false) :: holds5
+
+theorem infer6 (S : Setting a h b c e f X) (hbox : box.Holds (physical a h b c e f X)) (hs : AllHold (SFact.Holds W) holds5) :
+    SFact.Holds W (Bracket.fact (4,0,8) false) := by
+  have hOut : ¬ InTriangle (W 8) (W 0) (W 3) (W 4) :=
+    by
+      intro hi
+      have hp : ∀ j ∈ ([7, 8] : List ℕ), InsideTriangle (W j) (W 0) (W 3) (W 4) := by
+        simp only [List.forall_mem_cons]
+        exact ⟨Or.inl ⟨(Bracket.read_sound hs (b := (0,3,7)) (sg := true) (by decide +kernel)), (Bracket.read_sound hs (b := (3,4,7)) (sg := true) (by decide +kernel)), (Bracket.read_sound hs (b := (4,0,7)) (sg := true) (by decide +kernel))⟩, Or.inl hi, List.forall_mem_nil _⟩
+      have hc := S.domain.triangle_cost (a := 0) (b := 3) (c := 4)
+        (by decide) (by simp) (by decide) hp
+      rw [abs_of_pos (inTri_pos hi)] at hc
+      have hu := box_seed hbox hs (0,3,4) true false
+          [((1),[]), ((-1),[0]), ((-1),[3, 4]), ((1),[0, 4])] (334607913/500000000) (by decide) (by decide +kernel) (by decide +kernel)
+          (by
+            norm_num [IntervalCertificate.Polynomial.eval,physical,pointAt,cloud,Bracket.eval,sgArea,sarea]
+            all_goals ring)
+          (by decide +kernel)
+      simp [Endpoint.Holds] at hu
+      rw [← signed_areaVars_index (0,3,4) true hs
+        (by decide) (by decide +kernel)] at hu
+      norm_num [triangleCost,OneCorner.Pentagon.σ,sgArea,Bracket.eval,pointAt,cloud,sarea] at hc hu
+      linarith only [hc,hu]
+  have hne := S.domain.nonzero (a := 4) (b := 0) (c := 8)
+    (by decide) (by decide) (by decide) (by decide) (by decide) (by decide)
+  apply Bracket.fact_intro (4,0,8) false
+  change sarea (W 4) (W 0) (W 8) < 0
+  apply lt_of_le_of_ne _ hne
+  apply le_of_not_gt
+  intro hp
+  exact hOut ⟨(Bracket.read_sound hs (b := (0,3,8)) (sg := true) (by decide +kernel)), (Bracket.read_sound hs (b := (3,4,8)) (sg := true) (by decide +kernel)), hp⟩
+
+theorem signs_hold (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) U V')
+    (hbox : box.Holds (physical a h b c e f X)) (ht0 : AllHold (SFact.Holds W) holds0) :
+    AllHold (SFact.Holds W) facts := by
+  have ht1 := add_fact (infer1 S ht0) ht0
+  have ht2 := add_fact (infer2 S ht1) ht1
+  have ht3 := add_fact (infer3 S ht2) ht2
+  have ht4 := add_fact (infer4 S ht3) ht3
+  have ht5 := add_fact (infer5 S ht4) ht4
+  have ht6 := add_fact (infer6 S hbox ht5) ht5
+  have hall : facts.all (holds6.contains) = true := by decide +kernel
+  intro f hf
+  exact ht6 f (List.contains_iff_mem.mp (List.all_eq_true.mp hall f hf))
+
+end Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.ABFH.RpmmpStage0.Signs

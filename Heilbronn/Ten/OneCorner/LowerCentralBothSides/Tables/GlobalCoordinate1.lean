@@ -1,0 +1,9 @@
+module
+
+public import Heilbronn.Ten.OneCorner.LowerCentralBothSides.Tables.GlobalCoordinate1.Bounds1
+public import Heilbronn.Ten.OneCorner.LowerCentralBothSides.Tables.GlobalCoordinate1.Bounds2
+public import Heilbronn.Ten.OneCorner.LowerCentralBothSides.Tables.GlobalCoordinate1.Bounds3
+public import Heilbronn.Ten.OneCorner.LowerCentralBothSides.Tables.GlobalCoordinate1.Bounds4
+public import Heilbronn.Ten.OneCorner.LowerCentralBothSides.Tables.GlobalCoordinate1.Bounds5
+public import Heilbronn.Ten.OneCorner.LowerCentralBothSides.Tables.GlobalCoordinate1.Bounds6
+public import Heilbronn.Ten.OneCorner.LowerCentralBothSides.Tables.GlobalCoordinate1.Bounds7

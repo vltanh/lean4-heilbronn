@@ -17,6 +17,13 @@ fixed rational polynomial certificates with complete sign covers. All five
 normalized families are handled. The original case register now has
 **62 closed parent rows and 221 closed leaves; none remain open**.
 
+## Lean implementation
+
+`lake build` checks the exported Lean results. The nine-point theorem and equality
+classification are in [Heilbronn/Nine/Uniqueness.lean](Heilbronn/Nine/Uniqueness.lean).
+The ten-point translation uses the same [shared geometry](Heilbronn/Common/)
+and is tracked in [n10/LEAN.md](n10/LEAN.md).
+
 ## Read the proof
 
 | Entry point | Contents |
@@ -82,8 +89,7 @@ are the proof objects.
 
 ## Mathematical scope
 
-This is a completed mathematical proof with exact finite certificates.
-It is **not a Lean formalization**. The scripts and manuscripts have received
+The hand proof uses exact finite certificates. The scripts and manuscripts have received
 separate internal reconstruction and geometric audits; external peer review
 is not claimed. The convex-nonagon step uses the classical planar affine
 isoperimetric inequality, with a primary reference and the full reduction

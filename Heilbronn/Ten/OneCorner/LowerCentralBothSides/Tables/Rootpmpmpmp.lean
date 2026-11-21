@@ -1,0 +1,682 @@
+module
+
+public import Heilbronn.Ten.OneCorner.LowerCentralBothSides.Tables.GlobalCoordinate1
+
+/-! Exact signed and affine deductions for rootpmpmpmp. -/
+
+@[expose] public section
+
+noncomputable section
+namespace Heilbronn.Ten.OneCorner.LowerCentralBothSides
+
+open Cover SignTrace IntervalCertificate
+open TwoLowerSideTop (coordinates physicalPoint)
+open LowerCentralSidePair (Endpoint areaVars recordAt ScalarEnd)
+open LowerCentralThreeCaps (containsBox containsBox_sound)
+open CentralPairThreeCaps (CoordinateBound CoordinateCertificate RecordsHold Combination emptyBox emptyBox_sound)
+open TwoLowerCentralTwoTop (pluckerConflict pluckerConflict_false)
+
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+
+variable {h c d f : ℝ} {Y Z P Q R : Point}
+local notation "x" => coordinates h c d f Y Z P Q R
+local notation "V" => physicalPoint x
+local notation "A" => areaVars V
+
+def pathRootpmpmpmp : List SFact := [Bracket.fact (2,6,9) true,Bracket.fact (2,7,9) false,Bracket.fact (1,3,6) true,Bracket.fact (1,7,8) false,Bracket.fact (0,5,7) true,Bracket.fact (2,4,6) false,Bracket.fact (0,3,5) true]
+
+def inputRootpmpmpmp : Box := [((93/250),(897/1000)),((93/250),(897/1000)),((93/250),(897/1000)),((93/250),(897/1000)),((31/299),(907/1000)),((31/299),(907/1000)),((31/299),(907/1000)),((31/299),(907/1000)),((31/299),(907/1000)),((31/299),(907/1000)),((93/250),1),((31/299),(897/1000)),((31/299),(897/1000)),((93/250),1)]
+
+theorem inputRootpmpmpmp_sound (S : Core h c d f Y Z P Q R) (hp : AllHold (SFact.Holds V) pathRootpmpmpmp) : inputRootpmpmpmp.Holds x := by
+  exact containsBox_sound (inner := boundsList) (by decide +kernel) S.base_box
+
+
+def traceRootpmpmpmp : List SignStep := [
+   .extreme 8 3 true ⟨(0,1,6),[],3,Bracket.fact (6,0,3) true⟩,
+   .extreme 2 8 true ⟨(0,1,7),[],8,Bracket.fact (7,0,8) true⟩,
+   .extreme 8 3 true ⟨(0,2,5),[],3,Bracket.fact (2,5,3) false⟩,
+   .extreme 3 4 true ⟨(0,2,6),[],4,Bracket.fact (6,0,4) false⟩,
+   .extreme 4 9 true ⟨(0,2,6),[],9,Bracket.fact (6,0,9) false⟩,
+   .extreme 0 2 true ⟨(1,5,9),[],2,Bracket.fact (5,9,2) false⟩,
+   .extreme 4 9 true ⟨(2,3,5),[],9,Bracket.fact (3,5,9) false⟩,
+   .extreme 9 1 true ⟨(2,3,5),[],1,Bracket.fact (3,5,1) false⟩,
+   .extreme 4 9 true ⟨(2,3,7),[],9,Bracket.fact (3,7,9) false⟩,
+   .extreme 4 9 true ⟨(2,5,8),[],9,Bracket.fact (5,8,9) true⟩,
+   .extreme 9 1 true ⟨(2,5,8),[],1,Bracket.fact (5,8,1) true⟩,
+   .extreme 4 9 true ⟨(2,7,8),[],9,Bracket.fact (7,8,9) true⟩,
+   .extreme 9 1 true ⟨(3,4,5),[],1,Bracket.fact (4,5,1) false⟩,
+   .extreme 0 2 true ⟨(3,5,8),[],0,Bracket.fact (5,8,0) false⟩,
+   .extreme 0 2 true ⟨(3,6,8),[],0,Bracket.fact (6,8,0) false⟩,
+   .extreme 9 1 true ⟨(3,6,8),[],1,Bracket.fact (6,8,1) false⟩,
+   .extreme 0 2 true ⟨(4,5,9),[],2,Bracket.fact (4,5,2) true⟩,
+   .extreme 2 8 true ⟨(4,5,9),[],8,Bracket.fact (4,5,8) true⟩,
+   .extreme 0 2 true ⟨(4,7,9),[],2,Bracket.fact (4,7,2) true⟩,
+   .extreme 2 8 true ⟨(4,7,9),[],8,Bracket.fact (4,7,8) true⟩,
+   .line ⟨1,5,6,(.quad (1,2,3,4)),6,true⟩,
+   .line ⟨1,5,7,(.quad (1,2,3,4)),7,true⟩,
+   .line ⟨2,5,6,(.quad (1,2,3,4)),6,false⟩,
+   .line ⟨2,5,7,(.quad (1,2,3,4)),7,false⟩,
+   .line ⟨3,6,5,(.triangle (0,1,2)),5,true⟩,
+   .line ⟨4,6,5,(.triangle (0,1,2)),5,false⟩,
+   .line ⟨6,8,5,(.triangle (0,1,2)),5,false⟩,
+   .line ⟨6,9,5,(.triangle (0,1,2)),5,true⟩,
+   .line ⟨7,8,5,(.triangle (0,1,2)),5,false⟩,
+   .capacity ⟨(1,3,4),[6],7,Bracket.fact (1,3,7) false⟩ true (157/250) .box,
+   .plucker ⟨0,1,3,5,7⟩ (Bracket.fact (0,3,7) true),
+   .plucker ⟨1,0,3,6,7⟩ (Bracket.fact (1,6,7) false),
+   .plucker ⟨2,0,4,6,7⟩ (Bracket.fact (2,6,7) true),
+   .plucker ⟨3,0,1,6,7⟩ (Bracket.fact (3,6,7) true),
+   .plucker ⟨4,1,2,6,7⟩ (Bracket.fact (4,6,7) false),
+   .plucker ⟨5,0,1,3,7⟩ (Bracket.fact (5,3,7) true),
+   .plucker ⟨6,0,1,7,8⟩ (Bracket.fact (6,7,8) true),
+   .plucker ⟨6,0,1,7,9⟩ (Bracket.fact (6,7,9) false),
+   .plucker ⟨7,0,1,5,6⟩ (Bracket.fact (7,5,6) true)]
+
+def tableRootpmpmpmp : List SFact := conclusions (initial ++ pathRootpmpmpmp) traceRootpmpmpmp
+
+theorem signsRootpmpmpmp_checked :
+    replaySigns inputRootpmpmpmp (initial ++ pathRootpmpmpmp) traceRootpmpmpmp = some tableRootpmpmpmp := by decide +kernel
+
+theorem signsRootpmpmpmp_sound (S : Core h c d f Y Z P Q R) (hp : AllHold (SFact.Holds V) pathRootpmpmpmp) : AllHold (SFact.Holds V) tableRootpmpmpmp :=
+  S.stage_signs hp (inputRootpmpmpmp_sound S hp) signsRootpmpmpmp_checked
+
+def seedsRootpmpmpmp : List (Seed × ℚ) := [
+   (.cost (0,1,2) false [5],(279/1000)),
+   (.cost (0,1,3) false [5,7],(347/500)),
+   (.cost (0,1,7) false [],(93/1000)),
+   (.cost (0,1,8) false [5],(279/1000)),
+   (.cost (0,1,9) false [],(93/1000)),
+   (.floor (0,2,3) true,(8649/62500)),
+   (.floor (0,2,4) true,(93/250)),
+   (.cost (0,2,5) true [],(93/1000)),
+   (.cost (0,2,7) true [5],(279/1000)),
+   (.cost (0,2,8) true [],(93/1000)),
+   (.cost (0,3,4) true [6],(279/1000)),
+   (.cost (0,3,5) true [],(93/1000)),
+   (.cost (0,3,7) true [5],(279/1000)),
+   (.cost (0,5,7) true [],(93/1000)),
+   (.cost (0,6,7) true [],(93/1000)),
+   (.cost (0,7,8) false [5],(279/1000)),
+   (.floor (1,2,3) true,(93/250)),
+   (.floor (1,2,4) true,(93/250)),
+   (.cost (1,2,5) false [],(93/1000)),
+   (.cost (1,2,7) true [],(93/1000)),
+   (.cost (1,2,9) true [7],(279/1000)),
+   (.cost (1,3,4) true [6],(279/1000)),
+   (.cost (1,3,5) false [7],(279/1000)),
+   (.cost (1,3,6) true [],(93/1000)),
+   (.cost (1,3,7) false [],(93/1000)),
+   (.cost (1,4,8) false [7],(279/1000)),
+   (.cost (1,4,9) true [],(93/1000)),
+   (.cost (1,5,6) true [7],(279/1000)),
+   (.cost (1,5,7) true [],(93/1000)),
+   (.cost (1,6,7) false [],(93/1000)),
+   (.cost (1,7,8) false [],(93/1000)),
+   (.cost (2,3,4) true [6],(279/1000)),
+   (.cost (2,3,8) false [],(93/1000)),
+   (.cost (2,4,6) false [],(93/1000)),
+   (.cost (2,5,7) false [],(93/1000)),
+   (.cost (2,5,8) false [],(93/1000)),
+   (.cost (2,6,7) true [],(93/1000)),
+   (.cost (2,7,8) false [],(93/1000)),
+   (.cost (2,7,9) false [],(93/1000)),
+   (.cost (3,4,5) true [6],(279/1000)),
+   (.cost (3,4,6) true [],(93/1000)),
+   (.cost (3,4,7) true [6],(279/1000)),
+   (.cost (3,4,8) true [],(93/1000)),
+   (.cost (3,6,7) true [],(93/1000)),
+   (.cost (4,6,7) false [],(93/1000)),
+   (.cost (4,6,9) false [],(93/1000)),
+   (.cap (0,1,3) false .box,(897/1000)),
+   (.cap (0,1,8) false .box,(897/1000)),
+   (.cap (0,2,4) true .box,(897/1000)),
+   (.cap (0,2,6) true .box,(813579/1000000)),
+   (.cap (0,2,7) true .box,(813579/1000000)),
+   (.cap (0,3,4) true .box,(53851/62500)),
+   (.cap (0,3,9) true .box,(71867/74750)),
+   (.cap (1,2,3) true .box,(897/1000)),
+   (.cap (1,3,4) true .box,(157/250)),
+   (.cap (1,3,8) false .box,(237203/299000)),
+   (.cap (2,3,4) true .box,(157/250)),
+   (.cap (2,7,8) false .box,(20257/25000)),
+   (.cap (3,4,5) true .box,(13667949/18687500))]
+
+def ancestorsRootpmpmpmp : Array Endpoint := #[
+   ]
+
+theorem seedsRootpmpmpmp_checked :
+    (seedsRootpmpmpmp.all (fun (b,v) => b.check inputRootpmpmpmp tableRootpmpmpmp ancestorsRootpmpmpmp v)) = true := by decide +kernel
+
+def stepsRootpmpmpmp : List AreaStep := [
+   ⟨.ordinary (.relation (.fan (0,1,3) 7)) [46,24,2],⟨37,false,(711/1000)⟩⟩,
+   ⟨.ordinary (.relation (.fan (0,1,3) 7)) [46,24,12],⟨17,false,(21/40)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨0,1,3,5,7⟩)) [11,2,1,13,59],⟨15,true,(5147/50000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,0,3,7,8⟩)) [24,3,30,1,55],⟨17,true,(114063/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,4,6⟩)) [40,1,23,10,54],⟨36,true,(14409/100000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,1,2,4,6⟩)) [31,23,40,16,54],⟨236,true,(48203/500000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨4,1,2,3,6⟩)) [33,21,40,17,56],⟨146,true,(48203/500000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨7,0,1,3,8⟩)) [24,15,30,12,60],⟨378,true,(19769/200000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 2 3)) [0,40,5,65,1,33,53],⟨46,true,(14469/125000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,2,5))) [18,7,61],⟨12,true,(14447/50000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,3,7))) [24,46,62],⟨37,false,(689937/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,3,4,6))) [40,63,67],⟨34,true,(176421/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,4,6))) [40,23,65],⟨134,true,(141203/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,7,8))) [66,24,30],⟨138,true,(56969/200000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (2,3,4,6))) [64,33,40],⟨234,true,(141203/500000)⟩⟩,
+   ⟨.ordinary (.relation (.quad (0,3,4,1) [5,6,7] false)) [51],⟨14,true,(80181/500000)⟩⟩,
+   ⟨.ordinary (.relation (.anchorQuad false)) [71],⟨123,false,(358797/500000)⟩⟩,
+   ⟨.ordinary (.relation (.anchorQuad true)) [73],⟨124,false,(358797/500000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨0,1,3,5,7⟩)) [11,62,1,13,69],⟨15,true,(54461/500000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,0,2,3,7⟩)) [19,1,24,68,75],⟨17,true,(31847/250000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,2,3,4,9⟩)) [16,26,20,71,76],⟨139,true,(15801/100000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,2,8⟩)) [32,1,72,5,75],⟨38,true,(18109/125000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,4,6⟩)) [40,1,23,70,54],⟨36,true,(6201/40000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,7,8⟩)) [24,80,72,12,46],⟨378,true,(103617/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,1,2,4,6⟩)) [73,23,40,16,54],⟨236,true,(9691/100000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨4,1,2,3,6⟩)) [33,71,40,17,56],⟨146,true,(9691/100000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 2 3)) [68,40,5,84,1,33,75],⟨46,true,(146077/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 3 9)) [1,45,79,85,4,40,52],⟨146,true,(50067/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,2,5))) [18,7,77],⟨12,true,(147461/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,3,7))) [24,46,78],⟨37,false,(169153/250000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,3,4,6))) [40,81,85],⟨34,true,(197051/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,4,6))) [40,23,86],⟨134,true,(143067/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,7,8))) [82,24,30],⟨138,true,(289617/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (2,3,4,6))) [83,33,40],⟨234,true,(28291/100000)⟩⟩,
+   ⟨.ordinary (.relation (.anchorQuad false)) [90],⟨123,false,(356933/500000)⟩⟩,
+   ⟨.ordinary (.relation (.anchorQuad true)) [92],⟨124,false,(71709/100000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨0,1,3,5,7⟩)) [11,78,1,13,88],⟨15,true,(112899/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,0,2,3,7⟩)) [19,1,24,87,93],⟨17,true,(128833/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,2,3,4,9⟩)) [16,26,20,90,94],⟨139,true,(159571/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,2,8⟩)) [32,1,91,5,93],⟨38,true,(73277/500000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,4,6⟩)) [40,1,23,89,54],⟨36,true,(10071/62500)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,7,8⟩)) [24,98,91,12,46],⟨378,true,(26319/250000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,1,2,4,6⟩)) [92,23,40,16,54],⟨236,true,(19397/200000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 2 3)) [87,40,5,86,1,33,93],⟨46,true,(37061/250000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 3 9)) [1,45,97,102,4,40,52],⟨146,true,(100731/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,2,5))) [18,7,95],⟨12,true,(298899/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,3,7))) [24,46,96],⟨37,false,(675167/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,3,4,6))) [40,99,102],⟨34,true,(20119/50000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,4,6))) [40,23,103],⟨134,true,(286731/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,7,8))) [100,24,30],⟨138,true,(72819/250000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (2,3,4,6))) [101,33,40],⟨234,true,(56597/200000)⟩⟩,
+   ⟨.ordinary (.relation (.anchorQuad false)) [107],⟨123,false,(713269/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.anchorQuad true)) [109],⟨124,false,(143403/200000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨0,1,3,5,7⟩)) [11,96,1,13,105],⟨15,true,(5667/50000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,0,2,3,7⟩)) [19,1,24,104,110],⟨17,true,(129459/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,2,3,4,9⟩)) [16,26,20,107,111],⟨139,true,(7991/50000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,2,8⟩)) [32,1,108,5,110],⟨38,true,(146999/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,4,6⟩)) [40,1,23,106,54],⟨36,true,(81181/500000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,7,8⟩)) [24,115,108,12,46],⟨378,true,(52919/500000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,1,2,4,6⟩)) [109,23,40,16,54],⟨236,true,(24249/250000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 2 3)) [104,40,5,103,1,33,110],⟨46,true,(74501/500000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 3 9)) [1,45,114,119,4,40,52],⟨146,true,(20179/200000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,2,5))) [18,7,112],⟨12,true,(14967/50000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,3,7))) [24,46,113],⟨37,false,(674541/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,3,4,6))) [40,116,119],⟨34,true,(101091/250000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,4,6))) [40,23,120],⟨134,true,(57379/200000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,7,8))) [117,24,30],⟨138,true,(145919/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (2,3,4,6))) [118,33,40],⟨234,true,(70749/250000)⟩⟩,
+   ⟨.ordinary (.relation (.anchorQuad false)) [124],⟨123,false,(142621/200000)⟩⟩,
+   ⟨.ordinary (.relation (.anchorQuad true)) [126],⟨124,false,(179251/250000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨0,1,3,5,7⟩)) [11,113,1,13,122],⟨15,true,(113531/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,0,2,3,7⟩)) [19,1,24,121,127],⟨17,true,(129547/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,2,3,4,9⟩)) [16,26,20,124,128],⟨139,true,(159887/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,2,8⟩)) [32,1,125,5,127],⟨38,true,(73571/500000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,4,6⟩)) [40,1,23,123,54],⟨36,true,(32531/200000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,7,8⟩)) [24,132,125,12,46],⟨378,true,(106027/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,2,4,7⟩)) [126,12,41,5,51],⟨237,true,(136447/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,1,2,4,6⟩)) [126,23,40,16,54],⟨236,true,(96997/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 2 3)) [121,40,5,120,1,33,127],⟨46,true,(74563/500000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 3 9)) [1,45,131,137,4,40,52],⟨146,true,(50463/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,2,5))) [18,7,129],⟨12,true,(299531/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,3,7))) [24,46,130],⟨37,false,(674453/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,3,4,6))) [40,133,137],⟨34,true,(404781/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,4,6))) [40,23,138],⟨134,true,(143463/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,7,8))) [134,24,30],⟨138,true,(292027/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (2,3,4,6))) [136,33,40],⟨234,true,(282997/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.anchorQuad false)) [142],⟨123,false,(356537/500000)⟩⟩,
+   ⟨.ordinary (.relation (.anchorQuad true)) [144],⟨124,false,(717003/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨0,1,3,5,7⟩)) [11,130,1,13,140],⟨15,true,(56779/500000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,0,2,3,7⟩)) [19,1,24,139,145],⟨17,true,(129577/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,2,3,4,9⟩)) [16,26,20,142,146],⟨139,true,(159899/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,2,8⟩)) [32,1,143,5,145],⟨38,true,(29437/200000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,4,6⟩)) [40,1,23,141,54],⟨36,true,(162717/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,7,8⟩)) [24,150,143,12,46],⟨378,true,(106091/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 2 3)) [139,40,5,138,1,33,145],⟨46,true,(149163/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 3 9)) [1,45,149,153,4,40,52],⟨146,true,(50467/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,2,5))) [18,7,147],⟨12,true,(149779/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,3,7))) [24,46,148],⟨37,false,(674423/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,3,4,6))) [40,151,153],⟨34,true,(5061/12500)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,4,6))) [40,23,154],⟨134,true,(143467/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,7,8))) [152,24,30],⟨138,true,(292091/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.anchorQuad false)) [158],⟨123,false,(356533/500000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨0,1,3,5,7⟩)) [11,148,1,13,156],⟨15,true,(113567/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,0,2,3,7⟩)) [19,1,24,155,160],⟨17,true,(64791/500000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,2,3,4,9⟩)) [16,26,20,158,146],⟨139,true,(79951/500000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,2,8⟩)) [32,1,159,5,160],⟨38,true,(147199/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,4,6⟩)) [40,1,23,157,54],⟨36,true,(40683/250000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,7,8⟩)) [24,164,159,12,46],⟨378,true,(1658/15625)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 2 3)) [155,40,5,154,1,33,160],⟨46,true,(14917/100000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 3 9)) [1,45,163,167,4,40,52],⟨146,true,(12617/125000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,2,5))) [18,7,161],⟨12,true,(299567/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,3,7))) [24,46,162],⟨37,false,(337209/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,3,4,6))) [40,165,167],⟨34,true,(202451/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,4,6))) [40,23,168],⟨134,true,(35867/125000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,7,8))) [166,24,30],⟨138,true,(18257/62500)⟩⟩,
+   ⟨.ordinary (.relation (.anchorQuad false)) [172],⟨123,false,(89133/125000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨0,1,3,5,7⟩)) [11,162,1,13,170],⟨15,true,(113569/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,0,2,3,7⟩)) [19,1,24,169,174],⟨17,true,(8099/62500)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨1,2,3,4,9⟩)) [16,26,20,172,146],⟨139,true,(159903/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,2,8⟩)) [32,1,173,5,174],⟨38,true,(147203/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,4,6⟩)) [40,1,23,171,54],⟨36,true,(32547/200000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,7,8⟩)) [24,178,173,12,46],⟨378,true,(106119/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 2 3)) [169,40,5,168,1,33,174],⟨46,true,(37293/250000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 3 9)) [1,45,177,181,4,40,52],⟨146,true,(100937/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,2,5))) [18,7,175],⟨12,true,(299569/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,3,7))) [24,46,176],⟨37,false,(42151/62500)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,1,6,7))) [29,176,14],⟨16,true,(4931/15625)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,3,4,6))) [40,179,181],⟨34,true,(404907/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,4,6))) [40,23,182],⟨134,true,(286937/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,7,8))) [180,24,30],⟨138,true,(292119/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.anchorQuad false)) [187],⟨123,false,(713063/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.fan (1,2,3) 7)) [189,19,24],⟨237,false,(527063/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,2,8⟩)) [32,1,188,5,189],⟨38,true,(29441/200000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,4,6⟩)) [40,1,23,186,54],⟨36,true,(10171/62500)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,7,8⟩)) [24,191,188,12,46],⟨378,true,(106121/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.six 0 2 1 3 4 6)) [40,183,182,5,23,6,54],⟨26,true,(60847/500000)⟩⟩,
+   ⟨.ordinary (.relation (.six 4 6 0 1 2 3)) [183,40,5,182,1,33,189],⟨46,true,(149173/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (0,3,4,6))) [40,51,192],⟨46,false,(15147/25000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,7,8))) [193,24,30],⟨138,true,(292121/1000000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨3,0,1,7,8⟩)) [24,191,197,12,46],⟨378,true,(53061/500000)⟩⟩,
+   ⟨.ordinary (.relation (.six 2 5 0 1 3 8)) [1,35,197,7,191,18,47],⟨235,true,(58751/500000)⟩⟩,
+   ⟨.ordinary (.relation (.affine (1,3,7,8))) [198,24,30],⟨138,true,(146061/500000)⟩⟩,
+   ⟨.ordinary (.relation (.plucker ⟨2,1,3,4,5⟩)) [144,18,199,17,189],⟨245,true,(98209/1000000)⟩⟩]
+
+def recordsRootpmpmpmp : Array Endpoint := recordsThrough seedsRootpmpmpmp stepsRootpmpmpmp 143
+
+theorem recordsRootpmpmpmp_sound (S : Core h c d f Y Z P Q R) (hp : AllHold (SFact.Holds V) pathRootpmpmpmp) : RecordsHold A recordsRootpmpmpmp := by
+  have hsigns := signsRootpmpmpmp_sound S hp
+  have hbase := S.stage_seeds hsigns (inputRootpmpmpmp_sound S hp) records_empty seedsRootpmpmpmp_checked
+  have h0 : RecordsHold A (recordsThrough seedsRootpmpmpmp stepsRootpmpmpmp 24) :=
+    S.run_area hsigns hbase (ss := (stepsRootpmpmpmp.drop 0).take 24) (by decide +kernel)
+  have h1 : RecordsHold A (recordsThrough seedsRootpmpmpmp stepsRootpmpmpmp 48) :=
+    S.run_area hsigns h0 (ss := (stepsRootpmpmpmp.drop 24).take 24) (by decide +kernel)
+  have h2 : RecordsHold A (recordsThrough seedsRootpmpmpmp stepsRootpmpmpmp 72) :=
+    S.run_area hsigns h1 (ss := (stepsRootpmpmpmp.drop 48).take 24) (by decide +kernel)
+  have h3 : RecordsHold A (recordsThrough seedsRootpmpmpmp stepsRootpmpmpmp 96) :=
+    S.run_area hsigns h2 (ss := (stepsRootpmpmpmp.drop 72).take 24) (by decide +kernel)
+  have h4 : RecordsHold A (recordsThrough seedsRootpmpmpmp stepsRootpmpmpmp 120) :=
+    S.run_area hsigns h3 (ss := (stepsRootpmpmpmp.drop 96).take 24) (by decide +kernel)
+  have h5 : RecordsHold A (recordsThrough seedsRootpmpmpmp stepsRootpmpmpmp 143) :=
+    S.run_area hsigns h4 (ss := (stepsRootpmpmpmp.drop 120).take 23) (by decide +kernel)
+  exact h5
+
+def factorsRootpmpmpmp : List PhysicalFactor := [
+   ⟨.quadArea (6,4,1,0) true (.original (.scalar 196)) [7] 182 195 185 74,[((-15057075101/1000000000000),[]),((15147/25000),[0,3]),((-1961/12500),[0,6]),((-1961/12500),[3,7]),((1961/12500),[6])]⟩,
+   ⟨.quadArea (2,3,7,0) false (.original (.scalar 190)) [5] 135 5 8 12,[((-1180130103/62500000000),[]),((78063/1000000),[1,2]),((449/1000),[1,9])]⟩,
+   ⟨.quadArea (3,7,0,2) false (.original (.scalar 184)) [5] 12 135 5 8,[((-38068713/1000000000),[]),((42151/62500),[1,2]),((-28177/125000),[1,9]),((-28177/125000),[2,8]),((28177/125000),[9])]⟩,
+   ⟨.quadArea (2,8,7,0) false (.original (.scalar 57)) [5] 37 9 8 15,[((-8649/1000000),[]),((449/1000),[1,9]),((1129/3125),[1,11])]⟩,
+   ⟨.endpoint (1,2,3) true 189,[((713063/1000000),[]),((-1),[0]),(1,[0,1]),((-1),[1,2])]⟩,
+   ⟨.endpoint (1,2,4) true 146,[((717003/1000000),[]),(1,[0,1]),((-1),[0,3]),((-1),[1])]⟩,
+   ⟨.endpoint (0,2,4) true 48,[((897/1000),[]),((-1),[1])]⟩,
+   ⟨.endpoint (0,3,4) true 51,[((-8649/62500),[]),(1,[2,3])]⟩,
+   ⟨.endpoint (0,1,3) false 46,[((897/1000),[]),((-1),[0])]⟩,
+   ⟨.endpoint (0,1,7) false 60,[((21/40),[]),((-1),[0,8])]⟩,
+   ⟨.endpoint (2,3,8) false 32,[((-93/1000),[]),((-1),[1,2]),(1,[1,11]),(1,[2,10]),((-1),[11])]⟩,
+   ⟨.endpoint (2,4,6) false 33,[((-93/1000),[]),((-1),[1]),(1,[1,7]),((-1),[3,7]),(1,[6])]⟩,
+   ⟨.endpoint (2,7,9) false 38,[((-93/1000),[]),((-1),[1,9]),(1,[1,13]),((-1),[8,13]),(1,[9,12])]⟩,
+   ⟨.endpoint (2,5,7) false 34,[((-93/1000),[]),((-1),[1,5]),(1,[1,9]),((-1),[4,9]),(1,[5,8])]⟩,
+   ⟨.endpoint (3,4,6) true 40,[((907/1000),[]),((-1),[2,3]),(1,[2,6]),(1,[3,7]),((-1),[6]),((-1),[7])]⟩,
+   ⟨.endpoint (3,6,7) true 43,[((-93/1000),[]),((-1),[2,6]),(1,[2,8]),(1,[6,9]),(1,[7]),((-1),[7,8]),((-1),[9])]⟩,
+   ⟨.endpoint (4,6,7) false 44,[((-93/1000),[]),((-1),[3,7]),(1,[3,9]),(1,[6]),((-1),[6,9]),(1,[7,8]),((-1),[8])]⟩,
+   ⟨.endpoint (4,6,9) false 45,[((-93/1000),[]),((-1),[3,7]),(1,[3,13]),(1,[6]),((-1),[6,13]),(1,[7,12]),((-1),[12])]⟩,
+   ⟨.endpoint (1,2,5) false 18,[((-93/1000),[]),(1,[0,1]),((-1),[0,4]),((-1),[1,5])]⟩,
+   ⟨.endpoint (1,3,7) false 24,[((-93/1000),[]),(1,[0]),((-1),[0,8]),(1,[2,8]),((-1),[9])]⟩,
+   ⟨.endpoint (1,3,8) false 200,[((-146061/500000),[]),(1,[0]),((-1),[0,10]),(1,[2,10]),((-1),[11])]⟩,
+   ⟨.endpoint (1,3,5) false 22,[((-279/1000),[]),(1,[0]),((-1),[0,4]),(1,[2,4]),((-1),[5])]⟩,
+   ⟨.endpoint (1,3,6) true 23,[((-93/1000),[]),((-1),[0]),(1,[0,6]),((-1),[2,6]),(1,[7])]⟩,
+   ⟨.endpoint (1,4,9) true 26,[((-93/1000),[]),((-1),[0,3]),(1,[0,12]),(1,[3,13]),((-1),[12])]⟩,
+   ⟨.endpoint (1,4,6) false 182,[((-100937/1000000),[]),(1,[0,3]),((-1),[0,6]),((-1),[3,7]),(1,[6])]⟩,
+   ⟨.endpoint (1,7,8) false 30,[((-93/1000),[]),(1,[0,8]),((-1),[0,10]),((-1),[8,11]),(1,[9,10])]⟩,
+   ⟨.endpoint (1,5,7) true 28,[((-93/1000),[]),((-1),[0,4]),(1,[0,8]),(1,[4,9]),((-1),[5,8])]⟩,
+   ⟨.endpoint (1,5,6) true 27,[((-279/1000),[]),((-1),[0,4]),(1,[0,6]),(1,[4,7]),((-1),[5,6])]⟩,
+   ⟨.endpoint (1,6,7) false 29,[((-93/1000),[]),(1,[0,6]),((-1),[0,8]),((-1),[6,9]),(1,[7,8])]⟩,
+   ⟨.endpoint (0,2,4) true 6,[((-93/250),[]),(1,[1])]⟩,
+   ⟨.endpoint (0,2,7) true 8,[((-279/1000),[]),(1,[1,9])]⟩,
+   ⟨.endpoint (0,2,8) true 9,[((-93/1000),[]),(1,[1,11])]⟩,
+   ⟨.endpoint (0,2,5) true 7,[((-93/1000),[]),(1,[1,5])]⟩,
+   ⟨.endpoint (0,3,7) true 12,[((-279/1000),[]),((-1),[2,8]),(1,[9])]⟩,
+   ⟨.endpoint (0,3,5) true 11,[((-93/1000),[]),((-1),[2,4]),(1,[5])]⟩,
+   ⟨.endpoint (0,1,3) false 1,[((-347/500),[]),(1,[0])]⟩,
+   ⟨.endpoint (0,1,9) false 4,[((-93/1000),[]),(1,[0,12])]⟩,
+   ⟨.endpoint (0,1,5) false 175,[((-113569/1000000),[]),(1,[0,4])]⟩,
+   ⟨.endpoint (0,1,6) false 185,[((-4931/15625),[]),(1,[0,6])]⟩,
+   ⟨.endpoint (0,5,7) true 13,[((-93/1000),[]),(1,[4,9]),((-1),[5,8])]⟩,
+   ⟨.elementary 1,[(1,[1]),((-1),[3])]⟩,
+   ⟨.elementary 2,[(1,[0]),((-1),[1])]⟩,
+   ⟨.elementary 0,[(1,[0]),((-1),[2])]⟩,
+   ⟨.relation (.quad (0,3,6,7) [5] false) true,[((-449/1000),[]),((-1),[2,6]),(1,[6,9]),(1,[7]),((-1),[7,8])]⟩,
+   ⟨.relation (.quad (1,5,2,9) [7] false) true,[((-449/1000),[]),((-1),[0,4]),(1,[0,12]),((-1),[1,5]),(1,[1,13])]⟩,
+   ⟨.relation (.quad (1,8,3,4) [6,7] false) true,[((32/125),[]),(1,[0,3]),((-1),[0,10]),((-1),[2,3]),(1,[2,10]),((-1),[11])]⟩,
+   ⟨.relation (.quad (1,3,4,9) [6] false) true,[((551/1000),[]),((-1),[0]),(1,[0,12]),((-1),[2,3]),(1,[3,13]),((-1),[12])]⟩,
+   ⟨.relation (.quad (1,8,3,6) [7] false) true,[((-449/1000),[]),(1,[0,6]),((-1),[0,10]),((-1),[2,6]),(1,[2,10]),(1,[7]),((-1),[11])]⟩,
+   ⟨.relation (.quad (2,8,3,4) [6] false) true,[((551/1000),[]),((-1),[1]),(1,[1,11]),((-1),[2,3]),(1,[2,10]),((-1),[11])]⟩,
+   ⟨.relation (.quad (3,4,9,7) [6] false) true,[((551/1000),[]),((-1),[2,3]),(1,[2,8]),(1,[3,13]),((-1),[8,13]),((-1),[9]),(1,[9,12]),((-1),[12])]⟩,
+   ⟨.quadSupport (2,4,1,0) false (.original (.contact 1)) [5,7] (.standard 1),[((53103/62500),[0,1]),((-53103/62500),[1]),(1,[1,1])]⟩,
+   ⟨.quadSupport (0,2,6,7) false (.original (.scalar 49)) [5] (.standard 0),[((274179/1000000),[1,9]),((2697/5000),[6,9]),((-2697/5000),[7,8])]⟩,
+   ⟨.quadSupport (0,2,6,7) true (.original (.scalar 50)) [5] (.standard 0),[((813579/1000000),[1,7]),((-2697/5000),[1,9]),((2697/5000),[6,9]),((-2697/5000),[7,8])]⟩,
+   ⟨.quadSupport (3,4,1,8) false (.original (.scalar 54)) [6,7] (.opposite [7] [7] 12),[((-61/125),[]),((279/250),[0]),((-279/250),[0,10]),((61/125),[2,3]),((157/250),[2,10]),((-61/125),[3,11]),((61/125),[10]),((-157/250),[11])]⟩,
+   ⟨.quadSupport (4,5,2,3) true (.original (.scalar 58)) [6] (.opposite [6] [] (149/20)),[((5762517/149500000),[1]),((13857/20000),[1,2]),((-13667949/18687500),[1,5]),((-13857/20000),[2,4]),((5762517/149500000),[3,5]),((-5762517/149500000),[4]),((13857/20000),[5])]⟩]
+
+def polynomialsRootpmpmpmp : List Polynomial := factorsRootpmpmpmp.map PhysicalFactor.polynomial
+
+theorem factorsRootpmpmpmp_sound (S : Core h c d f Y Z P Q R) (hp : AllHold (SFact.Holds V) pathRootpmpmpmp) : ∀ p ∈ polynomialsRootpmpmpmp, 0 ≤ p.eval x := by
+  apply S.physical_factors (inputRootpmpmpmp_sound S hp) (signsRootpmpmpmp_sound S hp) (recordsRootpmpmpmp_sound S hp)
+  decide +kernel
+
+def midRootpmpmpmp : Box := [((522713/1000000),(10997/12500)),((416203/1000000),(879439/1000000)),((93/250),(879759/1000000)),((93/250),(10993/12500)),((31/299),(621837/1000000)),((31/299),(304617/500000)),((11593/50000),(86563/100000)),((87097/500000),(864527/1000000)),((174723/1000000),(54073/62500)),((114639/500000),(432719/500000)),((171363/250000),1),((31/299),(157181/250000)),((31/299),(65087/125000)),((32071/40000),1)]
+
+def boxRootpmpmpmp : Box := [((347/500),(874891/1000000)),((416203/1000000),(17051/20000)),((93/250),(739803/1000000)),((410219/1000000),(849633/1000000)),((78789/500000),(59851/100000)),((151613/1000000),(550699/1000000)),((25201/50000),(86563/100000)),((508267/1000000),(864527/1000000)),((174723/1000000),(322697/500000)),((85999/250000),(758289/1000000)),((171363/250000),1),((54541/500000),(169283/500000)),((53149/500000),(65087/125000)),((420869/500000),1)]
+
+def cutsRootpmpmpmp : List Cut := [
+   ⟨31,11,true,(105749/1000000)⟩,
+   ⟨35,0,true,(347/500)⟩,
+   ⟨36,12,true,(10571/100000)⟩,
+   ⟨4,2,false,(739803/1000000)⟩,
+   ⟨5,3,false,(849633/1000000)⟩,
+   ⟨20,11,false,(98341/200000)⟩,
+   ⟨23,0,false,(218747/250000)⟩,
+   ⟨23,3,true,(409631/1000000)⟩,
+   ⟨23,13,true,(841531/1000000)⟩,
+   ⟨32,5,true,(105749/1000000)⟩,
+   ⟨37,4,true,(64897/500000)⟩,
+   ⟨38,6,true,(11271/31250)⟩,
+   ⟨30,9,true,(317247/1000000)⟩,
+   ⟨9,8,false,(151297/200000)⟩,
+   ⟨12,8,false,(672629/1000000)⟩,
+   ⟨22,7,true,(508267/1000000)⟩,
+   ⟨11,6,true,(503521/1000000)⟩,
+   ⟨34,5,true,(141283/1000000)⟩,
+   ⟨21,5,false,(289221/500000)⟩,
+   ⟨27,5,false,(551111/1000000)⟩,
+   ⟨19,9,false,(758369/1000000)⟩,
+   ⟨33,9,true,(85999/250000)⟩,
+   ⟨41,1,false,(218747/250000)⟩,
+   ⟨45,11,false,(169291/500000)⟩,
+   ⟨31,11,true,(106287/1000000)⟩,
+   ⟨36,12,true,(106287/1000000)⟩,
+   ⟨10,1,false,(853201/1000000)⟩,
+   ⟨23,0,false,(874891/1000000)⟩,
+   ⟨23,3,true,(12819/31250)⟩,
+   ⟨23,13,true,(420869/500000)⟩,
+   ⟨37,4,true,(129809/1000000)⟩,
+   ⟨18,4,false,(304561/500000)⟩,
+   ⟨12,8,false,(645821/1000000)⟩,
+   ⟨39,4,true,(77591/500000)⟩,
+   ⟨11,6,true,(25201/50000)⟩,
+   ⟨34,5,true,(150727/1000000)⟩,
+   ⟨27,5,false,(22029/40000)⟩,
+   ⟨19,9,false,(758289/1000000)⟩,
+   ⟨45,11,false,(169283/500000)⟩,
+   ⟨31,11,true,(109001/1000000)⟩,
+   ⟨36,12,true,(53149/500000)⟩,
+   ⟨10,1,false,(852569/1000000)⟩,
+   ⟨23,3,true,(410219/1000000)⟩,
+   ⟨18,4,false,(599389/1000000)⟩,
+   ⟨12,8,false,(645407/1000000)⟩,
+   ⟨39,4,true,(78687/500000)⟩,
+   ⟨34,5,true,(151543/1000000)⟩,
+   ⟨27,5,false,(550699/1000000)⟩,
+   ⟨31,11,true,(54541/500000)⟩,
+   ⟨10,1,false,(17051/20000)⟩,
+   ⟨18,4,false,(299289/500000)⟩,
+   ⟨12,8,false,(322697/500000)⟩,
+   ⟨39,4,true,(78781/500000)⟩,
+   ⟨34,5,true,(151613/1000000)⟩,
+   ⟨18,4,false,(59851/100000)⟩,
+   ⟨39,4,true,(78789/500000)⟩]
+
+theorem midRootpmpmpmp_sound (S : Core h c d f Y Z P Q R) (hp : AllHold (SFact.Holds V) pathRootpmpmpmp) : midRootpmpmpmp.Holds x := by
+  apply containsBox_sound (inner := coordinateFirst19.target.result (coordinateFirst18.target.result (coordinateFirst17.target.result (coordinateFirst16.target.result (coordinateFirst15.target.result (coordinateFirst14.target.result (coordinateFirst13.target.result (coordinateFirst12.target.result (coordinateFirst11.target.result (coordinateFirst10.target.result (coordinateFirst9.target.result (coordinateFirst8.target.result (coordinateFirst7.target.result (coordinateFirst6.target.result (coordinateFirst5.target.result (coordinateFirst4.target.result (coordinateFirst3.target.result (coordinateFirst2.target.result (coordinateFirst1.target.result (coordinateFirst0.target.result (inputRootpmpmpmp))))))))))))))))))))) (by decide +kernel)
+  have b₀ := inputRootpmpmpmp_sound S hp
+  have b1 := CoordinateBound.result_sound (u := coordinateFirst0.target) b₀ (coordinateFirst0_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b2 := CoordinateBound.result_sound (u := coordinateFirst1.target) b1 (coordinateFirst1_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b3 := CoordinateBound.result_sound (u := coordinateFirst2.target) b2 (coordinateFirst2_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b4 := CoordinateBound.result_sound (u := coordinateFirst3.target) b3 (coordinateFirst3_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b5 := CoordinateBound.result_sound (u := coordinateFirst4.target) b4 (coordinateFirst4_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b6 := CoordinateBound.result_sound (u := coordinateFirst5.target) b5 (coordinateFirst5_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b7 := CoordinateBound.result_sound (u := coordinateFirst6.target) b6 (coordinateFirst6_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b8 := CoordinateBound.result_sound (u := coordinateFirst7.target) b7 (coordinateFirst7_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b9 := CoordinateBound.result_sound (u := coordinateFirst8.target) b8 (coordinateFirst8_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b10 := CoordinateBound.result_sound (u := coordinateFirst9.target) b9 (coordinateFirst9_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b11 := CoordinateBound.result_sound (u := coordinateFirst10.target) b10 (coordinateFirst10_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b12 := CoordinateBound.result_sound (u := coordinateFirst11.target) b11 (coordinateFirst11_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b13 := CoordinateBound.result_sound (u := coordinateFirst12.target) b12 (coordinateFirst12_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b14 := CoordinateBound.result_sound (u := coordinateFirst13.target) b13 (coordinateFirst13_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b15 := CoordinateBound.result_sound (u := coordinateFirst14.target) b14 (coordinateFirst14_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b16 := CoordinateBound.result_sound (u := coordinateFirst15.target) b15 (coordinateFirst15_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b17 := CoordinateBound.result_sound (u := coordinateFirst16.target) b16 (coordinateFirst16_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b18 := CoordinateBound.result_sound (u := coordinateFirst17.target) b17 (coordinateFirst17_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b19 := CoordinateBound.result_sound (u := coordinateFirst18.target) b18 (coordinateFirst18_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  have b20 := CoordinateBound.result_sound (u := coordinateFirst19.target) b19 (coordinateFirst19_sound S (scope_sound (earlier := pathGlobalCoordinate1) (later := pathRootpmpmpmp) (by decide +kernel) hp))
+  exact b20
+
+theorem boxRootpmpmpmp_sound (S : Core h c d f Y Z P Q R) (hp : AllHold (SFact.Holds V) pathRootpmpmpmp) : boxRootpmpmpmp.Holds x := by
+  have hb := midRootpmpmpmp_sound S hp
+  have hf := factorsRootpmpmpmp_sound S hp
+  have b0 : Box.Holds [((347/500),(874891/1000000)),((416203/1000000),(853201/1000000)),((93/250),(739803/1000000)),((12819/31250),(849633/1000000)),((129809/1000000),(304561/500000)),((141283/1000000),(551111/1000000)),((503521/1000000),(86563/100000)),((508267/1000000),(864527/1000000)),((174723/1000000),(672629/1000000)),((85999/250000),(758369/1000000)),((171363/250000),1),((106287/1000000),(169291/500000)),((106287/1000000),(65087/125000)),((420869/500000),1)] x :=
+    refineBox_sound hb hf (cs := (cutsRootpmpmpmp.drop 0).take 32) (by decide +kernel)
+  have b1 : Box.Holds [((347/500),(874891/1000000)),((416203/1000000),(17051/20000)),((93/250),(739803/1000000)),((410219/1000000),(849633/1000000)),((78789/500000),(59851/100000)),((151613/1000000),(550699/1000000)),((25201/50000),(86563/100000)),((508267/1000000),(864527/1000000)),((174723/1000000),(322697/500000)),((85999/250000),(758289/1000000)),((171363/250000),1),((54541/500000),(169283/500000)),((53149/500000),(65087/125000)),((420869/500000),1)] x :=
+    refineBox_sound b0 hf (cs := (cutsRootpmpmpmp.drop 32).take 24) (by decide +kernel)
+  exact b1
+
+def combinationRootpmpmpmp : Combination := ⟨[.coordinate 0 true,.coordinate 8 false,.coordinate 12 false,.coordinate 2 true,.coordinate 6 false,.coordinate 7 true,.physical 40,.coordinate 8 true,.coordinate 9 true,.coordinate 10 true,.coordinate 0 false,.coordinate 1 false,.coordinate 11 true,.coordinate 13 true,.coordinate 7 false,.coordinate 2 false,.coordinate 3 false,.coordinate 9 false,.coordinate 1 true,.physical 42,.coordinate 10 false,.coordinate 12 true,.coordinate 4 false,.physical 41,.coordinate 3 true,.coordinate 13 false,.coordinate 4 true,.coordinate 5 true,.coordinate 6 true,.coordinate 5 false,.coordinate 11 false,.physical 29,.physical 31,.physical 6,.physical 8,.physical 7,.physical 10,.physical 23,.physical 18,.physical 14,.physical 17,.physical 24,.physical 12,.physical 22,.physical 25,.physical 39,.physical 11,.physical 34,.physical 26,.physical 13,.physical 19,.physical 28,.physical 15,.physical 16,.physical 50,.physical 0,.physical 1,.physical 2,.physical 51,.physical 52,.physical 3,.physical 43,.physical 44,.physical 53,.physical 46,.physical 47,.physical 54,.physical 48,.physical 49],
+   [(7,[0,0,1]),
+    (3,[0,0,2]),
+    (19,[0,3,4]),
+    (63,[0,2,3]),
+    (10,[0,5,6]),
+    (3,[0,4,7]),
+    (59,[0,2,8]),
+    (3,[0,9,10]),
+    (3,[0,9,11]),
+    (7,[0,6,12]),
+    (37,[0,6,13]),
+    (62,[0,4,10]),
+    (11,[0,10,14]),
+    (3,[0,6,10]),
+    (40,[0,11,14]),
+    (1,[0,6,11]),
+    (9,[0,15,16]),
+    (15,[0,6,15]),
+    (3,[0,1,2]),
+    (1,[0,1,6]),
+    (20,[0,6,17]),
+    (1,[0,2,6]),
+    (1,[6,18,19]),
+    (25,[3,3,20]),
+    (29,[3,17,21]),
+    (13,[3,10,20]),
+    (1,[3,20,22]),
+    (8,[3,22,23]),
+    (3,[3,17,20]),
+    (16,[3,20,20]),
+    (12,[3,6,19]),
+    (53,[8,24,25]),
+    (3,[15,23,26]),
+    (1,[19,23,26]),
+    (8,[7,23,27]),
+    (2,[21,23,27]),
+    (2,[6,19,27]),
+    (3,[1,25,28]),
+    (1,[6,17,28]),
+    (11,[5,10,23]),
+    (1,[7,9,15]),
+    (83,[7,9,19]),
+    (60,[7,12,25]),
+    (2,[7,12,23]),
+    (3,[7,14,21]),
+    (1,[6,7,14]),
+    (3,[8,9,25]),
+    (5,[9,9,19]),
+    (3,[9,19,21]),
+    (37,[9,15,19]),
+    (3,[6,9,19]),
+    (34,[11,12,21]),
+    (6,[12,21,23]),
+    (17,[10,12,23]),
+    (14,[11,12,20]),
+    (27,[11,12,25]),
+    (44,[11,12,23]),
+    (13,[12,15,23]),
+    (1,[10,21,23]),
+    (3,[15,21,23]),
+    (1,[6,6,13]),
+    (7,[10,11,25]),
+    (2,[4,10,25]),
+    (7,[10,20,20]),
+    (1,[6,6,15]),
+    (5,[15,23,23]),
+    (7,[17,22,23]),
+    (1,[23,23,29]),
+    (34,[4,6,19]),
+    (61,[4,19,23]),
+    (39,[6,14,19]),
+    (19,[1,25,30]),
+    (1,[1,6,25]),
+    (12,[1,6,19]),
+    (5,[17,20,25]),
+    (3,[17,20,23]),
+    (12,[6,17,19]),
+    (3,[20,25,31]),
+    (1,[6,19,30]),
+    (15,[32]),
+    (16,[7,32]),
+    (37,[21,32]),
+    (58,[13,32]),
+    (3,[15,32]),
+    (72,[17,32]),
+    (4,[20,32]),
+    (38,[32,33]),
+    (17,[32,34]),
+    (41,[25,35]),
+    (10,[36]),
+    (20,[0,36]),
+    (3,[21,36]),
+    (5,[13,36]),
+    (10,[14,36]),
+    (14,[1,36]),
+    (17,[17,36]),
+    (9,[20,36]),
+    (12,[19,36]),
+    (6,[23,36]),
+    (6,[37]),
+    (3,[0,37]),
+    (67,[3,37]),
+    (53,[8,37]),
+    (2,[29,37]),
+    (29,[4,37]),
+    (11,[1,37]),
+    (3,[20,37]),
+    (6,[30,37]),
+    (3,[0,38]),
+    (8,[5,38]),
+    (2,[8,38]),
+    (15,[1,38]),
+    (90,[39]),
+    (12,[3,39]),
+    (23,[13,39]),
+    (30,[10,39]),
+    (25,[1,39]),
+    (12,[17,39]),
+    (8,[0,40]),
+    (25,[1,40]),
+    (7,[25,41]),
+    (29,[3,42]),
+    (30,[10,42]),
+    (2,[29,42]),
+    (12,[14,42]),
+    (3,[20,42]),
+    (89,[30,42]),
+    (1,[7,43]),
+    (62,[16,43]),
+    (100,[44]),
+    (14,[3,44]),
+    (8,[13,44]),
+    (3,[34,44]),
+    (18,[45]),
+    (14,[3,45]),
+    (1,[30,45]),
+    (2,[2,45]),
+    (7,[31,45]),
+    (5,[34,45]),
+    (23,[46]),
+    (1,[7,46]),
+    (42,[13,46]),
+    (30,[10,46]),
+    (49,[15,46]),
+    (12,[17,46]),
+    (2,[47]),
+    (14,[7,47]),
+    (14,[8,47]),
+    (2,[13,47]),
+    (12,[31,47]),
+    (10,[34,47]),
+    (1,[12,48]),
+    (2,[2,49]),
+    (40,[50]),
+    (38,[3,50]),
+    (24,[24,50]),
+    (14,[26,50]),
+    (12,[27,50]),
+    (81,[9,50]),
+    (6,[12,50]),
+    (3,[4,50]),
+    (2,[9,51]),
+    (29,[21,51]),
+    (2,[13,51]),
+    (9,[10,51]),
+    (28,[11,51]),
+    (6,[52]),
+    (14,[9,52]),
+    (23,[13,52]),
+    (28,[11,52]),
+    (38,[15,52]),
+    (12,[34,52]),
+    (21,[0,53]),
+    (1,[25,54]),
+    (4,[25,55]),
+    (39,[25,56]),
+    (26,[25,57]),
+    (11,[25,58]),
+    (28,[25,59]),
+    (1,[25,60]),
+    (24,[0,61]),
+    (50,[3,61]),
+    (12,[20,61]),
+    (1,[6,61]),
+    (2,[15,62]),
+    (8,[14,62]),
+    (1,[23,62]),
+    (7,[25,63]),
+    (38,[7,64]),
+    (1,[6,64]),
+    (2,[20,65]),
+    (2,[25,66]),
+    (10,[5,67]),
+    (36,[0,68]),
+    (2,[27,68]),
+    (29,[28,68]),
+    (12,[5,68]),
+    (3,[9,68]),
+    (2,[12,68]),
+    (2,[31,68])]⟩
+
+theorem terminalRootpmpmpmp_checked : combinationRootpmpmpmp.check polynomialsRootpmpmpmp boxRootpmpmpmp = true := by decide +kernel
+
+theorem caseRootpmpmpmp_false (S : Core h c d f Y Z P Q R)
+    (hp : AllHold (SFact.Holds V) pathRootpmpmpmp) : False :=
+  Combination.false_of_check (boxRootpmpmpmp_sound S hp) (factorsRootpmpmpmp_sound S hp) terminalRootpmpmpmp_checked
+
+end Heilbronn.Ten.OneCorner.LowerCentralBothSides

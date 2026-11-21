@@ -1,0 +1,503 @@
+module
+
+public import Heilbronn.Ten.SevenBoundary.SingleExterior.BottomSideLine.Factors
+public import Heilbronn.Ten.SevenBoundary.SingleExterior.ArcTrace
+meta import Heilbronn.Common.DataReader
+
+/-! Printed sums from the BC/FG line class, rows 6 through 10. -/
+
+@[expose] public section
+
+namespace Heilbronn.Ten.SevenBoundary.SingleExterior.BottomSideLine
+
+open ArcFactors (Factor)
+open Cover SignTrace
+
+set_option maxRecDepth 16384
+set_option maxHeartbeats 0
+
+def traceR06 : List ArcStep := [
+  .plucker ⟨0,1,2,3,8⟩ (orient 0 2 8 true),
+  .plucker ⟨1,0,3,4,8⟩ (orient 1 3 8 true),
+  .plucker ⟨1,0,4,5,9⟩ (orient 1 5 9 false),
+  .plucker ⟨2,1,6,7,9⟩ (orient 2 6 9 true),
+  .plucker ⟨3,0,6,7,8⟩ (orient 3 7 8 false),
+  .plucker ⟨4,0,1,2,9⟩ (orient 4 0 9 true),
+  .plucker ⟨4,0,1,7,8⟩ (orient 4 0 8 false),
+  .plucker ⟨4,0,2,6,9⟩ (orient 4 6 9 true),
+  .plucker ⟨6,0,2,3,8⟩ (orient 6 2 8 true),
+  .plucker ⟨7,0,2,3,9⟩ (orient 7 3 9 false)]
+
+def factorsR06 : List Factor := [
+  .tri (0,1,7) true,
+  .tri (0,1,9) true,
+  .tri (0,5,8) false,
+  .tri (0,6,7) true,
+  .tri (0,7,9) false,
+  .tri (1,2,9) true,
+  .tri (1,4,9) false,
+  .tri (1,5,8) true,
+  .tri (1,8,9) false,
+  .tri (2,3,4) true,
+  .tri (2,3,9) true,
+  .triOne (4,5,7) 8,
+  .tri (2,5,9) true,
+  .tri (2,6,8) false,
+  .tri (2,7,9) true,
+  .tri (3,4,5) true,
+  .tri (3,6,8) false,
+  .tri (4,5,8) true,
+  .tri (4,7,8) false,
+  .EP,
+  .tri (5,6,7) true,
+  .tri (5,6,8) true,
+  .tri (5,7,8) true,
+  .tri (5,8,9) true,
+  .affine 0,
+  .affine 1,
+  .affine 10,
+  .affine 11,
+  .affine 12,
+  .affine 13,
+  .affine 14,
+  .affine 15,
+  .affine 16,
+  .affine 17,
+  .affine 18,
+  .affine 19,
+  .affine 2,
+  .affine 20,
+  .affine 21,
+  .affine 22,
+  .affine 23,
+  .affine 24,
+  .affine 26,
+  .affine 27,
+  .affine 28,
+  .affine 29,
+  .affine 3,
+  .affine 30,
+  .affine 31,
+  .affine 32,
+  .affine 33,
+  .affine 34,
+  .affine 35,
+  .affine 36,
+  .affine 37,
+  .affine 38,
+  .affine 4,
+  .affine 5,
+  .affine 6,
+  .affine 7,
+  .affine 8,
+  .affine 9,
+  .pairBL,
+  .BCDEF,
+  .quadOne (0,1,2,7) 9,
+  .quadOne (1,2,3,4) 9,
+  .quadOne (4,5,6,7) 8,
+  .spread (1,2,5,7) 2 7 false false,
+  .UABCD]
+
+private def termsR06 : List (ℤ × List ℕ) := term_rows% "../../../Data/BottomSideLine/R06.txt"
+
+theorem rowR06_false {z : ℕ → ℝ} (hz : Box z)
+    (hf : ∀ f ∈ factorsR06, 0 ≤ (f.expr coord affine).eval (unitCoordinates z)) : False := by
+  apply TableCertificate.row_false (factorsR06.map (Factor.expr coord affine)) termsR06
+    (by decide +kernel) _ (unit_mem hz)
+  intro e he
+  obtain ⟨f,hm,rfl⟩ := List.mem_map.mp he
+  exact hf f hm
+
+def traceR07 : List ArcStep := [
+  .plucker ⟨0,1,2,3,8⟩ (orient 0 2 8 true),
+  .plucker ⟨1,0,3,4,8⟩ (orient 1 3 8 true),
+  .plucker ⟨1,0,4,5,9⟩ (orient 1 5 9 false),
+  .plucker ⟨2,0,1,6,9⟩ (orient 2 0 9 false),
+  .plucker ⟨2,0,6,8,9⟩ (orient 2 6 8 false),
+  .plucker ⟨3,0,6,7,8⟩ (orient 3 7 8 false),
+  .plucker ⟨4,0,1,2,9⟩ (orient 4 0 9 true),
+  .plucker ⟨4,0,2,6,9⟩ (orient 4 6 9 true),
+  .plucker ⟨4,1,6,7,8⟩ (orient 4 6 8 true)]
+
+def factorsR07 : List Factor := [
+  .tri (0,1,2) true,
+  .tri (0,2,3) true,
+  .tri (0,2,9) true,
+  .tri (0,5,8) false,
+  .tri (0,6,7) true,
+  .tri (1,2,3) true,
+  .tri (1,2,9) true,
+  .tri (1,4,9) false,
+  .tri (1,5,8) true,
+  .tri (1,7,9) false,
+  .tri (1,8,9) false,
+  .triOne (2,3,6) 9,
+  .triTwo (2,5,6),
+  .tri (2,3,4) true,
+  .tri (2,3,9) true,
+  .tri (2,4,9) true,
+  .tri (2,5,9) true,
+  .tri (2,6,9) false,
+  .tri (2,7,9) false,
+  .tri (2,8,9) true,
+  .tri (3,4,5) true,
+  .tri (3,6,9) true,
+  .tri (3,8,9) true,
+  .tri (4,5,6) true,
+  .tri (4,5,7) true,
+  .tri (4,5,8) true,
+  .tri (4,6,7) true,
+  .tri (4,6,8) true,
+  .tri (4,7,8) true,
+  .tri (5,6,7) true,
+  .tri (5,8,9) true,
+  .tri (6,7,8) true,
+  .tri (6,8,9) false,
+  .affine 0,
+  .affine 1,
+  .affine 10,
+  .affine 11,
+  .affine 12,
+  .affine 13,
+  .affine 14,
+  .affine 15,
+  .affine 16,
+  .affine 17,
+  .affine 18,
+  .affine 19,
+  .affine 2,
+  .affine 20,
+  .affine 21,
+  .affine 22,
+  .affine 23,
+  .affine 24,
+  .affine 25,
+  .affine 26,
+  .affine 27,
+  .affine 28,
+  .affine 29,
+  .affine 3,
+  .affine 30,
+  .affine 31,
+  .affine 32,
+  .affine 33,
+  .affine 34,
+  .affine 35,
+  .affine 36,
+  .affine 37,
+  .affine 38,
+  .affine 4,
+  .affine 5,
+  .affine 6,
+  .affine 7,
+  .affine 8,
+  .affine 9,
+  .ABCDE,
+  .DEFGH,
+  .quadOne (0,1,9,5) 8,
+  .quadOne (1,2,3,4) 9,
+  .quadOne (1,2,3,8) 9,
+  .quadOne (1,2,5,8) 9,
+  .quadOne (2,3,6,7) 9,
+  .quadOne (2,3,8,6) 9,
+  .quadOne (2,8,6,7) 9,
+  .quadOne (4,5,6,9) 8,
+  .triangleCap (0,1,5) (69/100)]
+
+private def termsR07 : List (ℤ × List ℕ) := term_rows% "../../../Data/BottomSideLine/R07.txt"
+
+theorem rowR07_false {z : ℕ → ℝ} (hz : Box z)
+    (hf : ∀ f ∈ factorsR07, 0 ≤ (f.expr coord affine).eval (unitCoordinates z)) : False := by
+  apply TableCertificate.row_false (factorsR07.map (Factor.expr coord affine)) termsR07
+    (by decide +kernel) _ (unit_mem hz)
+  intro e he
+  obtain ⟨f,hm,rfl⟩ := List.mem_map.mp he
+  exact hf f hm
+
+def traceR08 : List ArcStep := [
+  .plucker ⟨0,1,2,3,8⟩ (orient 0 2 8 true),
+  .plucker ⟨1,0,3,4,8⟩ (orient 1 3 8 true),
+  .plucker ⟨1,0,4,5,9⟩ (orient 1 5 9 false),
+  .plucker ⟨2,0,1,7,9⟩ (orient 2 0 9 false),
+  .plucker ⟨3,0,6,7,8⟩ (orient 3 7 8 false),
+  .plucker ⟨4,0,1,2,9⟩ (orient 4 0 9 true),
+  .plucker ⟨4,0,2,6,9⟩ (orient 4 6 9 true),
+  .plucker ⟨4,1,6,7,8⟩ (orient 4 6 8 true),
+  .plucker ⟨6,0,2,3,8⟩ (orient 6 2 8 true)]
+
+def factorsR08 : List Factor := [
+  .tri (0,1,2) true,
+  .tri (0,1,7) true,
+  .tri (0,5,8) false,
+  .tri (0,6,7) true,
+  .tri (1,2,3) true,
+  .tri (1,2,9) true,
+  .tri (1,4,9) false,
+  .tri (1,5,8) true,
+  .tri (1,5,9) false,
+  .tri (1,8,9) false,
+  .tri (2,3,4) true,
+  .tri (2,3,9) true,
+  .tri (2,6,8) false,
+  .tri (2,6,9) true,
+  .tri (2,7,9) false,
+  .tri (2,8,9) true,
+  .tri (3,6,8) false,
+  .tri (4,5,6) true,
+  .tri (4,5,8) true,
+  .tri (4,5,9) true,
+  .tri (4,6,8) true,
+  .tri (4,7,8) true,
+  .tri (5,6,7) true,
+  .tri (5,6,8) true,
+  .tri (5,8,9) true,
+  .tri (6,7,8) true,
+  .tri (6,8,9) false,
+  .affine 0,
+  .affine 1,
+  .affine 10,
+  .affine 11,
+  .affine 12,
+  .affine 13,
+  .affine 14,
+  .affine 15,
+  .affine 16,
+  .affine 17,
+  .affine 18,
+  .affine 19,
+  .affine 2,
+  .affine 20,
+  .affine 21,
+  .affine 22,
+  .affine 23,
+  .affine 24,
+  .affine 25,
+  .affine 26,
+  .affine 27,
+  .affine 28,
+  .affine 29,
+  .affine 3,
+  .affine 30,
+  .affine 31,
+  .affine 32,
+  .affine 33,
+  .affine 34,
+  .affine 35,
+  .affine 36,
+  .affine 37,
+  .affine 38,
+  .affine 4,
+  .affine 5,
+  .affine 6,
+  .affine 7,
+  .affine 8,
+  .affine 9,
+  .pairBL,
+  .AHGFE,
+  .DEFGH,
+  .quadOne (1,2,3,4) 9,
+  .quadOne (1,2,3,8) 9,
+  .quadOne (2,8,6,7) 9]
+
+private def termsR08 : List (ℤ × List ℕ) := term_rows% "../../../Data/BottomSideLine/R08.txt"
+
+theorem rowR08_false {z : ℕ → ℝ} (hz : Box z)
+    (hf : ∀ f ∈ factorsR08, 0 ≤ (f.expr coord affine).eval (unitCoordinates z)) : False := by
+  apply TableCertificate.row_false (factorsR08.map (Factor.expr coord affine)) termsR08
+    (by decide +kernel) _ (unit_mem hz)
+  intro e he
+  obtain ⟨f,hm,rfl⟩ := List.mem_map.mp he
+  exact hf f hm
+
+def traceR09 : List ArcStep := [
+  .plucker ⟨0,1,2,3,8⟩ (orient 0 2 8 true),
+  .plucker ⟨0,1,2,3,9⟩ (orient 0 3 9 false),
+  .plucker ⟨0,1,2,4,9⟩ (orient 0 4 9 false),
+  .plucker ⟨1,0,3,4,8⟩ (orient 1 3 8 true),
+  .plucker ⟨1,0,4,5,9⟩ (orient 1 5 9 false),
+  .plucker ⟨2,0,1,6,9⟩ (orient 2 6 9 true),
+  .plucker ⟨3,0,2,7,9⟩ (orient 3 7 9 true),
+  .plucker ⟨3,0,6,7,8⟩ (orient 3 7 8 false),
+  .plucker ⟨4,0,2,6,9⟩ (orient 4 6 9 true),
+  .plucker ⟨4,1,6,7,8⟩ (orient 4 6 8 true),
+  .plucker ⟨6,0,2,3,8⟩ (orient 6 2 8 true)]
+
+def factorsR09 : List Factor := [
+  .tri (0,1,7) true,
+  .tri (0,1,9) true,
+  .tri (0,2,9) false,
+  .tri (0,5,8) false,
+  .tri (0,6,7) true,
+  .tri (1,2,9) true,
+  .tri (1,4,9) false,
+  .tri (1,5,8) true,
+  .tri (1,5,9) false,
+  .tri (1,8,9) false,
+  .triOne (0,1,2) 9,
+  .tri (2,3,4) true,
+  .tri (2,3,9) true,
+  .tri (3,4,5) true,
+  .tri (3,6,8) false,
+  .tri (4,5,6) true,
+  .tri (4,5,8) true,
+  .tri (4,7,8) true,
+  .occupiedEar .ABC 9,
+  .EP,
+  .tri (5,6,7) true,
+  .tri (5,6,8) true,
+  .tri (5,8,9) true,
+  .affine 0,
+  .affine 1,
+  .affine 10,
+  .affine 11,
+  .affine 12,
+  .affine 13,
+  .affine 14,
+  .affine 15,
+  .affine 16,
+  .affine 17,
+  .affine 18,
+  .affine 19,
+  .affine 2,
+  .affine 20,
+  .affine 21,
+  .affine 22,
+  .affine 23,
+  .affine 24,
+  .affine 26,
+  .affine 27,
+  .affine 28,
+  .affine 29,
+  .affine 30,
+  .affine 31,
+  .affine 32,
+  .affine 33,
+  .affine 35,
+  .affine 36,
+  .affine 37,
+  .affine 38,
+  .affine 4,
+  .affine 5,
+  .affine 6,
+  .affine 7,
+  .affine 8,
+  .affine 9,
+  .quadOne (0,1,2,3) 9,
+  .spread (0,1,2,5) 0 2 true false,
+  .spread (0,1,2,5) 1 5 true false]
+
+private def termsR09 : List (ℤ × List ℕ) := term_rows% "../../../Data/BottomSideLine/R09.txt"
+
+theorem rowR09_false {z : ℕ → ℝ} (hz : Box z)
+    (hf : ∀ f ∈ factorsR09, 0 ≤ (f.expr coord affine).eval (unitCoordinates z)) : False := by
+  apply TableCertificate.row_false (factorsR09.map (Factor.expr coord affine)) termsR09
+    (by decide +kernel) _ (unit_mem hz)
+  intro e he
+  obtain ⟨f,hm,rfl⟩ := List.mem_map.mp he
+  exact hf f hm
+
+def traceR10 : List ArcStep := [
+  .plucker ⟨0,1,2,3,8⟩ (orient 0 2 8 true),
+  .plucker ⟨0,1,3,4,9⟩ (orient 0 4 9 false),
+  .plucker ⟨1,0,3,4,8⟩ (orient 1 3 8 true),
+  .plucker ⟨1,0,4,5,9⟩ (orient 1 5 9 false),
+  .plucker ⟨2,0,6,7,9⟩ (orient 2 6 9 true),
+  .plucker ⟨3,0,2,7,9⟩ (orient 3 7 9 true),
+  .plucker ⟨3,0,6,7,8⟩ (orient 3 7 8 false),
+  .plucker ⟨4,0,2,6,9⟩ (orient 4 6 9 true),
+  .plucker ⟨4,1,6,7,8⟩ (orient 4 6 8 true),
+  .plucker ⟨6,0,2,3,8⟩ (orient 6 2 8 true)]
+
+def factorsR10 : List Factor := [
+  .tri (0,1,2) true,
+  .tri (0,1,7) true,
+  .tri (0,1,9) true,
+  .tri (0,2,9) true,
+  .tri (0,3,9) false,
+  .tri (0,4,9) false,
+  .tri (0,5,8) false,
+  .tri (0,6,7) true,
+  .tri (0,6,8) false,
+  .tri (0,7,8) false,
+  .tri (1,2,9) true,
+  .tri (1,4,9) false,
+  .tri (1,5,8) true,
+  .tri (1,5,9) false,
+  .tri (1,8,9) false,
+  .triOne (0,2,3) 9,
+  .tri (2,3,4) true,
+  .tri (2,3,8) true,
+  .tri (2,3,9) true,
+  .tri (2,7,9) true,
+  .tri (2,8,9) true,
+  .tri (3,4,8) true,
+  .tri (3,5,8) true,
+  .tri (3,6,8) false,
+  .tri (3,7,8) false,
+  .tri (4,5,6) true,
+  .tri (4,5,7) true,
+  .tri (4,5,8) true,
+  .tri (4,6,7) true,
+  .tri (4,7,8) true,
+  .tri (5,6,7) true,
+  .tri (5,8,9) true,
+  .tri (6,7,8) true,
+  .affine 0,
+  .affine 1,
+  .affine 10,
+  .affine 11,
+  .affine 12,
+  .affine 13,
+  .affine 14,
+  .affine 15,
+  .affine 16,
+  .affine 17,
+  .affine 18,
+  .affine 19,
+  .affine 2,
+  .affine 20,
+  .affine 21,
+  .affine 22,
+  .affine 23,
+  .affine 24,
+  .affine 25,
+  .affine 26,
+  .affine 27,
+  .affine 28,
+  .affine 29,
+  .affine 3,
+  .affine 30,
+  .affine 31,
+  .affine 32,
+  .affine 33,
+  .affine 34,
+  .affine 35,
+  .affine 36,
+  .affine 37,
+  .affine 38,
+  .affine 4,
+  .affine 5,
+  .affine 6,
+  .affine 7,
+  .affine 8,
+  .affine 9,
+  .pairBL,
+  .AHGFE,
+  .DEFGH,
+  .quadOne (0,1,2,3) 9,
+  .quadOne (0,2,8,6) 9,
+  .quadOne (1,2,3,4) 9,
+  .quadOne (3,4,5,6) 8]
+
+private def termsR10 : List (ℤ × List ℕ) := term_rows% "../../../Data/BottomSideLine/R10.txt"
+
+theorem rowR10_false {z : ℕ → ℝ} (hz : Box z)
+    (hf : ∀ f ∈ factorsR10, 0 ≤ (f.expr coord affine).eval (unitCoordinates z)) : False := by
+  apply TableCertificate.row_false (factorsR10.map (Factor.expr coord affine)) termsR10
+    (by decide +kernel) _ (unit_mem hz)
+  intro e he
+  obtain ⟨f,hm,rfl⟩ := List.mem_map.mp he
+  exact hf f hm
+
+end Heilbronn.Ten.SevenBoundary.SingleExterior.BottomSideLine

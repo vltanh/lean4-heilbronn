@@ -1,0 +1,64 @@
+module
+
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.ABFH.RStage0
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.RegionFacts
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.ArcCapacity
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.Extrema
+public import Heilbronn.Ten.SixBoundary.LowerUpperPairSide.InitialSigns
+
+/-! The sign deductions for AB_FH/r-0 in the BIIR ledger. -/
+
+@[expose] public section
+
+noncomputable section
+namespace Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.ABFH.RStage0.Signs
+
+open IntervalCertificate Cover SignTrace
+open OneCorner.LowerCentralSidePair (Endpoint signed_areaVars_index)
+open OneCorner.Pentagon (triangleCost)
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+
+variable {a h b c e f : ℝ} {X : Fin 4 → Point}
+local notation "W" => pointAt a h b c e f X
+local notation "V" => hull a h b c e f X
+local notation "U" => (0 : Fin 7)
+local notation "V'" => (5 : Fin 7)
+
+def holds0 : List SFact := baseSigns ++ signsABFH ++ []
+
+theorem add_fact {P : ℕ → Point} {tb : List SFact} {fact : SFact}
+    (hf : SFact.Holds P fact) (ht : AllHold (SFact.Holds P) tb) :
+    AllHold (SFact.Holds P) (fact::tb) := by
+  intro f h
+  rcases List.mem_cons.mp h with rfl | h
+  · exact hf
+  · exact ht f h
+
+
+def holds1 : List SFact := (Bracket.fact (5,3,7) false) :: holds0
+
+theorem infer1 (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) U V') (hs : AllHold (SFact.Holds W) holds0) :
+    SFact.Holds W (Bracket.fact (5,3,7) false) := by
+  have hOut : ¬ InTriangle (W 7) (W 3) (W 4) (W 5) :=
+    S.farther_not_inside hc false (i := 4) (j := 5) (k := 6) (by decide) (by decide) (by decide) (by decide) (by decide)
+      (S.small_triangle_ceiling (by decide))
+  have hne := S.domain.nonzero (a := 5) (b := 3) (c := 7)
+    (by decide) (by decide) (by decide) (by decide) (by decide) (by decide)
+  apply Bracket.fact_intro (5,3,7) false
+  change sarea (W 5) (W 3) (W 7) < 0
+  apply lt_of_le_of_ne _ hne
+  apply le_of_not_gt
+  intro hp
+  exact hOut ⟨(Bracket.read_sound hs (b := (3,4,7)) (sg := true) (by decide +kernel)), (Bracket.read_sound hs (b := (4,5,7)) (sg := true) (by decide +kernel)), hp⟩
+
+theorem signs_hold (S : Setting a h b c e f X) (hc : Crosses V (X 1) (X 2) U V')
+    (ht0 : AllHold (SFact.Holds W) holds0) :
+    AllHold (SFact.Holds W) facts := by
+  have ht1 := add_fact (infer1 S hc ht0) ht0
+  have hall : facts.all (holds1.contains) = true := by decide +kernel
+  intro f hf
+  exact ht1 f (List.contains_iff_mem.mp (List.all_eq_true.mp hall f hf))
+
+end Heilbronn.Ten.SixBoundary.LowerUpperPairSide.AreaTables.ABFH.RStage0.Signs

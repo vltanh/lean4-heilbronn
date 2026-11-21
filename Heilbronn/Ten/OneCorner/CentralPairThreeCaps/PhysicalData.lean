@@ -1,0 +1,34 @@
+module
+
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Common1
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Common2
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Common3
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Common4
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Common5
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Common6
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case29
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case31
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case34
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case35
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case36
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case37
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case38
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case39
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case40
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case41
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case42
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case43
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case44
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case45
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case46
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case47
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case48
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case49
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case50
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case51
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case52
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case53
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case54
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case55
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case56
+public import Heilbronn.Ten.OneCorner.CentralPairThreeCaps.PhysicalData.Case57

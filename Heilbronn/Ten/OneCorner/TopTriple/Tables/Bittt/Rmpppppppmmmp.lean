@@ -1,0 +1,2242 @@
+module
+
+public import Heilbronn.Ten.OneCorner.TopTriple.Branches
+
+/-! Checked leaf rmpppppppmmmp of the bittt table. -/
+
+@[expose] public section
+
+noncomputable section
+namespace Heilbronn.Ten.OneCorner.TopTriple
+
+open Cover SignTrace IntervalCertificate
+open LowerCentralSidePair (Endpoint areaIndex)
+
+set_option maxHeartbeats 0
+set_option Elab.async false
+set_option maxRecDepth 65536
+
+def bittt_node_rmpppppppmmmpStage0 : Stage :=
+  ⟨[.box (0, 3, 9) true ((mkRat (-113104865893) 500000000000)),
+    .box (0, 4, 6) false ((mkRat (-7320000689) 31250000000)),
+    .box (0, 4, 9) false ((mkRat (-3868953613) 15625000000)),
+    .box (0, 5, 7) false ((mkRat (-115513899453) 500000000000)),
+    .box (0, 5, 8) false ((mkRat (-22048088931) 200000000000)),
+    .box (0, 5, 9) false ((mkRat (-113355578577) 1000000000000)),
+    .box (1, 2, 9) true ((mkRat (-57634103381) 500000000000)),
+    .box (1, 5, 7) true ((mkRat (8496576101) 125000000000)),
+    .box (1, 5, 8) true ((mkRat (8834790933) 500000000000)),
+    .box (1, 5, 9) true ((mkRat (39225186093) 500000000000)),
+    .box (1, 6, 7) true ((mkRat (16968933) 1600000000)),
+    .box (1, 6, 8) true ((mkRat (-125882693161) 1000000000000)),
+    .box (1, 8, 9) false ((mkRat (31055377629) 500000000000)),
+    .box (2, 4, 5) true ((mkRat (-21998355213) 200000000000)),
+    .box (2, 4, 9) false ((mkRat (6785572713) 125000000000)),
+    .box (2, 5, 7) false ((mkRat (-152346143169) 500000000000)),
+    .box (2, 5, 8) false ((mkRat (-52624263999) 200000000000)),
+    .box (2, 5, 9) false ((mkRat (-16821812639) 200000000000)),
+    .box (3, 4, 5) true ((mkRat (-60996064787) 250000000000)),
+    .box (3, 5, 8) false ((mkRat (-59187475157) 250000000000)),
+    .box (3, 5, 9) false ((mkRat (18354835689) 250000000000)),
+    .box (3, 6, 8) false ((mkRat (48169119531) 1000000000000)),
+    .box (4, 5, 6) true ((mkRat (-39505104329) 500000000000)),
+    .box (4, 5, 7) true ((mkRat (-68501701587) 500000000000)),
+    .box (4, 5, 9) true ((mkRat (-80725024063) 1000000000000)),
+    .box (4, 6, 7) true ((mkRat (16922419443) 1000000000000)),
+    .box (5, 6, 7) true ((mkRat (1108317127) 500000000000)),
+    .box (5, 6, 8) true ((mkRat (-6091642001) 100000000000)),
+    .support ⟨(0, 2, 9), [], 7, ((2, 7, 9), true)⟩ 3 7 true,
+    .support ⟨(0, 5, 9), [], 8, ((5, 8, 9), false)⟩ 7 8 true,
+    .support ⟨(0, 6, 9), [], 7, ((6, 7, 9), true)⟩ 3 7 true,
+    .support ⟨(1, 4, 9), [], 3, ((1, 3, 9), true)⟩ 2 3 true,
+    .support ⟨(2, 3, 5), [], 1, ((1, 3, 5), false)⟩ 4 1 true,
+    .support ⟨(4, 5, 6), [], 2, ((2, 5, 6), false)⟩ 0 2 true,
+    .support ⟨(6, 7, 8), [], 0, ((0, 6, 8), true)⟩ 0 2 true,
+    .support ⟨(6, 7, 8), [], 2, ((2, 6, 8), true)⟩ 0 2 true,
+    .support ⟨(6, 7, 9), [], 2, ((2, 6, 9), true)⟩ 0 2 true,
+    .line ⟨1, 5, 6, .quad (1, 2, 3, 4), 6, true⟩,
+    .line ⟨3, 6, 5, .triangle (0, 1, 2), 1, false⟩,
+    .line ⟨3, 6, 9, .quad (3, 7, 8, 4), 9, false⟩,
+    .line ⟨4, 6, 9, .quad (3, 7, 8, 4), 9, true⟩,
+    .line ⟨5, 6, 9, .quad (3, 7, 8, 4), 9, true⟩,
+    .capacity ⟨(2, 3, 8), [6], 9, ((2, 8, 9), true)⟩ true ((mkRat (23670518803) 40000000000)),
+    .plucker ⟨1, 0, 3, 6, 9⟩ ((1, 6, 9), true),
+    .plucker ⟨8, 0, 2, 6, 9⟩ ((6, 8, 9), true)],
+   ⟨[(.floor (0, 1, 3) false, ((mkRat (362591) 500000))),
+    (.cost (0, 1, 4) false [5], ((mkRat (279) 1000))),
+    (.cost (0, 1, 5) false [], ((mkRat (93) 1000))),
+    (.cost (0, 1, 7) false [5, 9], ((mkRat (347) 500))),
+    (.floor (0, 1, 8) false, ((mkRat (228255023001) 500000000000))),
+    (.cost (0, 2, 3) true [], ((mkRat (93) 1000))),
+    (.floor (0, 2, 4) true, ((mkRat (94569) 250000))),
+    (.floor (0, 2, 5) true, ((mkRat (9194092749) 50000000000))),
+    (.cost (0, 2, 6) true [], ((mkRat (93) 1000))),
+    (.floor (0, 2, 9) true, ((mkRat (10271801073) 62500000000))),
+    (.floor (0, 3, 4) true, ((mkRat (28299611937) 31250000000))),
+    (.floor (0, 3, 5) true, ((mkRat (54756057333) 125000000000))),
+    (.cost (0, 3, 6) true [], ((mkRat (93) 1000))),
+    (.cost (0, 3, 8) true [6, 9], ((mkRat (347) 500))),
+    (.cost (0, 4, 5) true [], ((mkRat (93) 1000))),
+    (.floor (0, 4, 7) false, ((mkRat (15328922743) 31250000000))),
+    (.cost (0, 7, 8) true [9], ((mkRat (279) 1000))),
+    (.cost (0, 7, 9) true [], ((mkRat (93) 1000))),
+    (.cost (0, 8, 9) false [], ((mkRat (93) 1000))),
+    (.cost (1, 2, 3) true [6], ((mkRat (279) 1000))),
+    (.floor (1, 2, 4) true, ((mkRat (28271004567) 100000000000))),
+    (.cost (1, 2, 5) false [], ((mkRat (93) 1000))),
+    (.cost (1, 4, 5) false [], ((mkRat (93) 1000))),
+    (.cost (1, 4, 8) false [], ((mkRat (93) 1000))),
+    (.cost (1, 7, 9) false [], ((mkRat (93) 1000))),
+    (.cost (2, 3, 6) true [], ((mkRat (93) 1000))),
+    (.cost (2, 3, 7) true [6], ((mkRat (279) 1000))),
+    (.cost (2, 3, 8) true [6], ((mkRat (279) 1000))),
+    (.cost (2, 3, 9) true [6], ((mkRat (279) 1000))),
+    (.cost (2, 6, 7) true [], ((mkRat (93) 1000))),
+    (.cost (2, 8, 9) true [], ((mkRat (93) 1000))),
+    (.floor (3, 4, 5) true, ((mkRat (60996064787) 250000000000))),
+    (.cost (3, 4, 6) true [], ((mkRat (93) 1000))),
+    (.cost (3, 4, 7) false [9], ((mkRat (279) 1000))),
+    (.cost (3, 4, 8) false [9], ((mkRat (279) 1000))),
+    (.cost (3, 4, 9) false [], ((mkRat (93) 1000))),
+    (.cost (3, 5, 6) true [], ((mkRat (93) 1000))),
+    (.cost (3, 6, 9) false [], ((mkRat (93) 1000))),
+    (.cost (3, 7, 8) true [], ((mkRat (93) 1000))),
+    (.cost (4, 6, 7) true [9], ((mkRat (279) 1000))),
+    (.cost (4, 7, 8) true [], ((mkRat (93) 1000))),
+    (.cost (4, 7, 9) false [], ((mkRat (93) 1000))),
+    (.cost (4, 8, 9) false [], ((mkRat (93) 1000))),
+    (.cost (6, 8, 9) true [], ((mkRat (93) 1000))),
+    (.cost (7, 8, 9) true [], ((mkRat (93) 1000))),
+    (.cap (0, 1, 2) false .box, ((mkRat (38558238873) 50000000000))),
+    (.cap (0, 1, 3) false .box, ((mkRat (494571) 500000))),
+    (.cap (0, 1, 4) false .box, ((mkRat (5944248849) 15625000000))),
+    (.cap (0, 1, 5) false .box, ((mkRat (12102646941) 62500000000))),
+    (.cap (0, 2, 3) true .box, ((mkRat (19138123351) 100000000000))),
+    (.cap (0, 2, 4) true .box, ((mkRat (77963) 100000))),
+    (.cap (0, 2, 8) true .box, ((mkRat (77963) 100000))),
+    (.cap (0, 3, 4) true .box, ((mkRat (193282103489) 200000000000))),
+    (.cap (0, 3, 5) true .box, ((mkRat (7393566449) 10000000000))),
+    (.cap (0, 3, 7) true .box, ((mkRat (74517194909) 100000000000))),
+    (.cap (0, 3, 8) true .box, ((mkRat (184985533139) 200000000000))),
+    (.cap (0, 3, 9) true .box, ((mkRat (145972400429) 200000000000))),
+    (.cap (0, 4, 7) false .box, ((mkRat (857014511689) 1000000000000))),
+    (.cap (0, 4, 8) false .box, ((mkRat (32690180553) 50000000000))),
+    (.cap (1, 2, 8) true .box, ((mkRat (54400098941) 62500000000))),
+    (.cap (1, 3, 4) true .box, ((mkRat (15870699113) 31250000000))),
+    (.cap (1, 3, 7) true .box, ((mkRat (90381) 125000))),
+    (.cap (1, 3, 8) true .box, ((mkRat (401410787973) 500000000000))),
+    (.cap (2, 3, 4) true .box, ((mkRat (129088152071) 200000000000))),
+    (.cap (2, 3, 5) true .box, ((mkRat (134106267767) 250000000000))),
+    (.cap (2, 3, 7) true .box, ((mkRat (235830121921) 500000000000))),
+    (.cap (2, 3, 8) true .box, ((mkRat (23670518803) 40000000000))),
+    (.cap (2, 4, 8) false .box, ((mkRat (589737) 1000000))),
+    (.cap (3, 4, 8) false .box, ((mkRat (103881582813) 200000000000)))], #[⟨.relation (.fan (0, 1, 2) 5), [21, 7, 2], ⟨areaIndex (0, 1, 2), true, ((mkRat (369881) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 2, 8) 9), [30, 9, 18], ⟨areaIndex (0, 2, 8), true, ((mkRat (87587) 250000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 4) 6), [52, 32, 12], ⟨areaIndex (0, 4, 6), false, ((mkRat (780411) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 4, 7) 9), [57, 41, 17], ⟨areaIndex (0, 4, 9), false, ((mkRat (134203) 200000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 8) 9), [68, 35, 42], ⟨areaIndex (3, 8, 9), false, ((mkRat (10419) 31250))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 1, 4, 5, 7⟩), [15, 2, 14, 3, 47], ⟨areaIndex (0, 5, 7), true, ((mkRat (289567) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨1, 0, 2, 3, 5⟩), [19, 2, 21, 0, 45], ⟨areaIndex (1, 3, 5), true, ((mkRat (121101) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 1, 5, 6⟩), [36, 0, 75, 12, 53], ⟨areaIndex (1, 3, 6), true, ((mkRat (106449) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 2, 4, 7⟩), [26, 10, 33, 5, 54], ⟨areaIndex (2, 3, 4), true, ((mkRat (373881) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 2, 4, 7⟩), [26, 10, 33, 5, 63], ⟨areaIndex (0, 3, 7), true, ((mkRat (107913) 250000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 2, 4, 9⟩), [28, 10, 35, 5, 63], ⟨areaIndex (0, 3, 9), true, ((mkRat (404851) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 4, 5, 6⟩), [31, 12, 36, 10, 53], ⟨areaIndex (3, 4, 6), true, ((mkRat (72299) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 2, 4, 6, 7⟩), [26, 80, 25, 33, 63], ⟨areaIndex (3, 6, 7), true, ((mkRat (6419) 62500))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 8⟩), [34, 1, 23, 10, 58], ⟨areaIndex (1, 3, 4), true, ((mkRat (247873) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 8⟩), [34, 1, 23, 10, 60], ⟨areaIndex (0, 4, 8), true, ((mkRat (319103) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 7, 8⟩), [40, 1, 23, 15, 58], ⟨areaIndex (1, 4, 7), true, ((mkRat (5473) 50000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 2, 3, 7⟩), [77, 15, 33, 6, 52], ⟨areaIndex (2, 4, 7), true, ((mkRat (298979) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨8, 0, 2, 3, 9⟩), [27, 18, 30, 13, 51], ⟨areaIndex (3, 8, 9), true, ((mkRat (58033) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨9, 0, 2, 3, 8⟩), [28, 18, 30, 79, 73], ⟨areaIndex (0, 2, 9), true, ((mkRat (190751) 1000000))⟩⟩,
+    ⟨.relation (.six 0 3 1 2 4 5), [20, 11, 22, 5, 21, 10, 46], ⟨areaIndex (2, 4, 5), true, ((mkRat (13693) 62500))⟩⟩,
+    ⟨.relation (.six 0 3 2 4 6 7), [39, 5, 29, 10, 85, 12, 54], ⟨areaIndex (2, 4, 6), true, ((mkRat (92577) 500000))⟩⟩,
+    ⟨.relation (.six 0 8 2 3 4 9), [77, 18, 35, 70, 28, 83, 55], ⟨areaIndex (2, 4, 9), true, ((mkRat (6763) 40000))⟩⟩,
+    ⟨.relation (.six 1 5 0 2 3 4), [5, 22, 77, 2, 10, 21, 50], ⟨areaIndex (1, 3, 5), true, ((mkRat (81859) 500000))⟩⟩,
+    ⟨.relation (.six 1 5 0 3 4 7), [33, 2, 15, 91, 78, 22, 52], ⟨areaIndex (1, 5, 7), true, ((mkRat (75743) 500000))⟩⟩,
+    ⟨.relation (.six 1 7 0 3 4 9), [10, 24, 35, 3, 79, 84, 72], ⟨areaIndex (1, 3, 7), true, ((mkRat (143869) 500000))⟩⟩,
+    ⟨.relation (.six 2 4 0 3 5 6), [11, 89, 36, 6, 12, 88, 63], ⟨areaIndex (0, 5, 6), true, ((mkRat (211733) 1000000))⟩⟩,
+    ⟨.relation (.six 2 6 0 1 3 7), [0, 29, 93, 8, 3, 25, 54], ⟨areaIndex (1, 2, 6), true, ((mkRat (213029) 1000000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 4 7), [10, 29, 33, 8, 15, 25, 54], ⟨areaIndex (2, 4, 6), true, ((mkRat (209059) 1000000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 7 8), [38, 8, 16, 25, 13, 29, 54], ⟨areaIndex (2, 6, 8), true, ((mkRat (1663) 12500))⟩⟩,
+    ⟨.relation (.six 2 9 0 1 3 4), [0, 90, 82, 87, 1, 28, 52], ⟨areaIndex (1, 2, 9), true, ((mkRat (256343) 1000000))⟩⟩,
+    ⟨.relation (.six 3 4 0 2 6 8), [8, 34, 97, 10, 70, 80, 63], ⟨areaIndex (0, 6, 8), true, ((mkRat (305351) 1000000))⟩⟩,
+    ⟨.relation (.six 3 4 0 2 8 9), [70, 35, 30, 10, 18, 77, 68], ⟨areaIndex (0, 2, 9), true, ((mkRat (145909) 500000))⟩⟩,
+    ⟨.relation (.six 3 4 0 6 8 9), [99, 35, 43, 10, 18, 80, 68], ⟨areaIndex (0, 6, 9), true, ((mkRat (60677) 250000))⟩⟩,
+    ⟨.relation (.six 3 7 0 2 8 9), [30, 78, 18, 26, 100, 38, 51], ⟨areaIndex (3, 7, 9), true, ((mkRat (119581) 1000000))⟩⟩,
+    ⟨.relation (.six 3 9 0 1 4 8), [1, 86, 23, 79, 4, 35, 58], ⟨areaIndex (1, 3, 9), true, ((mkRat (172053) 1000000))⟩⟩,
+    ⟨.relation (.six 8 9 0 1 3 4), [0, 42, 82, 18, 1, 86, 52], ⟨areaIndex (1, 8, 9), true, ((mkRat (127147) 1000000))⟩⟩,
+    ⟨.relation (.six 8 9 0 3 4 6), [10, 43, 80, 18, 12, 42, 71], ⟨areaIndex (3, 8, 9), true, ((mkRat (136231) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [91, 46, 2], ⟨areaIndex (0, 3, 5), false, ((mkRat (91553) 125000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 8, 9)), [30, 100, 18], ⟨areaIndex (0, 2, 8), true, ((mkRat (238909) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 4, 9)), [35, 10, 56], ⟨areaIndex (0, 4, 9), true, ((mkRat (10749) 40000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 3, 6)), [25, 95, 76], ⟨areaIndex (1, 2, 3), true, ((mkRat (206239) 500000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 8, 9)), [30, 98, 104], ⟨areaIndex (1, 2, 8), true, ((mkRat (47649) 100000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 8, 9)), [105, 103, 104], ⟨areaIndex (1, 3, 8), true, ((mkRat (435431) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 4, 6)), [25, 96, 80], ⟨areaIndex (2, 3, 4), true, ((mkRat (446657) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 7)), [25, 29, 81], ⟨areaIndex (2, 3, 7), true, ((mkRat (4511) 15625))⟩⟩,
+    ⟨.relation (.affine (3, 4, 7, 9)), [35, 102, 41], ⟨areaIndex (3, 4, 7), true, ((mkRat (305581) 1000000))⟩⟩,
+    ⟨.relation (.affine (3, 4, 8, 9)), [35, 105, 42], ⟨areaIndex (3, 4, 8), true, ((mkRat (322231) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 4, false⟩, [45, 21, 7, 2, 10, 82, 112], ⟨areaIndex (3, 4, 5), true, ((mkRat (351163) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 2, 6, false⟩, [47, 22, 14, 2, 8, 95, 96], ⟨areaIndex (2, 5, 6), true, ((mkRat (150713) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 3, 8, false⟩, [47, 22, 14, 2, 13, 111, 115], ⟨areaIndex (3, 5, 8), true, ((mkRat (220393) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 8), 9, 0, 3, true⟩, [51, 30, 18, 100, 5, 55], ⟨areaIndex (0, 3, 9), false, ((mkRat (69317) 100000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 8), 9, 1, 4, true⟩, [51, 30, 18, 100, 1, 20, 23], ⟨areaIndex (1, 4, 9), true, ((mkRat (137817) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 8), 9, 3, 7, false⟩, [51, 30, 18, 100, 78, 113, 38], ⟨areaIndex (3, 7, 9), true, ((mkRat (156741) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 0, 1, false⟩, [106, 36, 94, 12, 46, 48], ⟨areaIndex (0, 1, 6), false, ((mkRat (95317) 125000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 0, 4, false⟩, [106, 36, 94, 12, 52, 14], ⟨areaIndex (0, 4, 6), false, ((mkRat (709181) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 1, 3, true⟩, [106, 36, 94, 12, 0, 91], ⟨areaIndex (1, 3, 6), true, ((mkRat (28217) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 4, false⟩, [106, 36, 94, 12, 10, 116], ⟨areaIndex (3, 4, 6), true, ((mkRat (19947) 125000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 8, false⟩, [106, 36, 94, 12, 13, 118], ⟨areaIndex (3, 6, 8), true, ((mkRat (14409) 100000))⟩⟩,
+    ⟨.barycentric ⟨(0, 7, 4), 9, 2, 6, false⟩, [57, 41, 17, 108, 8, 96, 29], ⟨areaIndex (2, 6, 9), true, ((mkRat (52797) 500000))⟩⟩,
+    ⟨.barycentric ⟨(1, 3, 7), 9, 4, 8, true⟩, [61, 121, 24, 103, 23, 115, 40], ⟨areaIndex (4, 8, 9), true, ((mkRat (30621) 250000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 4), 6, 3, 7, false⟩, [63, 125, 96, 25, 113, 114], ⟨areaIndex (3, 6, 7), true, ((mkRat (7213) 62500))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 7), 6, 0, 5, true⟩, [65, 129, 29, 25, 7, 11, 74], ⟨areaIndex (0, 5, 6), true, ((mkRat (50967) 200000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 7), 6, 1, 5, false⟩, [65, 129, 29, 25, 21, 91, 92], ⟨areaIndex (1, 5, 6), true, ((mkRat (4739) 40000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 7), 6, 8, 9, false⟩, [65, 129, 29, 25, 30, 105, 44], ⟨areaIndex (6, 8, 9), true, ((mkRat (25381) 250000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 8), 6, 0, 2, false⟩, [66, 126, 97, 25, 5, 107], ⟨areaIndex (0, 2, 6), true, ((mkRat (12) 125))⟩⟩,
+    ⟨.barycentric ⟨(2, 8, 4), 9, 3, 7, false⟩, [67, 128, 30, 90, 113, 114, 38], ⟨areaIndex (3, 7, 9), true, ((mkRat (167169) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(3, 8, 4), 9, 1, 2, false⟩, [68, 128, 105, 35, 109, 20, 110], ⟨areaIndex (1, 2, 9), true, ((mkRat (348007) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 5) 6), [36, 12, 130], ⟨areaIndex (0, 3, 5), true, ((mkRat (88167) 200000))⟩⟩,
+    ⟨.relation (.fan (0, 6, 8) 9), [18, 101, 132], ⟨areaIndex (0, 6, 8), true, ((mkRat (27327) 62500))⟩⟩,
+    ⟨.relation (.fan (1, 2, 3) 6), [25, 95, 124], ⟨areaIndex (1, 2, 3), true, ((mkRat (418897) 1000000))⟩⟩,
+    ⟨.relation (.fan (1, 2, 8) 9), [30, 135, 104], ⟨areaIndex (1, 2, 8), true, ((mkRat (284077) 500000))⟩⟩,
+    ⟨.relation (.fan (1, 3, 7) 9), [134, 103, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (216111) 500000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 4) 6), [25, 96, 125], ⟨areaIndex (2, 3, 4), true, ((mkRat (92327) 200000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 5) 6), [25, 117, 36], ⟨areaIndex (2, 3, 5), true, ((mkRat (336713) 1000000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 7) 6), [25, 29, 129], ⟨areaIndex (2, 3, 7), true, ((mkRat (9419) 31250))⟩⟩,
+    ⟨.relation (.fan (2, 3, 8) 6), [25, 97, 126], ⟨areaIndex (2, 3, 8), true, ((mkRat (37013) 100000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 9) 6), [25, 127, 37], ⟨areaIndex (2, 3, 9), true, ((mkRat (145797) 500000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 7) 9), [35, 134, 41], ⟨areaIndex (3, 4, 7), true, ((mkRat (353169) 1000000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 8) 9), [35, 105, 128], ⟨areaIndex (3, 4, 8), true, ((mkRat (70343) 200000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 2, 4, 6, 7⟩), [143, 125, 25, 146, 63], ⟨areaIndex (3, 6, 7), true, ((mkRat (62703) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 8⟩), [147, 1, 23, 10, 58], ⟨areaIndex (1, 3, 4), true, ((mkRat (278903) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 8⟩), [147, 1, 23, 10, 60], ⟨areaIndex (0, 4, 8), true, ((mkRat (7181) 20000))⟩⟩,
+    ⟨.relation (.six 0 8 2 3 4 9), [141, 18, 35, 107, 145, 150, 55], ⟨areaIndex (2, 4, 9), true, ((mkRat (41531) 200000))⟩⟩,
+    ⟨.relation (.six 1 5 0 2 3 4), [5, 22, 141, 2, 10, 21, 50], ⟨areaIndex (1, 3, 5), true, ((mkRat (87093) 500000))⟩⟩,
+    ⟨.relation (.six 2 5 0 1 3 4), [149, 7, 10, 21, 1, 142, 46], ⟨areaIndex (2, 4, 5), true, ((mkRat (115983) 500000))⟩⟩,
+    ⟨.relation (.six 2 6 0 1 3 7), [0, 29, 140, 133, 3, 25, 54], ⟨areaIndex (1, 2, 6), true, ((mkRat (232801) 1000000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 4 7), [10, 29, 146, 133, 15, 25, 54], ⟨areaIndex (2, 4, 6), true, ((mkRat (109869) 500000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 7 8), [38, 133, 16, 25, 13, 29, 54], ⟨areaIndex (2, 6, 8), true, ((mkRat (66707) 500000))⟩⟩,
+    ⟨.relation (.six 2 8 1 3 4 9), [149, 30, 35, 139, 120, 144, 67], ⟨areaIndex (1, 3, 9), true, ((mkRat (8803) 40000))⟩⟩,
+    ⟨.relation (.six 3 4 0 2 8 9), [107, 35, 30, 10, 18, 141, 68], ⟨areaIndex (0, 2, 9), true, ((mkRat (165177) 500000))⟩⟩,
+    ⟨.relation (.six 3 4 0 6 8 9), [137, 35, 132, 10, 18, 125, 68], ⟨areaIndex (0, 6, 9), true, ((mkRat (56773) 200000))⟩⟩,
+    ⟨.relation (.six 8 9 0 1 3 4), [0, 128, 149, 18, 1, 105, 52], ⟨areaIndex (1, 8, 9), true, ((mkRat (158079) 1000000))⟩⟩,
+    ⟨.relation (.six 8 9 0 3 4 6), [10, 132, 125, 18, 12, 128, 123], ⟨areaIndex (3, 8, 9), true, ((mkRat (166629) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 2, 3)), [138, 49, 46], ⟨areaIndex (0, 1, 2), false, ((mkRat (761627) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [152, 46, 2], ⟨areaIndex (0, 3, 5), false, ((mkRat (180489) 250000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 4)), [141, 49, 52], ⟨areaIndex (0, 2, 4), false, ((mkRat (696157) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 8)), [144, 49, 55], ⟨areaIndex (0, 2, 8), false, ((mkRat (746179) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 8, 9)), [30, 158, 18], ⟨areaIndex (0, 2, 8), true, ((mkRat (258177) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 4, 7)), [146, 10, 54], ⟨areaIndex (0, 4, 7), true, ((mkRat (32099) 62500))⟩⟩,
+    ⟨.relation (.affine (0, 3, 4, 9)), [35, 10, 119], ⟨areaIndex (0, 4, 9), true, ((mkRat (305417) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 6, 9)), [37, 12, 159], ⟨areaIndex (0, 3, 9), true, ((mkRat (93973) 200000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 8, 9)), [161, 169, 18], ⟨areaIndex (0, 3, 8), true, ((mkRat (364747) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 8, 9)), [161, 55, 18], ⟨areaIndex (0, 3, 9), false, ((mkRat (665299) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 6, 8, 9)), [18, 159, 132], ⟨areaIndex (0, 6, 8), true, ((mkRat (478389) 1000000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 3, 6)), [25, 154, 124], ⟨areaIndex (1, 2, 3), true, ((mkRat (438669) 1000000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 8, 9)), [30, 135, 160], ⟨areaIndex (1, 2, 8), true, ((mkRat (299543) 500000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 7, 9)), [134, 157, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (120061) 250000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 8, 9)), [161, 157, 160], ⟨areaIndex (1, 3, 8), true, ((mkRat (544783) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 4, 6)), [25, 155, 125], ⟨areaIndex (2, 3, 4), true, ((mkRat (236157) 500000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 7)), [25, 29, 148], ⟨areaIndex (2, 3, 7), true, ((mkRat (155703) 500000))⟩⟩,
+    ⟨.relation (.affine (2, 4, 8, 9)), [151, 30, 128], ⟨areaIndex (2, 4, 8), true, ((mkRat (423139) 1000000))⟩⟩,
+    ⟨.relation (.affine (3, 4, 8, 9)), [35, 161, 128], ⟨areaIndex (3, 4, 8), true, ((mkRat (382113) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 4, false⟩, [162, 21, 7, 2, 10, 149, 177], ⟨areaIndex (3, 4, 5), true, ((mkRat (189521) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 9, false⟩, [162, 21, 7, 2, 169, 157, 145], ⟨areaIndex (3, 5, 9), true, ((mkRat (259309) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 0, 7, false⟩, [47, 22, 14, 2, 3, 167], ⟨areaIndex (0, 5, 7), true, ((mkRat (73801) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 2, 6, false⟩, [47, 22, 14, 2, 133, 154, 155], ⟨areaIndex (2, 5, 6), true, ((mkRat (159691) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 2, 8, false⟩, [47, 22, 14, 2, 166, 174, 179], ⟨areaIndex (2, 5, 8), true, ((mkRat (244469) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 3, 8, false⟩, [47, 22, 14, 2, 170, 176, 180], ⟨areaIndex (3, 5, 8), true, ((mkRat (506799) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 8, 9, true⟩, [47, 22, 14, 2, 18, 160, 128], ⟨areaIndex (5, 8, 9), true, ((mkRat (29029) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 6, 1), 5, 2, 8, true⟩, [122, 131, 130, 2, 165, 59, 156], ⟨areaIndex (2, 5, 8), false, ((mkRat (29147) 40000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 0, 4, false⟩, [163, 36, 130, 12, 52, 14], ⟨areaIndex (0, 4, 6), false, ((mkRat (705451) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 4, false⟩, [163, 36, 130, 12, 10, 181], ⟨areaIndex (3, 4, 6), true, ((mkRat (165481) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 8, false⟩, [163, 36, 130, 12, 170, 186], ⟨areaIndex (3, 6, 8), true, ((mkRat (31851) 200000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 0, 2, false⟩, [55, 191, 172, 12, 5, 166], ⟨areaIndex (0, 2, 6), true, ((mkRat (100019) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 9, 1, 4, true⟩, [55, 161, 18, 169, 1, 149, 23], ⟨areaIndex (1, 4, 9), true, ((mkRat (363) 2500))⟩⟩,
+    ⟨.barycentric ⟨(0, 7, 4), 9, 2, 6, false⟩, [57, 41, 17, 168, 192, 155, 29], ⟨areaIndex (2, 6, 9), true, ((mkRat (53757) 500000))⟩⟩,
+    ⟨.barycentric ⟨(1, 2, 8), 9, 3, 7, false⟩, [59, 30, 160, 135, 175, 178, 38], ⟨areaIndex (3, 7, 9), true, ((mkRat (87021) 500000))⟩⟩,
+    ⟨.barycentric ⟨(1, 3, 7), 9, 4, 8, true⟩, [61, 195, 24, 157, 23, 180, 40], ⟨areaIndex (4, 8, 9), true, ((mkRat (65093) 500000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 4), 6, 3, 7, false⟩, [63, 190, 155, 25, 178, 146], ⟨areaIndex (3, 6, 7), true, ((mkRat (65363) 500000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 5), 6, 3, 9, false⟩, [64, 36, 184, 25, 145, 182], ⟨areaIndex (3, 6, 9), true, ((mkRat (9551) 100000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 7), 6, 0, 5, true⟩, [65, 197, 29, 25, 7, 136, 183], ⟨areaIndex (0, 5, 6), true, ((mkRat (16031) 62500))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 7), 6, 8, 9, false⟩, [65, 197, 29, 25, 30, 161, 44], ⟨areaIndex (6, 8, 9), true, ((mkRat (107517) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 8), 6, 0, 2, false⟩, [66, 191, 156, 25, 5, 166], ⟨areaIndex (0, 2, 6), true, ((mkRat (20423) 200000))⟩⟩,
+    ⟨.barycentric ⟨(2, 8, 4), 9, 3, 7, false⟩, [67, 196, 30, 151, 178, 146, 38], ⟨areaIndex (3, 7, 9), true, ((mkRat (182241) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(3, 8, 4), 9, 1, 2, false⟩, [68, 196, 161, 35, 173, 20, 174], ⟨areaIndex (1, 2, 9), true, ((mkRat (378447) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(3, 8, 4), 9, 2, 5, true⟩, [68, 196, 161, 35, 142, 153, 185], ⟨areaIndex (2, 5, 9), true, ((mkRat (30423) 100000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 5) 6), [36, 12, 199], ⟨areaIndex (0, 3, 5), true, ((mkRat (6914) 15625))⟩⟩,
+    ⟨.relation (.fan (0, 3, 8) 6), [191, 12, 172], ⟨areaIndex (0, 3, 8), true, ((mkRat (182661) 250000))⟩⟩,
+    ⟨.relation (.fan (0, 6, 8) 9), [18, 159, 200], ⟨areaIndex (0, 6, 8), true, ((mkRat (242191) 500000))⟩⟩,
+    ⟨.relation (.fan (1, 2, 8) 9), [30, 203, 160], ⟨areaIndex (1, 2, 8), true, ((mkRat (314763) 500000))⟩⟩,
+    ⟨.relation (.fan (1, 3, 7) 9), [202, 157, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (123829) 250000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 4) 6), [25, 155, 190], ⟨areaIndex (2, 3, 4), true, ((mkRat (478219) 1000000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 5) 6), [25, 184, 36], ⟨areaIndex (2, 3, 5), true, ((mkRat (345691) 1000000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 7) 6), [25, 29, 197], ⟨areaIndex (2, 3, 7), true, ((mkRat (158363) 500000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 8) 6), [25, 156, 191], ⟨areaIndex (2, 3, 8), true, ((mkRat (385669) 1000000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 9) 6), [25, 194, 198], ⟨areaIndex (2, 3, 9), true, ((mkRat (37003) 125000))⟩⟩,
+    ⟨.relation (.fan (2, 5, 8) 9), [30, 204, 187], ⟨areaIndex (2, 5, 8), true, ((mkRat (256673) 500000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 7) 9), [35, 202, 41], ⟨areaIndex (3, 4, 7), true, ((mkRat (368241) 1000000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 8) 9), [35, 161, 196], ⟨areaIndex (3, 4, 8), true, ((mkRat (77963) 200000))⟩⟩,
+    ⟨.relation (.fan (3, 5, 8) 9), [161, 182, 187], ⟨areaIndex (3, 5, 8), true, ((mkRat (271027) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 1, 2, 3, 4⟩), [164, 46, 5, 1, 10], ⟨areaIndex (0, 1, 2), false, ((mkRat (731737) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 5, 6, 8⟩), [218, 12, 36, 206, 163], ⟨areaIndex (3, 6, 8), true, ((mkRat (20493) 125000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 2, 4, 6, 7⟩), [212, 190, 25, 216, 63], ⟨areaIndex (3, 6, 7), true, ((mkRat (67131) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 2, 5, 6, 9⟩), [214, 36, 25, 182, 64], ⟨areaIndex (3, 6, 9), true, ((mkRat (48139) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 8⟩), [217, 1, 23, 10, 58], ⟨areaIndex (1, 3, 4), true, ((mkRat (147581) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 8⟩), [217, 1, 23, 10, 60], ⟨areaIndex (0, 4, 8), true, ((mkRat (18999) 50000))⟩⟩,
+    ⟨.relation (.six 0 5 1 3 4 8), [217, 2, 23, 205, 176, 14, 60], ⟨areaIndex (0, 5, 8), true, ((mkRat (126087) 500000))⟩⟩,
+    ⟨.relation (.six 0 8 2 3 4 9), [210, 18, 35, 166, 214, 224, 55], ⟨areaIndex (2, 4, 9), true, ((mkRat (44323) 200000))⟩⟩,
+    ⟨.relation (.six 1 5 0 2 3 4), [5, 22, 210, 2, 10, 21, 164], ⟨areaIndex (1, 3, 5), true, ((mkRat (197287) 1000000))⟩⟩,
+    ⟨.relation (.six 1 5 0 3 4 8), [217, 2, 224, 227, 206, 22, 52], ⟨areaIndex (1, 5, 8), true, ((mkRat (37079) 200000))⟩⟩,
+    ⟨.relation (.six 2 5 0 1 3 4), [223, 7, 10, 21, 1, 211, 46], ⟨areaIndex (2, 4, 5), true, ((mkRat (237521) 1000000))⟩⟩,
+    ⟨.relation (.six 2 6 0 1 3 7), [0, 29, 209, 201, 3, 25, 54], ⟨areaIndex (1, 2, 6), true, ((mkRat (122497) 500000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 4 7), [10, 29, 216, 201, 167, 25, 54], ⟨areaIndex (2, 4, 6), true, ((mkRat (227579) 1000000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 7 8), [38, 201, 16, 25, 206, 29, 54], ⟨areaIndex (2, 6, 8), true, ((mkRat (138751) 1000000))⟩⟩,
+    ⟨.relation (.six 2 8 0 3 5 6), [205, 232, 36, 166, 12, 215, 66], ⟨areaIndex (0, 5, 6), true, ((mkRat (265577) 1000000))⟩⟩,
+    ⟨.relation (.six 2 8 1 3 4 9), [223, 30, 35, 208, 193, 213, 67], ⟨areaIndex (1, 3, 9), true, ((mkRat (240777) 1000000))⟩⟩,
+    ⟨.relation (.six 3 4 0 2 8 9), [166, 35, 30, 10, 18, 210, 68], ⟨areaIndex (0, 2, 9), true, ((mkRat (340223) 1000000))⟩⟩,
+    ⟨.relation (.six 3 4 0 6 8 9), [207, 35, 200, 10, 18, 190, 68], ⟨areaIndex (0, 6, 9), true, ((mkRat (303813) 1000000))⟩⟩,
+    ⟨.relation (.six 3 6 1 2 5 8), [21, 220, 228, 25, 208, 36, 188], ⟨areaIndex (1, 3, 6), true, ((mkRat (124931) 1000000))⟩⟩,
+    ⟨.relation (.six 7 9 1 3 4 8), [223, 44, 217, 24, 23, 202, 62], ⟨areaIndex (4, 7, 9), true, ((mkRat (100459) 1000000))⟩⟩,
+    ⟨.relation (.six 8 9 0 1 3 4), [0, 196, 223, 18, 1, 161, 52], ⟨areaIndex (1, 8, 9), true, ((mkRat (174199) 1000000))⟩⟩,
+    ⟨.relation (.six 8 9 0 3 4 6), [10, 200, 190, 18, 12, 196, 189], ⟨areaIndex (3, 8, 9), true, ((mkRat (176997) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [227, 46, 2], ⟨areaIndex (0, 3, 5), false, ((mkRat (139771) 200000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 4)), [210, 49, 52], ⟨areaIndex (0, 2, 4), false, ((mkRat (679573) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 8)), [213, 49, 55], ⟨areaIndex (0, 2, 8), false, ((mkRat (9133) 12500))⟩⟩,
+    ⟨.relation (.affine (0, 2, 8, 9)), [30, 235, 18], ⟨areaIndex (0, 2, 8), true, ((mkRat (526223) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 4, 7)), [216, 10, 54], ⟨areaIndex (0, 4, 7), true, ((mkRat (33041) 62500))⟩⟩,
+    ⟨.relation (.affine (0, 3, 4, 9)), [35, 10, 171], ⟨areaIndex (0, 4, 9), true, ((mkRat (41661) 125000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 5, 6)), [36, 12, 233], ⟨areaIndex (0, 3, 5), true, ((mkRat (451577) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 6, 9)), [222, 12, 236], ⟨areaIndex (0, 3, 9), true, ((mkRat (493091) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 8, 9)), [240, 248, 18], ⟨areaIndex (0, 3, 8), true, ((mkRat (47693) 62500))⟩⟩,
+    ⟨.relation (.affine (0, 3, 8, 9)), [240, 55, 18], ⟨areaIndex (0, 3, 9), false, ((mkRat (654931) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 6, 8, 9)), [18, 236, 200], ⟨areaIndex (0, 6, 8), true, ((mkRat (50433) 100000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 3, 6)), [25, 230, 237], ⟨areaIndex (1, 2, 3), true, ((mkRat (18517) 40000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 8, 9)), [30, 203, 239], ⟨areaIndex (1, 2, 8), true, ((mkRat (322823) 500000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 7, 9)), [202, 234, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (258009) 500000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 8, 9)), [240, 234, 239], ⟨areaIndex (1, 3, 8), true, ((mkRat (591973) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 4, 6)), [25, 231, 190], ⟨areaIndex (2, 3, 4), true, ((mkRat (24303) 50000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 7)), [25, 29, 221], ⟨areaIndex (2, 3, 7), true, ((mkRat (160131) 500000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 8)), [25, 232, 220], ⟨areaIndex (2, 3, 8), true, ((mkRat (79139) 200000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 9)), [25, 194, 222], ⟨areaIndex (2, 3, 9), true, ((mkRat (37099) 125000))⟩⟩,
+    ⟨.relation (.affine (2, 4, 8, 9)), [226, 30, 196], ⟨areaIndex (2, 4, 8), true, ((mkRat (444801) 1000000))⟩⟩,
+    ⟨.relation (.affine (3, 4, 7, 9)), [35, 202, 238], ⟨areaIndex (3, 4, 7), true, ((mkRat (3757) 10000))⟩⟩,
+    ⟨.relation (.affine (3, 4, 8, 9)), [35, 240, 196], ⟨areaIndex (3, 4, 8), true, ((mkRat (400183) 1000000))⟩⟩,
+    ⟨.relation (.affine (3, 5, 8, 9)), [240, 182, 187], ⟨areaIndex (3, 5, 8), true, ((mkRat (276211) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 4, false⟩, [219, 21, 7, 2, 10, 223, 256], ⟨areaIndex (3, 4, 5), true, ((mkRat (198503) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 9, false⟩, [219, 21, 7, 2, 248, 234, 259], ⟨areaIndex (3, 5, 9), true, ((mkRat (69991) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 4, 9, true⟩, [219, 21, 7, 2, 246, 193, 226], ⟨areaIndex (4, 5, 9), true, ((mkRat (2794) 15625))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 2, 8, true⟩, [46, 227, 247, 2, 243, 59, 258], ⟨areaIndex (2, 5, 8), false, ((mkRat (723487) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 2, 8, false⟩, [47, 22, 14, 2, 244, 253, 260], ⟨areaIndex (2, 5, 8), true, ((mkRat (513803) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 8, 9, true⟩, [47, 22, 14, 2, 18, 239, 196], ⟨areaIndex (5, 8, 9), true, ((mkRat (6097) 50000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 0, 4, false⟩, [241, 36, 233, 12, 52, 14], ⟨areaIndex (0, 4, 6), false, ((mkRat (27873) 40000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 4, false⟩, [241, 36, 233, 12, 10, 264], ⟨areaIndex (3, 4, 6), true, ((mkRat (86671) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 8, false⟩, [241, 36, 233, 12, 249, 263], ⟨areaIndex (3, 6, 8), true, ((mkRat (175061) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 9, false⟩, [241, 36, 233, 12, 248, 265], ⟨areaIndex (3, 6, 9), true, ((mkRat (51437) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 4, 9, true⟩, [241, 36, 233, 12, 246, 35, 266], ⟨areaIndex (4, 6, 9), true, ((mkRat (34099) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 0, 2, false⟩, [55, 272, 251, 12, 5, 244], ⟨areaIndex (0, 2, 6), true, ((mkRat (5181) 50000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 0, 5, true⟩, [55, 272, 251, 12, 247, 225], ⟨areaIndex (0, 5, 6), true, ((mkRat (8487) 31250))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 9, 1, 4, true⟩, [55, 240, 18, 248, 1, 223, 23], ⟨areaIndex (1, 4, 9), true, ((mkRat (3723) 25000))⟩⟩,
+    ⟨.barycentric ⟨(0, 7, 4), 9, 2, 6, false⟩, [57, 238, 17, 246, 275, 231, 29], ⟨areaIndex (2, 6, 9), true, ((mkRat (6803) 62500))⟩⟩,
+    ⟨.barycentric ⟨(1, 2, 8), 9, 3, 7, false⟩, [59, 30, 239, 203, 254, 257, 38], ⟨areaIndex (3, 7, 9), true, ((mkRat (183681) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(1, 3, 7), 9, 4, 8, true⟩, [61, 279, 24, 234, 23, 262, 40], ⟨areaIndex (4, 8, 9), true, ((mkRat (13251) 100000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 4), 6, 3, 7, false⟩, [63, 271, 231, 25, 257, 261], ⟨areaIndex (3, 6, 7), true, ((mkRat (8759) 62500))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 4), 6, 4, 8, false⟩, [63, 271, 231, 25, 67, 68], ⟨areaIndex (4, 6, 8), false, ((mkRat (239983) 500000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 7), 6, 8, 9, false⟩, [65, 281, 29, 25, 30, 240, 44], ⟨areaIndex (6, 8, 9), true, ((mkRat (54781) 500000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 8), 6, 0, 2, false⟩, [66, 272, 232, 25, 5, 244], ⟨areaIndex (0, 2, 6), true, ((mkRat (20901) 200000))⟩⟩,
+    ⟨.barycentric ⟨(2, 8, 4), 9, 3, 7, false⟩, [67, 280, 30, 226, 257, 261, 38], ⟨areaIndex (3, 7, 9), true, ((mkRat (37729) 200000))⟩⟩,
+    ⟨.barycentric ⟨(3, 8, 4), 9, 1, 2, false⟩, [68, 280, 240, 35, 252, 20, 253], ⟨areaIndex (1, 2, 9), true, ((mkRat (393669) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(3, 8, 4), 9, 2, 5, true⟩, [68, 280, 240, 35, 211, 229, 268], ⟨areaIndex (2, 5, 9), true, ((mkRat (62917) 200000))⟩⟩,
+    ⟨.barycentric ⟨(4, 6, 8), 9, 0, 4, false⟩, [282, 283, 280, 274, 270, 58], ⟨areaIndex (0, 4, 9), false, ((mkRat (105107) 200000))⟩⟩,
+    ⟨.relation (.fan (0, 1, 3) 5), [227, 247, 2], ⟨areaIndex (0, 1, 3), true, ((mkRat (92733) 125000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 5) 6), [36, 12, 276], ⟨areaIndex (0, 3, 5), true, ((mkRat (28599) 62500))⟩⟩,
+    ⟨.relation (.fan (0, 3, 8) 6), [272, 12, 251], ⟨areaIndex (0, 3, 8), true, ((mkRat (772391) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 9) 6), [273, 12, 236], ⟨areaIndex (0, 3, 9), true, ((mkRat (499687) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 6, 8) 9), [18, 236, 283], ⟨areaIndex (0, 6, 8), true, ((mkRat (4051) 8000))⟩⟩,
+    ⟨.relation (.fan (1, 2, 8) 9), [30, 286, 239], ⟨areaIndex (1, 2, 8), true, ((mkRat (165217) 250000))⟩⟩,
+    ⟨.relation (.fan (1, 3, 7) 9), [285, 234, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (261211) 500000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 4) 6), [25, 231, 271], ⟨areaIndex (2, 3, 4), true, ((mkRat (493921) 1000000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 7) 6), [25, 29, 281], ⟨areaIndex (2, 3, 7), true, ((mkRat (5096) 15625))⟩⟩,
+    ⟨.relation (.fan (2, 3, 8) 6), [25, 232, 272], ⟨areaIndex (2, 3, 8), true, ((mkRat (101703) 250000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 9) 6), [25, 278, 273], ⟨areaIndex (2, 3, 9), true, ((mkRat (152361) 500000))⟩⟩,
+    ⟨.relation (.fan (2, 5, 8) 9), [30, 287, 269], ⟨areaIndex (2, 5, 8), true, ((mkRat (21181) 40000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 7) 9), [35, 285, 238], ⟨areaIndex (3, 4, 7), true, ((mkRat (47763) 125000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 8) 9), [35, 240, 280], ⟨areaIndex (3, 4, 8), true, ((mkRat (402507) 1000000))⟩⟩,
+    ⟨.relation (.fan (3, 5, 8) 9), [240, 265, 269], ⟨areaIndex (3, 5, 8), true, ((mkRat (578901) 1000000))⟩⟩,
+    ⟨.relation (.fan (4, 6, 8) 9), [280, 274, 283], ⟨areaIndex (4, 6, 8), true, ((mkRat (94617) 250000))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 1, 2, 3, 4⟩), [242, 46, 5, 1, 10], ⟨areaIndex (0, 1, 2), false, ((mkRat (356811) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 5, 6, 8⟩), [303, 12, 36, 291, 241], ⟨areaIndex (3, 6, 8), true, ((mkRat (89911) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 5, 6, 9⟩), [265, 12, 36, 292, 241], ⟨areaIndex (3, 6, 9), true, ((mkRat (103751) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 2, 4, 6, 7⟩), [297, 271, 25, 301, 63], ⟨areaIndex (3, 6, 7), true, ((mkRat (71323) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 8⟩), [302, 1, 23, 10, 60], ⟨areaIndex (0, 4, 8), true, ((mkRat (386953) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 9⟩), [35, 1, 277, 10, 288], ⟨areaIndex (1, 3, 4), true, ((mkRat (305987) 1000000))⟩⟩,
+    ⟨.relation (.six 0 5 1 3 4 8), [302, 2, 23, 290, 255, 14, 60], ⟨areaIndex (0, 5, 8), true, ((mkRat (132951) 500000))⟩⟩,
+    ⟨.relation (.six 0 8 2 3 4 9), [296, 18, 35, 244, 299, 309, 55], ⟨areaIndex (2, 4, 9), true, ((mkRat (230057) 1000000))⟩⟩,
+    ⟨.relation (.six 1 5 0 2 3 4), [5, 22, 296, 2, 10, 21, 242], ⟨areaIndex (1, 3, 5), true, ((mkRat (817) 4000))⟩⟩,
+    ⟨.relation (.six 1 5 0 3 4 8), [302, 2, 309, 313, 291, 22, 52], ⟨areaIndex (1, 5, 8), true, ((mkRat (38969) 200000))⟩⟩,
+    ⟨.relation (.six 2 6 0 1 3 7), [289, 29, 295, 284, 3, 25, 54], ⟨areaIndex (1, 2, 6), true, ((mkRat (126233) 500000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 4 7), [10, 29, 301, 284, 245, 25, 54], ⟨areaIndex (2, 4, 6), true, ((mkRat (46517) 200000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 7 8), [38, 284, 16, 25, 291, 29, 54], ⟨areaIndex (2, 6, 8), true, ((mkRat (144259) 1000000))⟩⟩,
+    ⟨.relation (.six 2 8 0 3 5 6), [290, 317, 36, 244, 12, 300, 66], ⟨areaIndex (0, 5, 6), true, ((mkRat (277467) 1000000))⟩⟩,
+    ⟨.relation (.six 2 8 1 3 4 9), [310, 30, 35, 294, 277, 298, 67], ⟨areaIndex (1, 3, 9), true, ((mkRat (127599) 500000))⟩⟩,
+    ⟨.relation (.six 3 4 0 2 8 9), [244, 35, 30, 10, 18, 296, 68], ⟨areaIndex (0, 2, 9), true, ((mkRat (172401) 500000))⟩⟩,
+    ⟨.relation (.six 3 4 0 6 8 9), [293, 35, 283, 10, 18, 271, 68], ⟨areaIndex (0, 6, 9), true, ((mkRat (78181) 250000))⟩⟩,
+    ⟨.relation (.six 3 6 1 2 5 8), [21, 306, 314, 25, 294, 36, 267], ⟨areaIndex (1, 3, 6), true, ((mkRat (133111) 1000000))⟩⟩,
+    ⟨.relation (.six 6 9 0 1 3 4), [289, 274, 310, 321, 1, 307, 52], ⟨areaIndex (1, 6, 9), true, ((mkRat (29209) 125000))⟩⟩,
+    ⟨.relation (.six 7 9 1 3 4 8), [310, 44, 302, 24, 23, 285, 62], ⟨areaIndex (4, 7, 9), true, ((mkRat (4157) 40000))⟩⟩,
+    ⟨.relation (.six 8 9 0 1 3 4), [289, 280, 310, 18, 1, 240, 52], ⟨areaIndex (1, 8, 9), true, ((mkRat (36453) 200000))⟩⟩,
+    ⟨.relation (.six 8 9 0 3 4 6), [10, 283, 271, 18, 12, 280, 270], ⟨areaIndex (3, 8, 9), true, ((mkRat (36641) 200000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [313, 46, 2], ⟨areaIndex (0, 3, 5), false, ((mkRat (172973) 250000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 4)), [296, 49, 52], ⟨areaIndex (0, 2, 4), false, ((mkRat (663871) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 8)), [298, 49, 55], ⟨areaIndex (0, 2, 8), false, ((mkRat (709497) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 8)), [49, 244, 55], ⟨areaIndex (2, 3, 8), false, ((mkRat (295043) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 8, 9)), [30, 320, 18], ⟨areaIndex (0, 2, 8), true, ((mkRat (265401) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 4, 7)), [301, 10, 54], ⟨areaIndex (0, 4, 7), true, ((mkRat (542519) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 4, 9)), [35, 10, 250], ⟨areaIndex (0, 4, 9), true, ((mkRat (42957) 125000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 5, 6)), [36, 12, 318], ⟨areaIndex (0, 3, 5), true, ((mkRat (463467) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 6, 9)), [307, 12, 321], ⟨areaIndex (0, 3, 9), true, ((mkRat (20379) 40000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 8, 9)), [326, 335, 18], ⟨areaIndex (0, 3, 8), true, ((mkRat (9821) 12500))⟩⟩,
+    ⟨.relation (.affine (0, 3, 8, 9)), [326, 55, 18], ⟨areaIndex (0, 3, 9), false, ((mkRat (648723) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 6, 8, 9)), [18, 321, 283], ⟨areaIndex (0, 6, 8), true, ((mkRat (257643) 500000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 3, 6)), [25, 315, 322], ⟨areaIndex (1, 2, 3), true, ((mkRat (478577) 1000000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 8, 9)), [30, 286, 325], ⟨areaIndex (1, 2, 8), true, ((mkRat (334467) 500000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 7, 9)), [285, 319, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (536843) 1000000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 8, 9)), [326, 319, 325], ⟨areaIndex (1, 3, 8), true, ((mkRat (155167) 250000))⟩⟩,
+    ⟨.relation (.affine (1, 6, 8, 9)), [325, 323, 283], ⟨areaIndex (1, 6, 8), true, ((mkRat (525499) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 4, 6)), [25, 316, 271], ⟨areaIndex (2, 3, 4), true, ((mkRat (498927) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 7)), [25, 29, 308], ⟨areaIndex (2, 3, 7), true, ((mkRat (164323) 500000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 8)), [25, 317, 306], ⟨areaIndex (2, 3, 8), true, ((mkRat (417081) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 9)), [25, 278, 307], ⟨areaIndex (2, 3, 9), true, ((mkRat (305599) 1000000))⟩⟩,
+    ⟨.relation (.affine (3, 4, 7, 9)), [35, 285, 324], ⟨areaIndex (3, 4, 7), true, ((mkRat (38557) 100000))⟩⟩,
+    ⟨.relation (.affine (3, 4, 8, 9)), [35, 326, 280], ⟨areaIndex (3, 4, 8), true, ((mkRat (81743) 200000))⟩⟩,
+    ⟨.relation (.affine (3, 5, 8, 9)), [326, 265, 269], ⟨areaIndex (3, 5, 8), true, ((mkRat (585109) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 4, false⟩, [305, 21, 7, 2, 10, 310, 344], ⟨areaIndex (3, 4, 5), true, ((mkRat (409271) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 9, false⟩, [305, 21, 7, 2, 335, 319, 347], ⟨areaIndex (3, 5, 9), true, ((mkRat (294903) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 4, 9, true⟩, [305, 21, 7, 2, 333, 277, 312], ⟨areaIndex (4, 5, 9), true, ((mkRat (23109) 125000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 2, 8, true⟩, [46, 313, 334, 2, 329, 59, 346], ⟨areaIndex (2, 5, 8), false, ((mkRat (358063) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 4, 8, true⟩, [46, 313, 334, 2, 309, 23, 349], ⟨areaIndex (4, 5, 8), true, ((mkRat (91691) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 6, 8, false⟩, [47, 22, 14, 2, 338, 343, 304], ⟨areaIndex (5, 6, 8), true, ((mkRat (447857) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 8, 9, true⟩, [47, 22, 14, 2, 18, 325, 280], ⟨areaIndex (5, 8, 9), true, ((mkRat (389) 3125))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 0, 4, false⟩, [327, 36, 318, 12, 52, 14], ⟨areaIndex (0, 4, 6), false, ((mkRat (21691) 31250))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 4, false⟩, [327, 36, 318, 12, 10, 351], ⟨areaIndex (3, 4, 6), true, ((mkRat (35347) 200000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 8, false⟩, [327, 36, 318, 12, 336, 350], ⟨areaIndex (3, 6, 8), true, ((mkRat (184253) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 9, false⟩, [327, 36, 318, 12, 335, 352], ⟨areaIndex (3, 6, 9), true, ((mkRat (108119) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 4, 9, true⟩, [327, 36, 318, 12, 333, 35, 353], ⟨areaIndex (4, 6, 9), true, ((mkRat (869) 6250))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 0, 2, false⟩, [55, 360, 338, 12, 5, 331], ⟨areaIndex (0, 2, 6), true, ((mkRat (52591) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 0, 5, true⟩, [55, 360, 338, 12, 334, 311], ⟨areaIndex (0, 5, 6), true, ((mkRat (284937) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 1, 3, false⟩, [55, 360, 338, 12, 46, 342], ⟨areaIndex (1, 3, 6), false, ((mkRat (138109) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 4, 5, false⟩, [55, 360, 338, 12, 14, 351, 355], ⟨areaIndex (4, 5, 6), true, ((mkRat (55657) 200000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 9, 1, 4, true⟩, [55, 326, 18, 335, 1, 310, 23], ⟨areaIndex (1, 4, 9), true, ((mkRat (151257) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 7, 4), 9, 2, 6, false⟩, [57, 324, 17, 333, 363, 316, 29], ⟨areaIndex (2, 6, 9), true, ((mkRat (13703) 125000))⟩⟩,
+    ⟨.barycentric ⟨(1, 2, 8), 9, 3, 7, false⟩, [59, 30, 325, 286, 341, 345, 38], ⟨areaIndex (3, 7, 9), true, ((mkRat (23721) 125000))⟩⟩,
+    ⟨.barycentric ⟨(1, 3, 7), 9, 4, 8, true⟩, [61, 369, 24, 319, 23, 349, 40], ⟨areaIndex (4, 8, 9), true, ((mkRat (133607) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 4), 6, 3, 7, false⟩, [63, 359, 316, 25, 345, 348], ⟨areaIndex (3, 6, 7), true, ((mkRat (29109) 200000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 4), 6, 4, 8, false⟩, [63, 359, 316, 25, 67, 68], ⟨areaIndex (4, 6, 8), false, ((mkRat (479421) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 7), 6, 8, 9, false⟩, [65, 371, 29, 25, 30, 326, 44], ⟨areaIndex (6, 8, 9), true, ((mkRat (55393) 500000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 8), 6, 0, 2, false⟩, [330, 360, 317, 25, 5, 331], ⟨areaIndex (0, 2, 6), true, ((mkRat (13299) 125000))⟩⟩,
+    ⟨.barycentric ⟨(2, 8, 4), 9, 3, 7, false⟩, [67, 370, 30, 312, 345, 348, 38], ⟨areaIndex (3, 7, 9), true, ((mkRat (192523) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(3, 8, 4), 9, 1, 2, false⟩, [68, 370, 326, 35, 339, 20, 340], ⟨areaIndex (1, 2, 9), true, ((mkRat (201123) 500000))⟩⟩,
+    ⟨.barycentric ⟨(3, 8, 4), 9, 5, 6, false⟩, [68, 370, 326, 35, 36, 366, 356], ⟨areaIndex (5, 6, 9), true, ((mkRat (22189) 100000))⟩⟩,
+    ⟨.barycentric ⟨(4, 6, 8), 9, 0, 4, false⟩, [372, 373, 370, 362, 358, 58], ⟨areaIndex (0, 4, 9), false, ((mkRat (20881) 40000))⟩⟩,
+    ⟨.relation (.fan (0, 1, 3) 5), [313, 334, 2], ⟨areaIndex (0, 1, 3), true, ((mkRat (760717) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 5) 6), [36, 12, 364], ⟨areaIndex (0, 3, 5), true, ((mkRat (470937) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 8) 6), [360, 12, 338], ⟨areaIndex (0, 3, 8), true, ((mkRat (792539) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 9) 6), [361, 12, 321], ⟨areaIndex (0, 3, 9), true, ((mkRat (513843) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 6, 8) 9), [18, 321, 373], ⟨areaIndex (0, 6, 8), true, ((mkRat (51651) 100000))⟩⟩,
+    ⟨.relation (.fan (1, 2, 8) 9), [30, 376, 325], ⟨areaIndex (1, 2, 8), true, ((mkRat (677511) 1000000))⟩⟩,
+    ⟨.relation (.fan (1, 3, 7) 9), [375, 319, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (540721) 1000000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 4) 6), [25, 316, 359], ⟨areaIndex (2, 3, 4), true, ((mkRat (6279) 12500))⟩⟩,
+    ⟨.relation (.fan (2, 3, 7) 6), [25, 29, 371], ⟨areaIndex (2, 3, 7), true, ((mkRat (66309) 200000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 8) 6), [25, 317, 360], ⟨areaIndex (2, 3, 8), true, ((mkRat (52689) 125000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 7) 9), [35, 375, 324], ⟨areaIndex (3, 4, 7), true, ((mkRat (48681) 125000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 8) 9), [35, 326, 370], ⟨areaIndex (3, 4, 8), true, ((mkRat (102453) 250000))⟩⟩,
+    ⟨.relation (.fan (3, 5, 8) 9), [326, 352, 357], ⟨areaIndex (3, 5, 8), true, ((mkRat (150647) 250000))⟩⟩,
+    ⟨.relation (.fan (5, 6, 8) 9), [357, 377, 373], ⟨areaIndex (5, 6, 8), true, ((mkRat (114289) 250000))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 1, 2, 3, 4⟩), [328, 46, 5, 1, 10], ⟨areaIndex (0, 1, 2), false, ((mkRat (87059) 125000))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 3, 4, 6, 8⟩), [10, 383, 12, 309, 55], ⟨areaIndex (0, 4, 6), true, ((mkRat (544617) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 3, 5, 6, 8⟩), [380, 383, 12, 311, 55], ⟨areaIndex (0, 5, 6), true, ((mkRat (144861) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 5, 6, 8⟩), [391, 12, 36, 381, 327], ⟨areaIndex (3, 6, 8), true, ((mkRat (46881) 250000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 5, 6, 9⟩), [352, 12, 36, 382, 327], ⟨areaIndex (3, 6, 9), true, ((mkRat (54353) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 2, 4, 6, 7⟩), [387, 359, 25, 389, 63], ⟨areaIndex (3, 6, 7), true, ((mkRat (73449) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 8⟩), [390, 1, 23, 10, 60], ⟨areaIndex (0, 4, 8), true, ((mkRat (195483) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 9⟩), [35, 1, 367, 10, 378], ⟨areaIndex (1, 3, 4), true, ((mkRat (156049) 500000))⟩⟩,
+    ⟨.relation (.six 0 5 1 3 4 8), [390, 2, 23, 380, 342, 14, 60], ⟨areaIndex (0, 5, 8), true, ((mkRat (13747) 50000))⟩⟩,
+    ⟨.relation (.six 1 5 0 2 3 4), [5, 22, 386, 2, 10, 21, 328], ⟨areaIndex (1, 3, 5), true, ((mkRat (105129) 500000))⟩⟩,
+    ⟨.relation (.six 1 5 0 3 4 8), [390, 2, 399, 402, 381, 22, 52], ⟨areaIndex (1, 5, 8), true, ((mkRat (40153) 200000))⟩⟩,
+    ⟨.relation (.six 2 6 0 1 3 7), [379, 29, 385, 374, 3, 25, 54], ⟨areaIndex (1, 2, 6), true, ((mkRat (51751) 200000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 4 7), [10, 29, 389, 374, 332, 25, 54], ⟨areaIndex (2, 4, 6), true, ((mkRat (59083) 250000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 7 8), [38, 374, 16, 25, 381, 29, 54], ⟨areaIndex (2, 6, 8), true, ((mkRat (147009) 1000000))⟩⟩,
+    ⟨.relation (.six 2 8 1 3 4 9), [400, 30, 35, 384, 367, 388, 67], ⟨areaIndex (1, 3, 9), true, ((mkRat (264169) 1000000))⟩⟩,
+    ⟨.relation (.six 3 4 0 2 8 9), [331, 35, 30, 10, 18, 386, 68], ⟨areaIndex (0, 2, 9), true, ((mkRat (2777) 8000))⟩⟩,
+    ⟨.relation (.six 3 4 0 6 8 9), [383, 35, 373, 10, 18, 359, 68], ⟨areaIndex (0, 6, 9), true, ((mkRat (1983) 6250))⟩⟩,
+    ⟨.relation (.six 3 6 0 1 2 5), [69, 36, 21, 12, 2, 25, 365], ⟨areaIndex (0, 2, 5), true, ((mkRat (187159) 1000000))⟩⟩,
+    ⟨.relation (.six 3 6 1 2 5 8), [21, 396, 403, 25, 384, 36, 354], ⟨areaIndex (1, 3, 6), true, ((mkRat (13841) 100000))⟩⟩,
+    ⟨.relation (.six 4 9 1 2 3 8), [339, 370, 388, 367, 384, 35, 62], ⟨areaIndex (2, 4, 9), true, ((mkRat (47509) 200000))⟩⟩,
+    ⟨.relation (.six 7 9 1 3 4 8), [400, 44, 390, 24, 23, 375, 62], ⟨areaIndex (4, 7, 9), true, ((mkRat (105929) 1000000))⟩⟩,
+    ⟨.relation (.six 8 9 0 1 3 4), [379, 370, 400, 18, 1, 326, 52], ⟨areaIndex (1, 8, 9), true, ((mkRat (94047) 500000))⟩⟩,
+    ⟨.relation (.six 8 9 0 3 4 6), [10, 373, 359, 18, 12, 370, 358], ⟨areaIndex (3, 8, 9), true, ((mkRat (4653) 25000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 2, 5)), [21, 410, 2], ⟨areaIndex (0, 1, 2), true, ((mkRat (373159) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [402, 380, 2], ⟨areaIndex (0, 1, 3), true, ((mkRat (154839) 200000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [402, 46, 2], ⟨areaIndex (0, 3, 5), false, ((mkRat (171471) 250000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 5, 8)), [403, 2, 401], ⟨areaIndex (0, 1, 8), true, ((mkRat (113741) 200000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 4)), [386, 49, 52], ⟨areaIndex (0, 2, 4), false, ((mkRat (40967) 62500))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 8)), [388, 49, 55], ⟨areaIndex (0, 2, 8), false, ((mkRat (694797) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 8)), [49, 331, 55], ⟨areaIndex (2, 3, 8), false, ((mkRat (585507) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 8, 9)), [30, 408, 18], ⟨areaIndex (0, 2, 8), true, ((mkRat (853) 1600))⟩⟩,
+    ⟨.relation (.affine (0, 3, 4, 7)), [389, 10, 54], ⟨areaIndex (0, 4, 7), true, ((mkRat (549863) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 4, 9)), [35, 10, 337], ⟨areaIndex (0, 4, 9), true, ((mkRat (43733) 125000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 5, 6)), [36, 12, 395], ⟨areaIndex (0, 3, 5), true, ((mkRat (237861) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 6, 9)), [397, 12, 409], ⟨areaIndex (0, 3, 9), true, ((mkRat (259493) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 8, 9)), [415, 427, 18], ⟨areaIndex (0, 3, 8), true, ((mkRat (399053) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 8, 9)), [415, 55, 18], ⟨areaIndex (0, 3, 9), false, ((mkRat (40363) 62500))⟩⟩,
+    ⟨.relation (.affine (0, 6, 8, 9)), [18, 409, 373], ⟨areaIndex (0, 6, 8), true, ((mkRat (260533) 500000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 3, 6)), [25, 404, 411], ⟨areaIndex (1, 2, 3), true, ((mkRat (98033) 200000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 8, 9)), [30, 376, 414], ⟨areaIndex (1, 2, 8), true, ((mkRat (34167) 50000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 7, 9)), [375, 407, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (137423) 250000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 8, 9)), [415, 407, 414], ⟨areaIndex (1, 3, 8), true, ((mkRat (638383) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 4, 6)), [25, 405, 359], ⟨areaIndex (2, 3, 4), true, ((mkRat (506067) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 7)), [25, 29, 398], ⟨areaIndex (2, 3, 7), true, ((mkRat (166449) 500000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 8)), [25, 406, 396], ⟨areaIndex (2, 3, 8), true, ((mkRat (427533) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 9)), [25, 368, 397], ⟨areaIndex (2, 3, 9), true, ((mkRat (31133) 100000))⟩⟩,
+    ⟨.relation (.affine (3, 4, 7, 9)), [35, 375, 413], ⟨areaIndex (3, 4, 7), true, ((mkRat (97863) 250000))⟩⟩,
+    ⟨.relation (.affine (3, 4, 8, 9)), [35, 415, 370], ⟨areaIndex (3, 4, 8), true, ((mkRat (412727) 1000000))⟩⟩,
+    ⟨.relation (.affine (3, 5, 8, 9)), [415, 352, 357], ⟨areaIndex (3, 5, 8), true, ((mkRat (605503) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 4, false⟩, [393, 21, 410, 2, 10, 400, 435], ⟨areaIndex (3, 4, 5), true, ((mkRat (417247) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 9, false⟩, [393, 21, 410, 2, 427, 407, 438], ⟨areaIndex (3, 5, 9), true, ((mkRat (76123) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 4, 9, true⟩, [393, 21, 410, 2, 425, 367, 412], ⟨areaIndex (4, 5, 9), true, ((mkRat (189299) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 0, 2, false⟩, [46, 402, 426, 2, 416, 5], ⟨areaIndex (0, 2, 5), true, ((mkRat (47053) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 2, 8, true⟩, [46, 402, 426, 2, 421, 59, 437], ⟨areaIndex (2, 5, 8), false, ((mkRat (355521) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 4, 8, true⟩, [46, 402, 426, 2, 399, 23, 440], ⟨areaIndex (4, 5, 8), true, ((mkRat (93199) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 8, 9, true⟩, [47, 22, 14, 2, 18, 414, 370], ⟨areaIndex (5, 8, 9), true, ((mkRat (126173) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 4), 6, 0, 8, false⟩, [52, 359, 394, 12, 55, 399], ⟨areaIndex (0, 6, 8), false, ((mkRat (157287) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 0, 4, false⟩, [418, 36, 395, 12, 52, 14], ⟨areaIndex (0, 4, 6), false, ((mkRat (691727) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 4, false⟩, [418, 36, 395, 12, 10, 442], ⟨areaIndex (3, 4, 6), true, ((mkRat (35873) 200000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 8, false⟩, [418, 36, 395, 12, 428, 441], ⟨areaIndex (3, 6, 8), true, ((mkRat (190317) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 9, false⟩, [418, 36, 395, 12, 427, 443], ⟨areaIndex (3, 6, 9), true, ((mkRat (13957) 125000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 4, 9, true⟩, [418, 36, 395, 12, 425, 35, 444], ⟨areaIndex (4, 6, 9), true, ((mkRat (28177) 200000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 0, 5, true⟩, [55, 452, 430, 12, 426, 401], ⟨areaIndex (0, 5, 6), true, ((mkRat (147823) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 1, 3, false⟩, [55, 452, 430, 12, 46, 434], ⟨areaIndex (1, 3, 6), false, ((mkRat (8383) 31250))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 4, 5, false⟩, [55, 452, 430, 12, 14, 442, 447], ⟨areaIndex (4, 5, 6), true, ((mkRat (142529) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 9, 1, 4, true⟩, [55, 415, 18, 427, 1, 400, 23], ⟨areaIndex (1, 4, 9), true, ((mkRat (76229) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 7, 4), 9, 2, 6, false⟩, [57, 413, 17, 425, 374, 405, 29], ⟨areaIndex (2, 6, 9), true, ((mkRat (110209) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 6, 8), 9, 1, 3, true⟩, [449, 373, 18, 409, 417, 411, 62], ⟨areaIndex (1, 3, 9), false, ((mkRat (77199) 200000))⟩⟩,
+    ⟨.barycentric ⟨(1, 2, 8), 9, 3, 7, false⟩, [59, 30, 414, 376, 433, 436, 38], ⟨areaIndex (3, 7, 9), true, ((mkRat (96819) 500000))⟩⟩,
+    ⟨.barycentric ⟨(1, 3, 7), 9, 4, 8, true⟩, [61, 461, 24, 407, 23, 440, 40], ⟨areaIndex (4, 8, 9), true, ((mkRat (134123) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 4), 6, 3, 7, false⟩, [63, 451, 405, 25, 436, 439], ⟨areaIndex (3, 6, 7), true, ((mkRat (74457) 500000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 7), 6, 8, 9, false⟩, [65, 463, 29, 25, 30, 415, 44], ⟨areaIndex (6, 8, 9), true, ((mkRat (111361) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 8), 6, 0, 2, false⟩, [422, 452, 406, 25, 5, 423], ⟨areaIndex (0, 2, 6), true, ((mkRat (10803) 100000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 8), 6, 4, 8, false⟩, [422, 452, 406, 25, 67, 68], ⟨areaIndex (4, 6, 8), false, ((mkRat (478407) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(2, 8, 4), 9, 3, 7, false⟩, [67, 462, 30, 412, 436, 439, 38], ⟨areaIndex (3, 7, 9), true, ((mkRat (3041) 15625))⟩⟩,
+    ⟨.barycentric ⟨(3, 8, 4), 9, 1, 2, false⟩, [68, 462, 415, 35, 431, 20, 432], ⟨areaIndex (1, 2, 9), true, ((mkRat (102003) 250000))⟩⟩,
+    ⟨.barycentric ⟨(3, 8, 4), 9, 5, 6, false⟩, [68, 462, 415, 35, 36, 457, 392], ⟨areaIndex (5, 6, 9), true, ((mkRat (113511) 500000))⟩⟩,
+    ⟨.barycentric ⟨(4, 6, 8), 9, 0, 4, false⟩, [466, 464, 462, 454, 450, 58], ⟨areaIndex (0, 4, 9), false, ((mkRat (519543) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 1, 2) 5), [21, 445, 2], ⟨areaIndex (0, 1, 2), true, ((mkRat (93553) 250000))⟩⟩,
+    ⟨.relation (.fan (0, 1, 3) 5), [402, 426, 2], ⟨areaIndex (0, 1, 3), true, ((mkRat (38949) 50000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 5) 6), [36, 12, 455], ⟨areaIndex (0, 3, 5), true, ((mkRat (240823) 500000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 8) 6), [452, 12, 430], ⟨areaIndex (0, 3, 8), true, ((mkRat (804383) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 9) 6), [453, 12, 409], ⟨areaIndex (0, 3, 9), true, ((mkRat (32621) 62500))⟩⟩,
+    ⟨.relation (.fan (0, 6, 8) 9), [18, 409, 464], ⟨areaIndex (0, 6, 8), true, ((mkRat (521641) 1000000))⟩⟩,
+    ⟨.relation (.fan (1, 2, 8) 9), [30, 468, 414], ⟨areaIndex (1, 2, 8), true, ((mkRat (344553) 500000))⟩⟩,
+    ⟨.relation (.fan (1, 3, 7) 9), [467, 407, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (551793) 1000000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 4) 6), [25, 405, 451], ⟨areaIndex (2, 3, 4), true, ((mkRat (508697) 1000000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 7) 6), [25, 29, 463], ⟨areaIndex (2, 3, 7), true, ((mkRat (167457) 500000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 8) 6), [25, 406, 452], ⟨areaIndex (2, 3, 8), true, ((mkRat (215163) 500000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 7) 9), [35, 467, 413], ⟨areaIndex (3, 4, 7), true, ((mkRat (393553) 1000000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 8) 9), [35, 415, 462], ⟨areaIndex (3, 4, 8), true, ((mkRat (413243) 1000000))⟩⟩,
+    ⟨.relation (.fan (3, 5, 8) 9), [415, 443, 448], ⟨areaIndex (3, 5, 8), true, ((mkRat (123357) 200000))⟩⟩,
+    ⟨.relation (.fan (5, 6, 8) 9), [448, 469, 464], ⟨areaIndex (5, 6, 8), true, ((mkRat (116139) 250000))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 1, 2, 3, 4⟩), [420, 46, 5, 1, 10], ⟨areaIndex (0, 1, 2), false, ((mkRat (343649) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 3, 4, 6, 8⟩), [10, 476, 12, 399, 55], ⟨areaIndex (0, 4, 6), true, ((mkRat (137511) 250000))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 3, 5, 6, 8⟩), [473, 476, 12, 401, 55], ⟨areaIndex (0, 5, 6), true, ((mkRat (299283) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 5, 6, 8⟩), [484, 12, 36, 474, 418], ⟨areaIndex (3, 6, 8), true, ((mkRat (96349) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 5, 6, 9⟩), [443, 12, 36, 475, 418], ⟨areaIndex (3, 6, 9), true, ((mkRat (14007) 125000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 2, 4, 6, 7⟩), [480, 451, 25, 482, 63], ⟨areaIndex (3, 6, 7), true, ((mkRat (149777) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 8⟩), [483, 1, 23, 10, 60], ⟨areaIndex (0, 4, 8), true, ((mkRat (392851) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 9⟩), [35, 1, 458, 10, 470], ⟨areaIndex (1, 3, 4), true, ((mkRat (315683) 1000000))⟩⟩,
+    ⟨.relation (.six 0 5 1 3 4 8), [483, 2, 23, 473, 434, 14, 60], ⟨areaIndex (0, 5, 8), true, ((mkRat (280773) 1000000))⟩⟩,
+    ⟨.relation (.six 1 5 0 2 3 4), [5, 22, 479, 2, 10, 21, 420], ⟨areaIndex (1, 3, 5), true, ((mkRat (213857) 1000000))⟩⟩,
+    ⟨.relation (.six 1 5 0 3 4 8), [483, 2, 492, 495, 474, 22, 52], ⟨areaIndex (1, 5, 8), true, ((mkRat (204109) 1000000))⟩⟩,
+    ⟨.relation (.six 2 6 0 1 3 7), [472, 29, 478, 465, 3, 25, 54], ⟨areaIndex (1, 2, 6), true, ((mkRat (65957) 250000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 4 7), [10, 29, 482, 465, 424, 25, 54], ⟨areaIndex (2, 4, 6), true, ((mkRat (238699) 1000000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 7 8), [38, 465, 16, 25, 474, 29, 54], ⟨areaIndex (2, 6, 8), true, ((mkRat (37173) 250000))⟩⟩,
+    ⟨.relation (.six 2 8 1 3 4 9), [493, 30, 35, 477, 458, 481, 67], ⟨areaIndex (1, 3, 9), true, ((mkRat (269699) 1000000))⟩⟩,
+    ⟨.relation (.six 3 4 0 2 8 9), [423, 35, 30, 10, 18, 479, 68], ⟨areaIndex (0, 2, 9), true, ((mkRat (348683) 1000000))⟩⟩,
+    ⟨.relation (.six 3 4 0 6 8 9), [476, 35, 464, 10, 18, 451, 68], ⟨areaIndex (0, 6, 9), true, ((mkRat (319673) 1000000))⟩⟩,
+    ⟨.relation (.six 3 6 0 1 2 5), [471, 36, 21, 12, 2, 25, 456], ⟨areaIndex (0, 2, 5), true, ((mkRat (24277) 125000))⟩⟩,
+    ⟨.relation (.six 3 6 1 2 5 8), [21, 489, 496, 25, 477, 36, 446], ⟨areaIndex (1, 3, 6), true, ((mkRat (14203) 100000))⟩⟩,
+    ⟨.relation (.six 3 9 0 1 4 8), [1, 415, 23, 475, 419, 35, 460], ⟨areaIndex (0, 4, 8), true, ((mkRat (397303) 1000000))⟩⟩,
+    ⟨.relation (.six 4 9 1 2 3 8), [431, 462, 481, 458, 477, 35, 62], ⟨areaIndex (2, 4, 9), true, ((mkRat (60859) 250000))⟩⟩,
+    ⟨.relation (.six 7 9 1 3 4 8), [493, 44, 483, 24, 23, 467, 62], ⟨areaIndex (4, 7, 9), true, ((mkRat (21397) 200000))⟩⟩,
+    ⟨.relation (.six 8 9 0 1 3 4), [472, 462, 493, 18, 1, 415, 52], ⟨areaIndex (1, 8, 9), true, ((mkRat (192221) 1000000))⟩⟩,
+    ⟨.relation (.six 8 9 0 3 4 6), [10, 464, 451, 18, 12, 462, 450], ⟨areaIndex (3, 8, 9), true, ((mkRat (187937) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 2, 5)), [21, 503, 2], ⟨areaIndex (0, 1, 2), true, ((mkRat (47527) 125000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [495, 473, 2], ⟨areaIndex (0, 1, 3), true, ((mkRat (788503) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [495, 46, 2], ⟨areaIndex (0, 3, 5), false, ((mkRat (136457) 200000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 5, 8)), [496, 2, 494], ⟨areaIndex (0, 1, 8), true, ((mkRat (288941) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 4)), [479, 49, 52], ⟨areaIndex (0, 2, 4), false, ((mkRat (129819) 200000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 8)), [481, 49, 55], ⟨areaIndex (0, 2, 8), false, ((mkRat (685983) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 8)), [49, 423, 55], ⟨areaIndex (2, 3, 8), false, ((mkRat (36449) 62500))⟩⟩,
+    ⟨.relation (.affine (0, 2, 8, 9)), [30, 501, 18], ⟨areaIndex (0, 2, 8), true, ((mkRat (534683) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 4, 7)), [482, 10, 54], ⟨areaIndex (0, 4, 7), true, ((mkRat (34623) 62500))⟩⟩,
+    ⟨.relation (.affine (0, 3, 4, 9)), [35, 10, 429], ⟨areaIndex (0, 4, 9), true, ((mkRat (352779) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 5, 6)), [36, 12, 488], ⟨areaIndex (0, 3, 5), true, ((mkRat (485283) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 6, 8)), [489, 12, 476], ⟨areaIndex (0, 3, 8), true, ((mkRat (807339) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 6, 9)), [490, 12, 502], ⟨areaIndex (0, 3, 9), true, ((mkRat (524729) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 8, 9)), [509, 55, 18], ⟨areaIndex (0, 3, 9), false, ((mkRat (643991) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 4, 6, 8)), [466, 450, 476], ⟨areaIndex (0, 4, 8), false, ((mkRat (648493) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 6, 8, 9)), [18, 502, 464], ⟨areaIndex (0, 6, 8), true, ((mkRat (262017) 500000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 3, 6)), [25, 497, 504], ⟨areaIndex (1, 2, 3), true, ((mkRat (249429) 500000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 8, 9)), [30, 468, 508], ⟨areaIndex (1, 2, 8), true, ((mkRat (693233) 1000000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 7, 9)), [467, 500, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (557323) 1000000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 8, 9)), [509, 500, 508], ⟨areaIndex (1, 3, 8), true, ((mkRat (649857) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 4, 6)), [25, 498, 451], ⟨areaIndex (2, 3, 4), true, ((mkRat (63883) 125000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 7)), [25, 29, 491], ⟨areaIndex (2, 3, 7), true, ((mkRat (335777) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 8)), [25, 499, 489], ⟨areaIndex (2, 3, 8), true, ((mkRat (43439) 100000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 9)), [25, 459, 490], ⟨areaIndex (2, 3, 9), true, ((mkRat (63053) 200000))⟩⟩,
+    ⟨.relation (.affine (3, 4, 7, 9)), [35, 467, 507], ⟨areaIndex (3, 4, 7), true, ((mkRat (394609) 1000000))⟩⟩,
+    ⟨.relation (.affine (3, 4, 8, 9)), [35, 509, 462], ⟨areaIndex (3, 4, 8), true, ((mkRat (20753) 50000))⟩⟩,
+    ⟨.relation (.affine (3, 5, 8, 9)), [509, 443, 448], ⟨areaIndex (3, 5, 8), true, ((mkRat (309301) 500000))⟩⟩,
+    ⟨.relation (.anchorQuad false), [526], ⟨areaIndex (1, 3, 4), false, ((mkRat (250571) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 4, false⟩, [486, 21, 503, 2, 10, 493, 530], ⟨areaIndex (3, 4, 5), true, ((mkRat (421941) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 9, false⟩, [486, 21, 503, 2, 522, 500, 533], ⟨areaIndex (3, 5, 9), true, ((mkRat (310373) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 4, 9, true⟩, [486, 21, 503, 2, 519, 458, 506], ⟨areaIndex (4, 5, 9), true, ((mkRat (95937) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 0, 2, false⟩, [46, 495, 520, 2, 510, 5], ⟨areaIndex (0, 2, 5), true, ((mkRat (195281) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 2, 8, true⟩, [46, 495, 520, 2, 515, 59, 532], ⟨areaIndex (2, 5, 8), false, ((mkRat (176963) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 4, 8, true⟩, [46, 495, 520, 2, 505, 23, 535], ⟨areaIndex (4, 5, 8), true, ((mkRat (11817) 62500))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 8, 9, true⟩, [47, 22, 14, 2, 18, 508, 462], ⟨areaIndex (5, 8, 9), true, ((mkRat (31827) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 4), 6, 0, 8, false⟩, [52, 451, 487, 12, 55, 505], ⟨areaIndex (0, 6, 8), false, ((mkRat (626021) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 0, 4, false⟩, [512, 36, 488, 12, 52, 14], ⟨areaIndex (0, 4, 6), false, ((mkRat (345139) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 4, false⟩, [512, 36, 488, 12, 10, 538], ⟨areaIndex (3, 4, 6), true, ((mkRat (180951) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 8, false⟩, [512, 36, 488, 12, 521, 536], ⟨areaIndex (3, 6, 8), true, ((mkRat (38873) 200000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 9, false⟩, [512, 36, 488, 12, 522, 539], ⟨areaIndex (3, 6, 9), true, ((mkRat (113829) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 4, 9, true⟩, [512, 36, 488, 12, 519, 35, 540], ⟨areaIndex (4, 6, 9), true, ((mkRat (70943) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 0, 5, true⟩, [55, 548, 525, 12, 520, 494], ⟨areaIndex (0, 5, 6), true, ((mkRat (37897) 125000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 1, 3, false⟩, [55, 548, 525, 12, 46, 529], ⟨areaIndex (1, 3, 6), false, ((mkRat (32991) 125000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 3, 8, true⟩, [55, 548, 525, 12, 55], ⟨areaIndex (3, 6, 8), false, ((mkRat (153947) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 4, 5, false⟩, [55, 548, 525, 12, 14, 538, 543], ⟨areaIndex (4, 5, 6), true, ((mkRat (289027) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 9, 1, 4, true⟩, [55, 509, 18, 522, 1, 493, 23], ⟨areaIndex (1, 4, 9), true, ((mkRat (153183) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 7, 4), 9, 2, 6, false⟩, [57, 507, 17, 519, 465, 498, 29], ⟨areaIndex (2, 6, 9), true, ((mkRat (55343) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 6, 8), 9, 1, 3, true⟩, [545, 464, 18, 502, 511, 504, 62], ⟨areaIndex (1, 3, 9), false, ((mkRat (189691) 500000))⟩⟩,
+    ⟨.barycentric ⟨(1, 2, 8), 9, 3, 7, false⟩, [59, 30, 508, 468, 528, 531, 38], ⟨areaIndex (3, 7, 9), true, ((mkRat (98113) 500000))⟩⟩,
+    ⟨.barycentric ⟨(1, 3, 7), 9, 4, 8, true⟩, [61, 558, 24, 500, 23, 535, 40], ⟨areaIndex (4, 8, 9), true, ((mkRat (16803) 125000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 4), 6, 3, 7, false⟩, [63, 547, 498, 25, 531, 534], ⟨areaIndex (3, 6, 7), true, ((mkRat (75497) 500000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 7), 6, 8, 9, false⟩, [65, 560, 29, 25, 30, 509, 44], ⟨areaIndex (6, 8, 9), true, ((mkRat (111719) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 8), 6, 0, 2, false⟩, [516, 548, 499, 25, 5, 517], ⟨areaIndex (0, 2, 6), true, ((mkRat (108977) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 8), 6, 4, 8, false⟩, [516, 548, 499, 25, 67, 68], ⟨areaIndex (4, 6, 8), false, ((mkRat (477761) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(3, 8, 4), 9, 1, 2, false⟩, [68, 559, 509, 35, 526, 20, 527], ⟨areaIndex (1, 2, 9), true, ((mkRat (412153) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(3, 8, 4), 9, 5, 6, false⟩, [68, 559, 509, 35, 36, 554, 485], ⟨areaIndex (5, 6, 9), true, ((mkRat (46091) 200000))⟩⟩,
+    ⟨.barycentric ⟨(4, 6, 8), 9, 0, 4, false⟩, [563, 561, 559, 550, 546, 524], ⟨areaIndex (0, 4, 9), false, ((mkRat (103291) 200000))⟩⟩,
+    ⟨.relation (.fan (0, 1, 2) 5), [21, 541, 2], ⟨areaIndex (0, 1, 2), true, ((mkRat (381281) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 1, 3) 5), [495, 520, 2], ⟨areaIndex (0, 1, 3), true, ((mkRat (39607) 50000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 5) 6), [36, 12, 551], ⟨areaIndex (0, 3, 5), true, ((mkRat (61147) 125000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 8) 6), [548, 12, 525], ⟨areaIndex (0, 3, 8), true, ((mkRat (811399) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 9) 6), [549, 12, 502], ⟨areaIndex (0, 3, 9), true, ((mkRat (263251) 500000))⟩⟩,
+    ⟨.relation (.fan (0, 6, 8) 9), [18, 502, 561], ⟨areaIndex (0, 6, 8), true, ((mkRat (65549) 125000))⟩⟩,
+    ⟨.relation (.fan (1, 2, 8) 9), [30, 564, 508], ⟨areaIndex (1, 2, 8), true, ((mkRat (348687) 500000))⟩⟩,
+    ⟨.relation (.fan (1, 3, 7) 9), [558, 500, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (22357) 40000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 4) 6), [25, 498, 547], ⟨areaIndex (2, 3, 4), true, ((mkRat (10253) 20000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 7) 6), [25, 29, 560], ⟨areaIndex (2, 3, 7), true, ((mkRat (168497) 500000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 8) 6), [25, 499, 548], ⟨areaIndex (2, 3, 8), true, ((mkRat (436057) 1000000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 7) 9), [35, 558, 507], ⟨areaIndex (3, 4, 7), true, ((mkRat (396211) 1000000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 8) 9), [35, 509, 559], ⟨areaIndex (3, 4, 8), true, ((mkRat (415361) 1000000))⟩⟩,
+    ⟨.relation (.fan (3, 5, 8) 9), [509, 539, 544], ⟨areaIndex (3, 5, 8), true, ((mkRat (312809) 500000))⟩⟩,
+    ⟨.relation (.fan (5, 6, 8) 9), [544, 565, 561], ⟨areaIndex (5, 6, 8), true, ((mkRat (234741) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 1, 2, 3, 4⟩), [514, 46, 5, 1, 10], ⟨areaIndex (0, 1, 2), false, ((mkRat (170083) 250000))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 3, 4, 6, 8⟩), [10, 572, 12, 505, 55], ⟨areaIndex (0, 4, 6), true, ((mkRat (4427) 8000))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 3, 5, 6, 8⟩), [569, 572, 12, 494, 55], ⟨areaIndex (0, 5, 6), true, ((mkRat (305571) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 5, 6, 8⟩), [580, 12, 36, 570, 512], ⟨areaIndex (3, 6, 8), true, ((mkRat (1567) 8000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 5, 6, 9⟩), [539, 12, 36, 571, 512], ⟨areaIndex (3, 6, 9), true, ((mkRat (114071) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 2, 4, 6, 7⟩), [576, 547, 25, 578, 63], ⟨areaIndex (3, 6, 7), true, ((mkRat (75783) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 8⟩), [579, 1, 23, 10, 537], ⟨areaIndex (0, 4, 8), true, ((mkRat (199649) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 9⟩), [35, 1, 555, 10, 566], ⟨areaIndex (1, 3, 4), true, ((mkRat (159421) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨6, 2, 3, 5, 8⟩), [25, 581, 499, 36, 553], ⟨areaIndex (2, 5, 6), true, ((mkRat (1167) 6250))⟩⟩,
+    ⟨.relation (.six 0 5 1 3 4 8), [579, 2, 23, 569, 529, 14, 537], ⟨areaIndex (0, 5, 8), true, ((mkRat (144229) 500000))⟩⟩,
+    ⟨.relation (.six 1 5 0 2 3 4), [5, 22, 575, 2, 10, 21, 514], ⟨areaIndex (1, 3, 5), true, ((mkRat (54131) 250000))⟩⟩,
+    ⟨.relation (.six 1 5 0 3 4 8), [579, 2, 588, 592, 570, 22, 52], ⟨areaIndex (1, 5, 8), true, ((mkRat (51879) 250000))⟩⟩,
+    ⟨.relation (.six 2 6 0 1 3 7), [568, 29, 574, 562, 3, 25, 54], ⟨areaIndex (1, 2, 6), true, ((mkRat (133607) 500000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 4 7), [10, 29, 578, 562, 518, 25, 54], ⟨areaIndex (2, 4, 6), true, ((mkRat (240101) 1000000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 7 8), [38, 562, 16, 25, 570, 29, 54], ⟨areaIndex (2, 6, 8), true, ((mkRat (74843) 500000))⟩⟩,
+    ⟨.relation (.six 2 8 1 3 4 9), [589, 30, 35, 573, 555, 577, 67], ⟨areaIndex (1, 3, 9), true, ((mkRat (273519) 1000000))⟩⟩,
+    ⟨.relation (.six 3 4 0 2 8 9), [517, 35, 30, 10, 18, 575, 68], ⟨areaIndex (0, 2, 9), true, ((mkRat (34967) 100000))⟩⟩,
+    ⟨.relation (.six 3 4 0 6 8 9), [572, 35, 561, 10, 18, 547, 68], ⟨areaIndex (0, 6, 9), true, ((mkRat (321073) 1000000))⟩⟩,
+    ⟨.relation (.six 3 6 0 1 2 5), [567, 36, 21, 12, 2, 25, 552], ⟨areaIndex (0, 2, 5), true, ((mkRat (49973) 250000))⟩⟩,
+    ⟨.relation (.six 3 6 1 2 5 8), [21, 585, 593, 25, 573, 36, 542], ⟨areaIndex (1, 3, 6), true, ((mkRat (72311) 500000))⟩⟩,
+    ⟨.relation (.six 3 9 0 1 4 8), [1, 509, 23, 571, 513, 35, 557], ⟨areaIndex (0, 4, 8), true, ((mkRat (408933) 1000000))⟩⟩,
+    ⟨.relation (.six 4 9 1 2 3 8), [526, 559, 577, 555, 573, 35, 62], ⟨areaIndex (2, 4, 9), true, ((mkRat (49503) 200000))⟩⟩,
+    ⟨.relation (.six 7 9 1 3 4 8), [589, 44, 579, 24, 23, 558, 62], ⟨areaIndex (4, 7, 9), true, ((mkRat (53891) 500000))⟩⟩,
+    ⟨.relation (.six 8 9 0 1 3 4), [568, 559, 589, 18, 1, 509, 52], ⟨areaIndex (1, 8, 9), true, ((mkRat (195123) 1000000))⟩⟩,
+    ⟨.relation (.six 8 9 0 3 4 6), [10, 561, 547, 18, 12, 559, 546], ⟨areaIndex (3, 8, 9), true, ((mkRat (2954) 15625))⟩⟩,
+    ⟨.relation (.affine (0, 1, 2, 5)), [21, 600, 2], ⟨areaIndex (0, 1, 2), true, ((mkRat (96473) 250000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [592, 569, 2], ⟨areaIndex (0, 1, 3), true, ((mkRat (7987) 10000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [592, 46, 2], ⟨areaIndex (0, 3, 5), false, ((mkRat (339809) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 5, 8)), [593, 2, 591], ⟨areaIndex (0, 1, 8), true, ((mkRat (294487) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 4)), [575, 49, 52], ⟨areaIndex (0, 2, 4), false, ((mkRat (322571) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 8)), [577, 49, 55], ⟨areaIndex (0, 2, 8), false, ((mkRat (170063) 250000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 8)), [49, 517, 55], ⟨areaIndex (2, 3, 8), false, ((mkRat (290813) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 8, 9)), [30, 598, 18], ⟨areaIndex (0, 2, 8), true, ((mkRat (53567) 100000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 4, 7)), [578, 10, 54], ⟨areaIndex (0, 4, 7), true, ((mkRat (278313) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 4, 9)), [35, 10, 523], ⟨areaIndex (0, 4, 9), true, ((mkRat (88649) 250000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 5, 6)), [36, 12, 584], ⟨areaIndex (0, 3, 5), true, ((mkRat (491571) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 6, 8)), [585, 12, 572], ⟨areaIndex (0, 3, 8), true, ((mkRat (813267) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 6, 9)), [586, 12, 599], ⟨areaIndex (0, 3, 9), true, ((mkRat (33009) 62500))⟩⟩,
+    ⟨.relation (.affine (0, 4, 6, 8)), [563, 546, 572], ⟨areaIndex (0, 4, 8), false, ((mkRat (643647) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 6, 8, 9)), [18, 599, 561], ⟨areaIndex (0, 6, 8), true, ((mkRat (16431) 31250))⟩⟩,
+    ⟨.relation (.affine (1, 2, 3, 6)), [25, 594, 601], ⟨areaIndex (1, 2, 3), true, ((mkRat (126209) 250000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 8, 9)), [30, 564, 605], ⟨areaIndex (1, 2, 8), true, ((mkRat (175069) 250000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 7, 9)), [558, 597, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (112549) 200000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 8, 9)), [606, 597, 605], ⟨areaIndex (1, 3, 8), true, ((mkRat (328849) 500000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 4, 6)), [25, 595, 547], ⟨areaIndex (2, 3, 4), true, ((mkRat (128513) 250000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 7)), [25, 29, 587], ⟨areaIndex (2, 3, 7), true, ((mkRat (168783) 500000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 8)), [25, 596, 585], ⟨areaIndex (2, 3, 8), true, ((mkRat (438561) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 9)), [25, 556, 586], ⟨areaIndex (2, 3, 9), true, ((mkRat (317757) 1000000))⟩⟩,
+    ⟨.relation (.affine (3, 4, 7, 9)), [35, 558, 604], ⟨areaIndex (3, 4, 7), true, ((mkRat (24813) 62500))⟩⟩,
+    ⟨.relation (.affine (3, 4, 8, 9)), [35, 606, 559], ⟨areaIndex (3, 4, 8), true, ((mkRat (2603) 6250))⟩⟩,
+    ⟨.relation (.affine (3, 5, 8, 9)), [606, 539, 544], ⟨areaIndex (3, 5, 8), true, ((mkRat (626737) 1000000))⟩⟩,
+    ⟨.relation (.anchorQuad false), [589], ⟨areaIndex (1, 2, 3), false, ((mkRat (340579) 500000))⟩⟩,
+    ⟨.relation (.anchorQuad false), [622], ⟨areaIndex (1, 3, 4), false, ((mkRat (123791) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 4, false⟩, [582, 21, 600, 2, 10, 589, 626], ⟨areaIndex (3, 4, 5), true, ((mkRat (425733) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 9, false⟩, [582, 21, 600, 2, 619, 597, 629], ⟨areaIndex (3, 5, 9), true, ((mkRat (78593) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 4, 9, true⟩, [582, 21, 600, 2, 616, 555, 603], ⟨areaIndex (4, 5, 9), true, ((mkRat (19361) 100000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 0, 2, false⟩, [46, 592, 617, 2, 607, 5], ⟨areaIndex (0, 2, 5), true, ((mkRat (200519) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 2, 3, true⟩, [46, 592, 617, 2, 49, 633], ⟨areaIndex (2, 3, 5), false, ((mkRat (509903) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 2, 8, true⟩, [46, 592, 617, 2, 612, 59, 628], ⟨areaIndex (2, 5, 8), false, ((mkRat (176427) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 4, 8, true⟩, [46, 592, 617, 2, 602, 23, 631], ⟨areaIndex (4, 5, 8), true, ((mkRat (192571) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 8, 9, true⟩, [47, 22, 14, 2, 18, 605, 559], ⟨areaIndex (5, 8, 9), true, ((mkRat (128091) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 4), 6, 0, 8, false⟩, [52, 547, 583, 12, 55, 602], ⟨areaIndex (0, 6, 8), false, ((mkRat (77923) 125000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 0, 4, false⟩, [609, 36, 584, 12, 52, 14], ⟨areaIndex (0, 4, 6), false, ((mkRat (344597) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 4, false⟩, [609, 36, 584, 12, 10, 635], ⟨areaIndex (3, 4, 6), true, ((mkRat (9109) 50000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 8, false⟩, [609, 36, 584, 12, 618, 632], ⟨areaIndex (3, 6, 8), true, ((mkRat (49263) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 4, 9, true⟩, [609, 36, 584, 12, 616, 35, 637], ⟨areaIndex (4, 6, 9), true, ((mkRat (35641) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 0, 5, true⟩, [55, 646, 621, 12, 617, 591], ⟨areaIndex (0, 5, 6), true, ((mkRat (154223) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 1, 3, false⟩, [55, 646, 621, 12, 46, 625], ⟨areaIndex (1, 3, 6), false, ((mkRat (13063) 50000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 3, 8, true⟩, [55, 646, 621, 12, 55], ⟨areaIndex (3, 6, 8), false, ((mkRat (38267) 125000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 4, 5, false⟩, [55, 646, 621, 12, 14, 635, 641], ⟨areaIndex (4, 5, 6), true, ((mkRat (292159) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 9, 1, 4, true⟩, [55, 606, 18, 619, 1, 589, 23], ⟨areaIndex (1, 4, 9), true, ((mkRat (76863) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 7, 4), 9, 2, 6, false⟩, [57, 604, 17, 616, 562, 595, 29], ⟨areaIndex (2, 6, 9), true, ((mkRat (27743) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 6, 8), 9, 1, 3, true⟩, [643, 561, 18, 599, 608, 601, 62], ⟨areaIndex (1, 3, 9), false, ((mkRat (187231) 500000))⟩⟩,
+    ⟨.barycentric ⟨(1, 2, 8), 9, 3, 7, false⟩, [59, 30, 605, 564, 624, 627, 38], ⟨areaIndex (3, 7, 9), true, ((mkRat (3094) 15625))⟩⟩,
+    ⟨.barycentric ⟨(1, 3, 7), 9, 4, 8, true⟩, [61, 655, 24, 597, 23, 631, 40], ⟨areaIndex (4, 8, 9), true, ((mkRat (67303) 500000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 4), 6, 3, 7, false⟩, [63, 645, 595, 25, 627, 630], ⟨areaIndex (3, 6, 7), true, ((mkRat (38121) 250000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 5), 6, 3, 9, false⟩, [639, 36, 590, 25, 629, 636], ⟨areaIndex (3, 6, 9), true, ((mkRat (28823) 250000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 7), 6, 8, 9, false⟩, [65, 657, 29, 25, 30, 606, 44], ⟨areaIndex (6, 8, 9), true, ((mkRat (111939) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 8), 6, 0, 2, false⟩, [613, 646, 596, 25, 5, 614], ⟨areaIndex (0, 2, 6), true, ((mkRat (54793) 500000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 8), 6, 1, 5, false⟩, [613, 646, 596, 25, 21, 592, 593], ⟨areaIndex (1, 5, 6), true, ((mkRat (1431) 10000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 8), 6, 4, 8, false⟩, [613, 646, 596, 25, 67, 68], ⟨areaIndex (4, 6, 8), false, ((mkRat (477341) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(3, 8, 4), 9, 1, 2, false⟩, [68, 656, 606, 35, 622, 20, 623], ⟨areaIndex (1, 2, 9), true, ((mkRat (415039) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(3, 8, 4), 9, 5, 6, false⟩, [68, 656, 606, 35, 36, 651, 581], ⟨areaIndex (5, 6, 9), true, ((mkRat (232899) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(4, 6, 8), 9, 0, 4, false⟩, [662, 659, 656, 647, 644, 620], ⟨areaIndex (0, 4, 9), false, ((mkRat (128493) 250000))⟩⟩,
+    ⟨.relation (.fan (0, 1, 2) 5), [21, 638, 2], ⟨areaIndex (0, 1, 2), true, ((mkRat (386519) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 1, 3) 5), [592, 617, 2], ⟨areaIndex (0, 1, 3), true, ((mkRat (160219) 200000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 5) 6), [36, 12, 648], ⟨areaIndex (0, 3, 5), true, ((mkRat (247223) 500000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 8) 6), [646, 12, 621], ⟨areaIndex (0, 3, 8), true, ((mkRat (203961) 250000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 9) 6), [658, 12, 599], ⟨areaIndex (0, 3, 9), true, ((mkRat (105873) 200000))⟩⟩,
+    ⟨.relation (.fan (0, 6, 8) 9), [18, 599, 659], ⟨areaIndex (0, 6, 8), true, ((mkRat (131503) 250000))⟩⟩,
+    ⟨.relation (.fan (1, 2, 8) 9), [30, 663, 605], ⟨areaIndex (1, 2, 8), true, ((mkRat (351581) 500000))⟩⟩,
+    ⟨.relation (.fan (1, 3, 7) 9), [655, 597, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (112907) 200000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 4) 6), [25, 595, 645], ⟨areaIndex (2, 3, 4), true, ((mkRat (515281) 1000000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 7) 6), [25, 29, 657], ⟨areaIndex (2, 3, 7), true, ((mkRat (84621) 250000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 8) 6), [25, 596, 646], ⟨areaIndex (2, 3, 8), true, ((mkRat (219869) 500000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 9) 6), [25, 653, 658], ⟨areaIndex (2, 3, 9), true, ((mkRat (9977) 31250))⟩⟩,
+    ⟨.relation (.fan (3, 4, 7) 9), [35, 655, 604], ⟨areaIndex (3, 4, 7), true, ((mkRat (199399) 500000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 8) 9), [35, 606, 656], ⟨areaIndex (3, 4, 8), true, ((mkRat (208331) 500000))⟩⟩,
+    ⟨.relation (.fan (3, 5, 8) 9), [606, 636, 642], ⟨areaIndex (3, 5, 8), true, ((mkRat (631519) 1000000))⟩⟩,
+    ⟨.relation (.fan (5, 6, 8) 9), [642, 664, 659], ⟨areaIndex (5, 6, 8), true, ((mkRat (472929) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 3, 4, 6, 8⟩), [10, 671, 12, 602, 55], ⟨areaIndex (0, 4, 6), true, ((mkRat (55613) 100000))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 3, 5, 6, 8⟩), [668, 671, 12, 591, 55], ⟨areaIndex (0, 5, 6), true, ((mkRat (155099) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 5, 6, 8⟩), [680, 12, 36, 669, 609], ⟨areaIndex (3, 6, 8), true, ((mkRat (198059) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 2, 4, 6, 7⟩), [675, 645, 25, 678, 63], ⟨areaIndex (3, 6, 7), true, ((mkRat (153001) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 2, 5, 6, 9⟩), [677, 36, 25, 636, 639], ⟨areaIndex (3, 6, 9), true, ((mkRat (115567) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 9⟩), [35, 1, 652, 10, 665], ⟨areaIndex (1, 3, 4), true, ((mkRat (321339) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨6, 2, 3, 5, 8⟩), [25, 681, 596, 36, 650], ⟨areaIndex (2, 5, 6), true, ((mkRat (94571) 500000))⟩⟩,
+    ⟨.relation (.six 0 5 1 3 4 8), [679, 2, 23, 668, 625, 14, 634], ⟨areaIndex (0, 5, 8), true, ((mkRat (294647) 1000000))⟩⟩,
+    ⟨.relation (.six 1 5 0 2 3 4), [5, 22, 674, 2, 10, 21, 611], ⟨areaIndex (1, 3, 5), true, ((mkRat (21823) 100000))⟩⟩,
+    ⟨.relation (.six 1 5 0 3 4 8), [679, 2, 602, 690, 669, 22, 52], ⟨areaIndex (1, 5, 8), true, ((mkRat (4219) 20000))⟩⟩,
+    ⟨.relation (.six 2 6 0 1 3 7), [667, 29, 673, 660, 3, 25, 54], ⟨areaIndex (1, 2, 6), true, ((mkRat (134807) 500000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 4 7), [10, 29, 678, 660, 615, 25, 54], ⟨areaIndex (2, 4, 6), true, ((mkRat (241137) 1000000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 7 8), [38, 660, 16, 25, 669, 29, 54], ⟨areaIndex (2, 6, 8), true, ((mkRat (37579) 250000))⟩⟩,
+    ⟨.relation (.six 2 8 1 3 4 9), [687, 30, 35, 672, 652, 676, 67], ⟨areaIndex (1, 3, 9), true, ((mkRat (276187) 1000000))⟩⟩,
+    ⟨.relation (.six 3 4 0 2 8 9), [614, 35, 30, 10, 18, 674, 68], ⟨areaIndex (0, 2, 9), true, ((mkRat (175159) 500000))⟩⟩,
+    ⟨.relation (.six 3 4 0 6 8 9), [671, 35, 659, 10, 18, 645, 68], ⟨areaIndex (0, 6, 9), true, ((mkRat (321967) 1000000))⟩⟩,
+    ⟨.relation (.six 3 6 0 1 2 5), [666, 36, 21, 12, 2, 25, 649], ⟨areaIndex (0, 2, 5), true, ((mkRat (101899) 500000))⟩⟩,
+    ⟨.relation (.six 3 6 1 2 5 8), [21, 684, 691, 25, 672, 36, 640], ⟨areaIndex (1, 3, 6), true, ((mkRat (36641) 250000))⟩⟩,
+    ⟨.relation (.six 3 9 0 1 4 8), [1, 606, 23, 670, 610, 35, 654], ⟨areaIndex (0, 4, 8), true, ((mkRat (209303) 500000))⟩⟩,
+    ⟨.relation (.six 4 9 0 1 3 8), [667, 656, 669, 652, 610, 35, 62], ⟨areaIndex (0, 4, 9), true, ((mkRat (358763) 1000000))⟩⟩,
+    ⟨.relation (.six 4 9 1 2 3 8), [622, 656, 676, 652, 672, 35, 62], ⟨areaIndex (2, 4, 9), true, ((mkRat (250301) 1000000))⟩⟩,
+    ⟨.relation (.six 7 9 1 3 4 8), [687, 44, 679, 24, 23, 655, 62], ⟨areaIndex (4, 7, 9), true, ((mkRat (108429) 1000000))⟩⟩,
+    ⟨.relation (.six 8 9 0 1 3 4), [667, 656, 687, 18, 1, 606, 52], ⟨areaIndex (1, 8, 9), true, ((mkRat (197083) 1000000))⟩⟩,
+    ⟨.relation (.six 8 9 0 3 4 6), [10, 659, 645, 18, 12, 656, 644], ⟨areaIndex (3, 8, 9), true, ((mkRat (23729) 125000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 2, 3)), [622, 49, 46], ⟨areaIndex (0, 1, 2), false, ((mkRat (84461) 125000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 2, 5)), [21, 698, 2], ⟨areaIndex (0, 1, 2), true, ((mkRat (194899) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [690, 668, 2], ⟨areaIndex (0, 1, 3), true, ((mkRat (201419) 250000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [690, 46, 2], ⟨areaIndex (0, 3, 5), false, ((mkRat (84739) 125000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 5, 8)), [691, 2, 689], ⟨areaIndex (0, 1, 8), true, ((mkRat (598597) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 4)), [674, 49, 52], ⟨areaIndex (0, 2, 4), false, ((mkRat (642511) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 8)), [676, 49, 55], ⟨areaIndex (0, 2, 8), false, ((mkRat (676571) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 8)), [49, 614, 55], ⟨areaIndex (2, 3, 8), false, ((mkRat (580639) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 8, 9)), [30, 696, 18], ⟨areaIndex (0, 2, 8), true, ((mkRat (268159) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 5, 6)), [36, 12, 683], ⟨areaIndex (0, 3, 5), true, ((mkRat (248099) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 6, 8)), [684, 12, 671], ⟨areaIndex (0, 3, 8), true, ((mkRat (817071) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 6, 9)), [686, 12, 697], ⟨areaIndex (0, 3, 9), true, ((mkRat (265267) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 4, 6, 8)), [662, 644, 671], ⟨areaIndex (0, 4, 8), false, ((mkRat (640523) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 4, 7, 9)), [703, 701, 17], ⟨areaIndex (0, 4, 7), true, ((mkRat (8753) 15625))⟩⟩,
+    ⟨.relation (.affine (0, 6, 8, 9)), [18, 697, 659], ⟨areaIndex (0, 6, 8), true, ((mkRat (263453) 500000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 3, 6)), [25, 692, 699], ⟨areaIndex (1, 2, 3), true, ((mkRat (254589) 500000))⟩⟩,
+    ⟨.relation (.affine (1, 2, 8, 9)), [30, 663, 704], ⟨areaIndex (1, 2, 8), true, ((mkRat (352561) 500000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 7, 9)), [655, 695, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (567203) 1000000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 8, 9)), [705, 695, 704], ⟨areaIndex (1, 3, 8), true, ((mkRat (331551) 500000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 4, 6)), [25, 693, 645], ⟨areaIndex (2, 3, 4), true, ((mkRat (516317) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 7)), [25, 29, 685], ⟨areaIndex (2, 3, 7), true, ((mkRat (339001) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 8)), [25, 694, 684], ⟨areaIndex (2, 3, 8), true, ((mkRat (3531) 8000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 9)), [25, 653, 686], ⟨areaIndex (2, 3, 9), true, ((mkRat (319539) 1000000))⟩⟩,
+    ⟨.relation (.affine (3, 4, 7, 9)), [35, 655, 703], ⟨areaIndex (3, 4, 7), true, ((mkRat (79889) 200000))⟩⟩,
+    ⟨.relation (.affine (3, 4, 8, 9)), [35, 705, 656], ⟨areaIndex (3, 4, 8), true, ((mkRat (208719) 500000))⟩⟩,
+    ⟨.relation (.affine (3, 5, 8, 9)), [705, 636, 642], ⟨areaIndex (3, 5, 8), true, ((mkRat (126459) 200000))⟩⟩,
+    ⟨.relation (.anchorQuad false), [687], ⟨areaIndex (1, 2, 3), false, ((mkRat (678661) 1000000))⟩⟩,
+    ⟨.relation (.anchorQuad false), [721], ⟨areaIndex (1, 3, 4), false, ((mkRat (245411) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 4, false⟩, [706, 21, 698, 2, 10, 687, 725], ⟨areaIndex (3, 4, 5), true, ((mkRat (428589) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 9, false⟩, [706, 21, 698, 2, 717, 695, 728], ⟨areaIndex (3, 5, 9), true, ((mkRat (317161) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 4, 9, true⟩, [706, 21, 698, 2, 701, 652, 702], ⟨areaIndex (4, 5, 9), true, ((mkRat (195239) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 0, 2, false⟩, [46, 690, 715, 2, 707, 5], ⟨areaIndex (0, 2, 5), true, ((mkRat (51071) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 2, 3, true⟩, [46, 690, 715, 2, 49, 732], ⟨areaIndex (2, 3, 5), false, ((mkRat (507347) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 2, 8, true⟩, [46, 690, 715, 2, 712, 59, 727], ⟨areaIndex (2, 5, 8), false, ((mkRat (44019) 62500))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 8, 9, true⟩, [47, 22, 14, 2, 18, 704, 656], ⟨areaIndex (5, 8, 9), true, ((mkRat (64307) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 4), 6, 0, 8, false⟩, [52, 645, 682, 12, 55, 700], ⟨areaIndex (0, 6, 8), false, ((mkRat (621277) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 0, 4, false⟩, [709, 36, 683, 12, 52, 14], ⟨areaIndex (0, 4, 6), false, ((mkRat (688497) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 4, false⟩, [709, 36, 683, 12, 10, 734], ⟨areaIndex (3, 4, 6), true, ((mkRat (18303) 100000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 8, false⟩, [709, 36, 683, 12, 716, 731], ⟨areaIndex (3, 6, 8), true, ((mkRat (12427) 62500))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 4, 9, true⟩, [709, 36, 683, 12, 701, 35, 736], ⟨areaIndex (4, 6, 9), true, ((mkRat (35871) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 0, 5, true⟩, [55, 744, 720, 12, 715, 689], ⟨areaIndex (0, 5, 6), true, ((mkRat (39037) 125000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 1, 3, false⟩, [55, 744, 720, 12, 46, 724], ⟨areaIndex (1, 3, 6), false, ((mkRat (10381) 40000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 3, 8, true⟩, [55, 744, 720, 12, 55], ⟨areaIndex (3, 6, 8), false, ((mkRat (152511) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 9, 1, 4, true⟩, [55, 705, 18, 717, 1, 687, 23], ⟨areaIndex (1, 4, 9), true, ((mkRat (154133) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 7, 4), 9, 2, 6, false⟩, [57, 703, 17, 701, 660, 693, 29], ⟨areaIndex (2, 6, 9), true, ((mkRat (111173) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 6, 8), 9, 1, 3, true⟩, [741, 659, 18, 697, 708, 699, 62], ⟨areaIndex (1, 3, 9), false, ((mkRat (74179) 200000))⟩⟩,
+    ⟨.barycentric ⟨(1, 2, 8), 9, 3, 7, false⟩, [59, 30, 704, 663, 723, 726, 38], ⟨areaIndex (3, 7, 9), true, ((mkRat (24921) 125000))⟩⟩,
+    ⟨.barycentric ⟨(1, 3, 7), 9, 4, 8, true⟩, [61, 752, 24, 695, 23, 730, 40], ⟨areaIndex (4, 8, 9), true, ((mkRat (134729) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(1, 3, 8), 9, 5, 6, false⟩, [62, 705, 704, 695, 661, 36, 681], ⟨areaIndex (5, 6, 9), true, ((mkRat (235549) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 4), 6, 3, 7, false⟩, [63, 743, 693, 25, 726, 729], ⟨areaIndex (3, 6, 7), true, ((mkRat (76843) 500000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 5), 6, 3, 9, false⟩, [738, 36, 688, 25, 728, 735], ⟨areaIndex (3, 6, 9), true, ((mkRat (116711) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 7), 6, 8, 9, false⟩, [65, 755, 29, 25, 30, 705, 44], ⟨areaIndex (6, 8, 9), true, ((mkRat (28023) 250000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 8), 6, 0, 2, false⟩, [713, 744, 694, 25, 5, 714], ⟨areaIndex (0, 2, 6), true, ((mkRat (109977) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 8), 6, 4, 8, false⟩, [713, 744, 694, 25, 67, 68], ⟨areaIndex (4, 6, 8), false, ((mkRat (477073) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(3, 8, 4), 9, 1, 2, false⟩, [68, 753, 705, 35, 721, 20, 722], ⟨areaIndex (1, 2, 9), true, ((mkRat (208543) 500000))⟩⟩,
+    ⟨.barycentric ⟨(4, 6, 8), 9, 0, 4, false⟩, [759, 757, 753, 745, 742, 718], ⟨areaIndex (0, 4, 9), false, ((mkRat (512301) 1000000))⟩⟩,
+    ⟨.relation (.fan (0, 1, 2) 5), [21, 737, 2], ⟨areaIndex (0, 1, 2), true, ((mkRat (97571) 250000))⟩⟩,
+    ⟨.relation (.fan (0, 1, 3) 5), [690, 715, 2], ⟨areaIndex (0, 1, 3), true, ((mkRat (201857) 250000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 5) 6), [36, 12, 746], ⟨areaIndex (0, 3, 5), true, ((mkRat (62287) 125000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 8) 6), [744, 12, 720], ⟨areaIndex (0, 3, 8), true, ((mkRat (409369) 500000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 9) 6), [756, 12, 697], ⟨areaIndex (0, 3, 9), true, ((mkRat (265839) 500000))⟩⟩,
+    ⟨.relation (.fan (0, 6, 8) 9), [18, 697, 757], ⟨areaIndex (0, 6, 8), true, ((mkRat (527059) 1000000))⟩⟩,
+    ⟨.relation (.fan (1, 2, 8) 9), [30, 760, 704], ⟨areaIndex (1, 2, 8), true, ((mkRat (707169) 1000000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 4) 6), [25, 693, 743], ⟨areaIndex (2, 3, 4), true, ((mkRat (517167) 1000000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 7) 6), [25, 29, 755], ⟨areaIndex (2, 3, 7), true, ((mkRat (169843) 500000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 8) 6), [25, 694, 744], ⟨areaIndex (2, 3, 8), true, ((mkRat (110537) 250000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 9) 6), [25, 750, 756], ⟨areaIndex (2, 3, 9), true, ((mkRat (80221) 250000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 7) 9), [35, 752, 703], ⟨areaIndex (3, 4, 7), true, ((mkRat (400797) 1000000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 8) 9), [35, 705, 753], ⟨areaIndex (3, 4, 8), true, ((mkRat (417561) 1000000))⟩⟩,
+    ⟨.relation (.fan (3, 5, 8) 9), [705, 735, 740], ⟨areaIndex (3, 5, 8), true, ((mkRat (635607) 1000000))⟩⟩,
+    ⟨.relation (.fan (5, 6, 8) 9), [740, 754, 757], ⟨areaIndex (5, 6, 8), true, ((mkRat (95251) 200000))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 3, 4, 6, 8⟩), [10, 767, 12, 700, 55], ⟨areaIndex (0, 4, 6), true, ((mkRat (34883) 62500))⟩⟩,
+    ⟨.relation (.plucker ⟨0, 3, 5, 6, 8⟩), [764, 767, 12, 689, 55], ⟨areaIndex (0, 5, 6), true, ((mkRat (156787) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 5, 6, 8⟩), [775, 12, 36, 765, 709], ⟨areaIndex (3, 6, 8), true, ((mkRat (39903) 200000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 2, 4, 6, 7⟩), [770, 743, 25, 773, 63], ⟨areaIndex (3, 6, 7), true, ((mkRat (6163) 40000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 2, 5, 6, 9⟩), [772, 36, 25, 735, 738], ⟨areaIndex (3, 6, 9), true, ((mkRat (116957) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨4, 0, 1, 3, 9⟩), [35, 1, 749, 10, 761], ⟨areaIndex (1, 3, 4), true, ((mkRat (161553) 500000))⟩⟩,
+    ⟨.relation (.plucker ⟨6, 2, 3, 5, 8⟩), [25, 776, 694, 36, 748], ⟨areaIndex (2, 5, 6), true, ((mkRat (191039) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨8, 0, 2, 3, 7⟩), [771, 16, 38, 714, 55], ⟨areaIndex (2, 7, 8), true, ((mkRat (187297) 1000000))⟩⟩,
+    ⟨.relation (.six 0 5 1 3 4 8), [774, 2, 23, 764, 724, 14, 733], ⟨areaIndex (0, 5, 8), true, ((mkRat (149589) 500000))⟩⟩,
+    ⟨.relation (.six 0 8 2 3 4 9), [769, 18, 35, 714, 772, 700, 55], ⟨areaIndex (2, 4, 9), true, ((mkRat (15697) 62500))⟩⟩,
+    ⟨.relation (.six 1 5 0 2 3 4), [5, 22, 769, 2, 10, 21, 711], ⟨areaIndex (1, 3, 5), true, ((mkRat (219397) 1000000))⟩⟩,
+    ⟨.relation (.six 1 5 0 3 4 8), [774, 2, 700, 787, 765, 22, 52], ⟨areaIndex (1, 5, 8), true, ((mkRat (42801) 200000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 4 7), [10, 29, 773, 758, 719, 25, 54], ⟨areaIndex (2, 4, 6), true, ((mkRat (121043) 500000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 7 8), [38, 758, 16, 25, 765, 29, 54], ⟨areaIndex (2, 6, 8), true, ((mkRat (75363) 500000))⟩⟩,
+    ⟨.relation (.six 2 8 1 3 4 9), [782, 30, 35, 768, 749, 771, 67], ⟨areaIndex (1, 3, 9), true, ((mkRat (278031) 1000000))⟩⟩,
+    ⟨.relation (.six 2 9 0 1 3 4), [763, 786, 782, 696, 1, 772, 52], ⟨areaIndex (1, 2, 9), true, ((mkRat (419597) 1000000))⟩⟩,
+    ⟨.relation (.six 3 4 0 2 8 9), [714, 35, 30, 10, 18, 769, 68], ⟨areaIndex (0, 2, 9), true, ((mkRat (350771) 1000000))⟩⟩,
+    ⟨.relation (.six 3 4 0 6 8 9), [767, 35, 757, 10, 18, 743, 68], ⟨areaIndex (0, 6, 9), true, ((mkRat (322573) 1000000))⟩⟩,
+    ⟨.relation (.six 3 6 0 1 2 5), [762, 36, 21, 12, 2, 25, 747], ⟨areaIndex (0, 2, 5), true, ((mkRat (206509) 1000000))⟩⟩,
+    ⟨.relation (.six 3 6 1 2 5 8), [21, 779, 788, 25, 768, 36, 739], ⟨areaIndex (1, 3, 6), true, ((mkRat (147981) 1000000))⟩⟩,
+    ⟨.relation (.six 3 9 0 1 4 8), [1, 705, 23, 766, 710, 35, 751], ⟨areaIndex (0, 4, 8), true, ((mkRat (13319) 31250))⟩⟩,
+    ⟨.relation (.six 4 9 0 1 3 8), [763, 753, 765, 749, 710, 35, 62], ⟨areaIndex (0, 4, 9), true, ((mkRat (362033) 1000000))⟩⟩,
+    ⟨.relation (.six 7 9 1 3 4 8), [782, 44, 774, 24, 23, 752, 62], ⟨areaIndex (4, 7, 9), true, ((mkRat (54447) 500000))⟩⟩,
+    ⟨.relation (.six 8 9 0 1 3 4), [763, 753, 782, 18, 1, 705, 52], ⟨areaIndex (1, 8, 9), true, ((mkRat (99231) 500000))⟩⟩,
+    ⟨.relation (.six 8 9 0 3 4 5), [734, 18, 14, 705, 764, 753, 52], ⟨areaIndex (5, 8, 9), true, ((mkRat (6449) 50000))⟩⟩,
+    ⟨.relation (.six 8 9 0 3 4 6), [10, 757, 743, 18, 12, 753, 742], ⟨areaIndex (3, 8, 9), true, ((mkRat (190357) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 2, 3)), [721, 49, 46], ⟨areaIndex (0, 1, 2), false, ((mkRat (335673) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [787, 764, 2], ⟨areaIndex (0, 1, 3), true, ((mkRat (810693) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [787, 46, 2], ⟨areaIndex (0, 3, 5), false, ((mkRat (135349) 200000))⟩⟩,
+    ⟨.relation (.affine (0, 1, 5, 8)), [788, 2, 785], ⟨areaIndex (0, 1, 8), true, ((mkRat (606183) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 4)), [769, 49, 52], ⟨areaIndex (0, 2, 4), false, ((mkRat (41) 64))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 8)), [49, 714, 55], ⟨areaIndex (2, 3, 8), false, ((mkRat (579991) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 8, 9)), [30, 793, 18], ⟨areaIndex (0, 2, 8), true, ((mkRat (536771) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 5, 6)), [36, 12, 778], ⟨areaIndex (0, 3, 5), true, ((mkRat (249787) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 6, 8)), [779, 12, 767], ⟨areaIndex (0, 3, 8), true, ((mkRat (409787) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 6, 9)), [781, 12, 794], ⟨areaIndex (0, 3, 9), true, ((mkRat (53253) 100000))⟩⟩,
+    ⟨.relation (.affine (0, 4, 7, 9)), [799, 798, 17], ⟨areaIndex (0, 4, 7), true, ((mkRat (563927) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 6, 8, 9)), [18, 794, 757], ⟨areaIndex (0, 6, 8), true, ((mkRat (105533) 200000))⟩⟩,
+    ⟨.relation (.affine (1, 3, 7, 9)), [752, 791, 24], ⟨areaIndex (1, 3, 7), true, ((mkRat (570399) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 4, 6)), [25, 789, 743], ⟨areaIndex (2, 3, 4), true, ((mkRat (129529) 250000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 7)), [25, 29, 780], ⟨areaIndex (2, 3, 7), true, ((mkRat (13603) 40000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 9)), [25, 750, 781], ⟨areaIndex (2, 3, 9), true, ((mkRat (32113) 100000))⟩⟩,
+    ⟨.relation (.affine (3, 4, 7, 9)), [35, 752, 799], ⟨areaIndex (3, 4, 7), true, ((mkRat (200631) 500000))⟩⟩,
+    ⟨.relation (.affine (3, 5, 8, 9)), [802, 735, 801], ⟨areaIndex (3, 5, 8), true, ((mkRat (318249) 500000))⟩⟩,
+    ⟨.relation (.anchorQuad false), [782], ⟨areaIndex (1, 2, 3), false, ((mkRat (338447) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 4, false⟩, [803, 21, 795, 2, 10, 782, 816], ⟨areaIndex (3, 4, 5), true, ((mkRat (43081) 100000))⟩⟩,
+    ⟨.barycentric ⟨(0, 2, 1), 5, 3, 9, false⟩, [803, 21, 795, 2, 812, 791, 818], ⟨areaIndex (3, 5, 9), true, ((mkRat (39907) 125000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 1), 5, 2, 3, true⟩, [46, 787, 810, 2, 49, 821], ⟨areaIndex (2, 3, 5), false, ((mkRat (505563) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 4, 1), 5, 8, 9, true⟩, [47, 22, 14, 2, 18, 800, 753], ⟨areaIndex (5, 8, 9), true, ((mkRat (64491) 500000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 4), 6, 0, 8, false⟩, [52, 743, 777, 12, 55, 797], ⟨areaIndex (0, 6, 8), false, ((mkRat (154933) 250000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 4, false⟩, [805, 36, 778, 12, 10, 822], ⟨areaIndex (3, 4, 6), true, ((mkRat (183651) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 5), 6, 3, 8, false⟩, [805, 36, 778, 12, 811, 820], ⟨areaIndex (3, 6, 8), true, ((mkRat (200097) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(0, 3, 8), 6, 0, 5, true⟩, [55, 828, 814, 12, 810, 785], ⟨areaIndex (0, 5, 6), true, ((mkRat (63017) 200000))⟩⟩,
+    ⟨.barycentric ⟨(0, 6, 8), 9, 1, 3, true⟩, [826, 757, 18, 794, 804, 796, 62], ⟨areaIndex (1, 3, 9), false, ((mkRat (368301) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(1, 2, 8), 9, 3, 7, false⟩, [59, 30, 800, 792, 815, 817, 38], ⟨areaIndex (3, 7, 9), true, ((mkRat (25043) 125000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 4), 6, 3, 7, false⟩, [63, 827, 789, 25, 817, 819], ⟨areaIndex (3, 6, 7), true, ((mkRat (7729) 50000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 5), 6, 3, 9, false⟩, [824, 36, 783, 25, 818, 823], ⟨areaIndex (3, 6, 9), true, ((mkRat (117801) 1000000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 7), 6, 8, 9, false⟩, [65, 832, 29, 25, 30, 802, 44], ⟨areaIndex (6, 8, 9), true, ((mkRat (28049) 250000))⟩⟩,
+    ⟨.barycentric ⟨(2, 3, 8), 6, 0, 2, false⟩, [808, 828, 790, 25, 5, 809], ⟨areaIndex (0, 2, 6), true, ((mkRat (55119) 500000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 5) 6), [36, 12, 829], ⟨areaIndex (0, 3, 5), true, ((mkRat (100217) 200000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 8) 6), [828, 12, 814], ⟨areaIndex (0, 3, 8), true, ((mkRat (410381) 500000))⟩⟩,
+    ⟨.relation (.fan (0, 3, 9) 6), [833, 12, 794], ⟨areaIndex (0, 3, 9), true, ((mkRat (266687) 500000))⟩⟩,
+    ⟨.relation (.fan (0, 6, 8) 9), [18, 794, 834], ⟨areaIndex (0, 6, 8), true, ((mkRat (527769) 1000000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 4) 6), [25, 789, 827], ⟨areaIndex (2, 3, 4), true, ((mkRat (518737) 1000000))⟩⟩,
+    ⟨.relation (.fan (2, 3, 7) 6), [25, 29, 832], ⟨areaIndex (2, 3, 7), true, ((mkRat (17029) 50000))⟩⟩,
+    ⟨.relation (.fan (3, 4, 7) 9), [35, 831, 799], ⟨areaIndex (3, 4, 7), true, ((mkRat (201119) 500000))⟩⟩,
+    ⟨.relation (.fan (3, 5, 8) 9), [802, 823, 825], ⟨areaIndex (3, 5, 8), true, ((mkRat (127719) 200000))⟩⟩,
+    ⟨.relation (.plucker ⟨2, 0, 3, 7, 8⟩), [841, 809, 784, 5, 808], ⟨areaIndex (0, 2, 7), true, ((mkRat (345233) 1000000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 0, 5, 6, 8⟩), [843, 12, 36, 837, 805], ⟨areaIndex (3, 6, 8), true, ((mkRat (50137) 250000))⟩⟩,
+    ⟨.relation (.plucker ⟨3, 2, 4, 6, 7⟩), [841, 827, 25, 842, 63], ⟨areaIndex (3, 6, 7), true, ((mkRat (9679) 62500))⟩⟩,
+    ⟨.relation (.six 1 5 0 2 3 4), [5, 22, 840, 2, 10, 21, 807], ⟨areaIndex (1, 3, 5), true, ((mkRat (220271) 1000000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 4 7), [10, 29, 842, 835, 813, 25, 54], ⟨areaIndex (2, 4, 6), true, ((mkRat (121453) 500000))⟩⟩,
+    ⟨.relation (.six 2 6 0 3 7 8), [38, 835, 16, 25, 837, 29, 54], ⟨areaIndex (2, 6, 8), true, ((mkRat (37753) 250000))⟩⟩,
+    ⟨.relation (.six 3 4 0 2 6 7), [835, 842, 29, 10, 844, 827, 63], ⟨areaIndex (0, 6, 7), true, ((mkRat (59483) 200000))⟩⟩,
+    ⟨.relation (.six 3 4 0 2 8 9), [809, 35, 30, 10, 18, 840, 68], ⟨areaIndex (0, 2, 9), true, ((mkRat (175567) 500000))⟩⟩,
+    ⟨.relation (.six 3 9 0 1 4 8), [1, 802, 23, 838, 806, 35, 830], ⟨areaIndex (0, 4, 8), true, ((mkRat (26997) 62500))⟩⟩,
+    ⟨.relation (.affine (0, 1, 3, 5)), [847, 836, 2], ⟨areaIndex (0, 1, 3), true, ((mkRat (203589) 250000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 3, 4)), [840, 49, 52], ⟨areaIndex (0, 2, 4), false, ((mkRat (127811) 200000))⟩⟩,
+    ⟨.relation (.affine (0, 2, 8, 9)), [30, 851, 18], ⟨areaIndex (0, 2, 8), true, ((mkRat (268567) 500000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 6, 7)), [846, 12, 850], ⟨areaIndex (0, 3, 7), true, ((mkRat (545279) 1000000))⟩⟩,
+    ⟨.relation (.affine (0, 3, 6, 8)), [845, 12, 839], ⟨areaIndex (0, 3, 8), true, ((mkRat (821317) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 4, 6)), [25, 848, 827], ⟨areaIndex (2, 3, 4), true, ((mkRat (519557) 1000000))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 7)), [25, 29, 846], ⟨areaIndex (2, 3, 7), true, ((mkRat (5326) 15625))⟩⟩,
+    ⟨.relation (.affine (2, 3, 6, 8)), [25, 849, 845], ⟨areaIndex (2, 3, 8), true, ((mkRat (5557) 12500))⟩⟩]⟩,
+   ⟨[⟨.endpoint 5 (0, 2, 3) true, [((mkRat (-93) 1000), []), (1, [1, 2])]⟩,
+    ⟨.endpoint 844 (0, 2, 7) true, [((mkRat (-345233) 1000000), []), (1, [1, 9])]⟩,
+    ⟨.endpoint 855 (0, 2, 8) true, [((mkRat (-268567) 500000), []), (1, [1, 11])]⟩,
+    ⟨.endpoint 854 (0, 2, 4) true, [((mkRat (127811) 200000), []), (-1, [1])]⟩,
+    ⟨.endpoint 856 (0, 3, 7) true, [((mkRat (-545279) 1000000), []), (-1, [2, 8]), (1, [9])]⟩,
+    ⟨.endpoint 857 (0, 3, 8) true, [((mkRat (-821317) 1000000), []), (-1, [2, 10]), (1, [11])]⟩,
+    ⟨.endpoint 853 (0, 1, 3) false, [((mkRat (-203589) 250000), []), (1, [0])]⟩,
+    ⟨.endpoint 852 (0, 4, 8) false, [((mkRat (-26997) 62500), []), (-1, [3, 11]), (1, [10])]⟩,
+    ⟨.endpoint 1 (0, 1, 4) false, [((mkRat (-279) 1000), []), (1, [0, 3])]⟩,
+    ⟨.endpoint 859 (2, 3, 7) true, [((mkRat (-5326) 15625), []), (1, [1, 2]), (-1, [1, 9]), (-1, [2, 8]), (1, [9])]⟩,
+    ⟨.endpoint 860 (2, 3, 8) true, [((mkRat (-5557) 12500), []), (1, [1, 2]), (-1, [1, 11]), (-1, [2, 10]), (1, [11])]⟩,
+    ⟨.endpoint 858 (2, 3, 4) true, [((mkRat (480443) 1000000), []), (-1, [1]), (1, [1, 2]), (-1, [2, 3])]⟩],
+    [⟨0, 1, true, ((mkRat (189427) 500000))⟩,
+    ⟨0, 2, true, ((mkRat (119287) 1000000))⟩,
+    ⟨1, 1, true, ((mkRat (409867) 1000000))⟩,
+    ⟨2, 1, true, ((mkRat (268567) 500000))⟩,
+    ⟨3, 1, false, ((mkRat (127811) 200000))⟩,
+    ⟨4, 9, true, ((mkRat (160609) 250000))⟩,
+    ⟨5, 11, true, ((mkRat (896409) 1000000))⟩,
+    ⟨6, 0, true, ((mkRat (203589) 250000))⟩,
+    ⟨7, 10, true, ((mkRat (136887) 200000))⟩,
+    ⟨8, 3, true, ((mkRat (141031) 500000))⟩,
+    ⟨9, 1, false, ((mkRat (559161) 1000000))⟩,
+    ⟨9, 2, false, ((mkRat (44177) 250000))⟩,
+    ⟨9, 8, false, ((mkRat (947987) 1000000))⟩,
+    ⟨9, 9, true, ((mkRat (100987) 125000))⟩,
+    ⟨10, 1, false, ((mkRat (537969) 1000000))⟩,
+    ⟨10, 2, false, ((mkRat (124277) 1000000))⟩,
+    ⟨10, 10, false, ((mkRat (172649) 250000))⟩,
+    ⟨10, 11, true, ((mkRat (249603) 250000))⟩],
+    [((mkRat (203589) 250000), (mkRat (494571) 500000)), ((mkRat (268567) 500000), (mkRat (537969) 1000000)), ((mkRat (119287) 1000000), (mkRat (124277) 1000000)), ((mkRat (141031) 500000), (mkRat (12019) 31250)), ((mkRat (4701) 50000), (mkRat (24471) 125000)), ((mkRat (97221) 200000), (mkRat (750569) 1000000)), ((mkRat (211843) 500000), (mkRat (862021) 1000000)), ((mkRat (71733) 500000), (mkRat (492569) 1000000)), ((mkRat (407241) 500000), (mkRat (947987) 1000000)), ((mkRat (100987) 125000), (mkRat (842303) 1000000)), ((mkRat (136887) 200000), (mkRat (172649) 250000)), ((mkRat (249603) 250000), 1), ((mkRat (553721) 1000000), (mkRat (424191) 500000)), ((mkRat (108617) 250000), (mkRat (99487) 125000))]⟩⟩
+
+def bittt_node_rmpppppppmmmpEnd : CoordinateLeaf := ⟨bittt_node_rmpppppppmmmpStage0, 11⟩
+
+def bittt_node_rmpppppppmmmpStage0Input : Box := [((mkRat (362591) 500000), (mkRat (494571) 500000)), ((mkRat (94569) 250000), (mkRat (77963) 100000)), ((mkRat (23851) 200000), (mkRat (245477) 1000000)), ((mkRat (281661) 1000000), (mkRat (12019) 31250)), ((mkRat (4701) 50000), (mkRat (24471) 125000)), ((mkRat (97221) 200000), (mkRat (750569) 1000000)), ((mkRat (211843) 500000), (mkRat (862021) 1000000)), ((mkRat (71733) 500000), (mkRat (492569) 1000000)), ((mkRat (407241) 500000), 1), ((mkRat (507651) 1000000), (mkRat (842303) 1000000)), ((mkRat (629511) 1000000), (mkRat (435699) 500000)), ((mkRat (38627) 50000), 1), ((mkRat (553721) 1000000), (mkRat (424191) 500000)), ((mkRat (108617) 250000), (mkRat (99487) 125000))]
+
+def bittt_node_rmpppppppmmmpStage0Facts0 : List SFact := (Bracket.fact (2, 6, 7) true :: (Bracket.fact (2, 4, 6) false :: (Bracket.fact (1, 7, 9) false :: (Bracket.fact (0, 8, 9) false :: (Bracket.fact (0, 7, 9) true :: (Bracket.fact (0, 6, 9) true :: (Bracket.fact (0, 6, 7) true :: (Bracket.fact (0, 4, 5) true :: (Bracket.fact (0, 3, 6) true :: (Bracket.fact (0, 3, 5) true :: (Bracket.fact (3, 5, 6) true :: (Bracket.fact (0, 5, 6) false :: (initial .bittt)))))))))))))
+
+def bittt_node_rmpppppppmmmpStage0SignData1 : List SignStep := (bittt_node_rmpppppppmmmpStage0.signs.drop 0).take 8
+def bittt_node_rmpppppppmmmpStage0Facts1 : List SFact := bittt_node_rmpppppppmmmpStage0SignData1.reverse.flatMap SignStep.facts ++ bittt_node_rmpppppppmmmpStage0Facts0
+theorem bittt_node_rmpppppppmmmpStage0Signs1_checked :
+    replaySigns .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts0 bittt_node_rmpppppppmmmpStage0SignData1 = some bittt_node_rmpppppppmmmpStage0Facts1 := by
+  decide +kernel
+
+def bittt_node_rmpppppppmmmpStage0SignData2 : List SignStep := (bittt_node_rmpppppppmmmpStage0.signs.drop 8).take 8
+def bittt_node_rmpppppppmmmpStage0Facts2 : List SFact := bittt_node_rmpppppppmmmpStage0SignData2.reverse.flatMap SignStep.facts ++ bittt_node_rmpppppppmmmpStage0Facts1
+theorem bittt_node_rmpppppppmmmpStage0Signs2_checked :
+    replaySigns .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts1 bittt_node_rmpppppppmmmpStage0SignData2 = some bittt_node_rmpppppppmmmpStage0Facts2 := by
+  decide +kernel
+
+def bittt_node_rmpppppppmmmpStage0SignData3 : List SignStep := (bittt_node_rmpppppppmmmpStage0.signs.drop 16).take 8
+def bittt_node_rmpppppppmmmpStage0Facts3 : List SFact := bittt_node_rmpppppppmmmpStage0SignData3.reverse.flatMap SignStep.facts ++ bittt_node_rmpppppppmmmpStage0Facts2
+theorem bittt_node_rmpppppppmmmpStage0Signs3_checked :
+    replaySigns .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts2 bittt_node_rmpppppppmmmpStage0SignData3 = some bittt_node_rmpppppppmmmpStage0Facts3 := by
+  decide +kernel
+
+def bittt_node_rmpppppppmmmpStage0SignData4 : List SignStep := (bittt_node_rmpppppppmmmpStage0.signs.drop 24).take 8
+def bittt_node_rmpppppppmmmpStage0Facts4 : List SFact := bittt_node_rmpppppppmmmpStage0SignData4.reverse.flatMap SignStep.facts ++ bittt_node_rmpppppppmmmpStage0Facts3
+theorem bittt_node_rmpppppppmmmpStage0Signs4_checked :
+    replaySigns .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts3 bittt_node_rmpppppppmmmpStage0SignData4 = some bittt_node_rmpppppppmmmpStage0Facts4 := by
+  decide +kernel
+
+def bittt_node_rmpppppppmmmpStage0SignData5 : List SignStep := (bittt_node_rmpppppppmmmpStage0.signs.drop 32).take 8
+def bittt_node_rmpppppppmmmpStage0Facts5 : List SFact := bittt_node_rmpppppppmmmpStage0SignData5.reverse.flatMap SignStep.facts ++ bittt_node_rmpppppppmmmpStage0Facts4
+theorem bittt_node_rmpppppppmmmpStage0Signs5_checked :
+    replaySigns .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts4 bittt_node_rmpppppppmmmpStage0SignData5 = some bittt_node_rmpppppppmmmpStage0Facts5 := by
+  decide +kernel
+
+def bittt_node_rmpppppppmmmpStage0SignData6 : List SignStep := (bittt_node_rmpppppppmmmpStage0.signs.drop 40).take 5
+def bittt_node_rmpppppppmmmpStage0Facts6 : List SFact := bittt_node_rmpppppppmmmpStage0SignData6.reverse.flatMap SignStep.facts ++ bittt_node_rmpppppppmmmpStage0Facts5
+theorem bittt_node_rmpppppppmmmpStage0Signs6_checked :
+    replaySigns .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts5 bittt_node_rmpppppppmmmpStage0SignData6 = some bittt_node_rmpppppppmmmpStage0Facts6 := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Signs_checked :
+    replaySigns .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts0 bittt_node_rmpppppppmmmpStage0.signs = some bittt_node_rmpppppppmmmpStage0Facts6 := by
+  let chunks := bittt_node_rmpppppppmmmpStage0SignData1 ++ (bittt_node_rmpppppppmmmpStage0SignData2 ++ (bittt_node_rmpppppppmmmpStage0SignData3 ++ (bittt_node_rmpppppppmmmpStage0SignData4 ++ (bittt_node_rmpppppppmmmpStage0SignData5 ++ (bittt_node_rmpppppppmmmpStage0SignData6)))))
+  have hSteps : chunks = bittt_node_rmpppppppmmmpStage0.signs := by rfl
+  exact Eq.subst (motive := fun steps => replaySigns .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts0 steps = some bittt_node_rmpppppppmmmpStage0Facts6)
+    hSteps (replaySigns_compose bittt_node_rmpppppppmmmpStage0Signs1_checked (replaySigns_compose bittt_node_rmpppppppmmmpStage0Signs2_checked (replaySigns_compose bittt_node_rmpppppppmmmpStage0Signs3_checked (replaySigns_compose bittt_node_rmpppppppmmmpStage0Signs4_checked (replaySigns_compose bittt_node_rmpppppppmmmpStage0Signs5_checked (bittt_node_rmpppppppmmmpStage0Signs6_checked))))))
+
+theorem bittt_node_rmpppppppmmmpStage0Seeds0_checked :
+    (listSlice bittt_node_rmpppppppmmmpStage0.area.seeds (0,8)).all (fun (kind,v) => seedCheck .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 v kind) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Seeds1_checked :
+    (listSlice bittt_node_rmpppppppmmmpStage0.area.seeds (8,8)).all (fun (kind,v) => seedCheck .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 v kind) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Seeds2_checked :
+    (listSlice bittt_node_rmpppppppmmmpStage0.area.seeds (16,8)).all (fun (kind,v) => seedCheck .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 v kind) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Seeds3_checked :
+    (listSlice bittt_node_rmpppppppmmmpStage0.area.seeds (24,8)).all (fun (kind,v) => seedCheck .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 v kind) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Seeds4_checked :
+    (listSlice bittt_node_rmpppppppmmmpStage0.area.seeds (32,8)).all (fun (kind,v) => seedCheck .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 v kind) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Seeds5_checked :
+    (listSlice bittt_node_rmpppppppmmmpStage0.area.seeds (40,8)).all (fun (kind,v) => seedCheck .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 v kind) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Seeds6_checked :
+    (listSlice bittt_node_rmpppppppmmmpStage0.area.seeds (48,8)).all (fun (kind,v) => seedCheck .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 v kind) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Seeds7_checked :
+    (listSlice bittt_node_rmpppppppmmmpStage0.area.seeds (56,8)).all (fun (kind,v) => seedCheck .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 v kind) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Seeds8_checked :
+    (listSlice bittt_node_rmpppppppmmmpStage0.area.seeds (64,5)).all (fun (kind,v) => seedCheck .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 v kind) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Seeds_checked : bittt_node_rmpppppppmmmpStage0.area.seeds.all (fun (kind,v) => seedCheck .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 v kind) = true := by
+  apply list_all_of_slices [(0, 8), (8, 8), (16, 8), (24, 8), (32, 8), (40, 8), (48, 8), (56, 8), (64, 5)]
+  · rfl
+  · simp only [List.all_cons, List.all_nil, Bool.true_and, bittt_node_rmpppppppmmmpStage0Seeds0_checked, bittt_node_rmpppppppmmmpStage0Seeds1_checked, bittt_node_rmpppppppmmmpStage0Seeds2_checked, bittt_node_rmpppppppmmmpStage0Seeds3_checked, bittt_node_rmpppppppmmmpStage0Seeds4_checked, bittt_node_rmpppppppmmmpStage0Seeds5_checked, bittt_node_rmpppppppmmmpStage0Seeds6_checked, bittt_node_rmpppppppmmmpStage0Seeds7_checked, bittt_node_rmpppppppmmmpStage0Seeds8_checked]
+
+def bittt_node_rmpppppppmmmpStage0Records : Array Endpoint := #[⟨13, true, ((mkRat (362591) 500000))⟩,
+    ⟨14, true, ((mkRat (279) 1000))⟩,
+    ⟨15, true, ((mkRat (93) 1000))⟩,
+    ⟨17, true, ((mkRat (347) 500))⟩,
+    ⟨18, true, ((mkRat (228255023001) 500000000000))⟩,
+    ⟨23, true, ((mkRat (93) 1000))⟩,
+    ⟨24, true, ((mkRat (94569) 250000))⟩,
+    ⟨25, true, ((mkRat (9194092749) 50000000000))⟩,
+    ⟨26, true, ((mkRat (93) 1000))⟩,
+    ⟨29, true, ((mkRat (10271801073) 62500000000))⟩,
+    ⟨34, true, ((mkRat (28299611937) 31250000000))⟩,
+    ⟨35, true, ((mkRat (54756057333) 125000000000))⟩,
+    ⟨36, true, ((mkRat (93) 1000))⟩,
+    ⟨38, true, ((mkRat (347) 500))⟩,
+    ⟨45, true, ((mkRat (93) 1000))⟩,
+    ⟨47, true, ((mkRat (15328922743) 31250000000))⟩,
+    ⟨78, true, ((mkRat (279) 1000))⟩,
+    ⟨79, true, ((mkRat (93) 1000))⟩,
+    ⟨89, true, ((mkRat (93) 1000))⟩,
+    ⟨123, true, ((mkRat (279) 1000))⟩,
+    ⟨124, true, ((mkRat (28271004567) 100000000000))⟩,
+    ⟨125, true, ((mkRat (93) 1000))⟩,
+    ⟨145, true, ((mkRat (93) 1000))⟩,
+    ⟨148, true, ((mkRat (93) 1000))⟩,
+    ⟨179, true, ((mkRat (93) 1000))⟩,
+    ⟨236, true, ((mkRat (93) 1000))⟩,
+    ⟨237, true, ((mkRat (279) 1000))⟩,
+    ⟨238, true, ((mkRat (279) 1000))⟩,
+    ⟨239, true, ((mkRat (279) 1000))⟩,
+    ⟨267, true, ((mkRat (93) 1000))⟩,
+    ⟨289, true, ((mkRat (93) 1000))⟩,
+    ⟨345, true, ((mkRat (60996064787) 250000000000))⟩,
+    ⟨346, true, ((mkRat (93) 1000))⟩,
+    ⟨347, true, ((mkRat (279) 1000))⟩,
+    ⟨348, true, ((mkRat (279) 1000))⟩,
+    ⟨349, true, ((mkRat (93) 1000))⟩,
+    ⟨356, true, ((mkRat (93) 1000))⟩,
+    ⟨369, true, ((mkRat (93) 1000))⟩,
+    ⟨378, true, ((mkRat (93) 1000))⟩,
+    ⟨467, true, ((mkRat (279) 1000))⟩,
+    ⟨478, true, ((mkRat (93) 1000))⟩,
+    ⟨479, true, ((mkRat (93) 1000))⟩,
+    ⟨489, true, ((mkRat (93) 1000))⟩,
+    ⟨689, true, ((mkRat (93) 1000))⟩,
+    ⟨789, true, ((mkRat (93) 1000))⟩,
+    ⟨12, false, ((mkRat (38558238873) 50000000000))⟩,
+    ⟨13, false, ((mkRat (494571) 500000))⟩,
+    ⟨14, false, ((mkRat (5944248849) 15625000000))⟩,
+    ⟨15, false, ((mkRat (12102646941) 62500000000))⟩,
+    ⟨23, false, ((mkRat (19138123351) 100000000000))⟩,
+    ⟨24, false, ((mkRat (77963) 100000))⟩,
+    ⟨28, false, ((mkRat (77963) 100000))⟩,
+    ⟨34, false, ((mkRat (193282103489) 200000000000))⟩,
+    ⟨35, false, ((mkRat (7393566449) 10000000000))⟩,
+    ⟨37, false, ((mkRat (74517194909) 100000000000))⟩,
+    ⟨38, false, ((mkRat (184985533139) 200000000000))⟩,
+    ⟨39, false, ((mkRat (145972400429) 200000000000))⟩,
+    ⟨47, false, ((mkRat (857014511689) 1000000000000))⟩,
+    ⟨48, false, ((mkRat (32690180553) 50000000000))⟩,
+    ⟨128, false, ((mkRat (54400098941) 62500000000))⟩,
+    ⟨134, false, ((mkRat (15870699113) 31250000000))⟩,
+    ⟨137, false, ((mkRat (90381) 125000))⟩,
+    ⟨138, false, ((mkRat (401410787973) 500000000000))⟩,
+    ⟨234, false, ((mkRat (129088152071) 200000000000))⟩,
+    ⟨235, false, ((mkRat (134106267767) 250000000000))⟩,
+    ⟨237, false, ((mkRat (235830121921) 500000000000))⟩,
+    ⟨238, false, ((mkRat (23670518803) 40000000000))⟩,
+    ⟨248, false, ((mkRat (589737) 1000000))⟩,
+    ⟨348, false, ((mkRat (103881582813) 200000000000))⟩,
+    ⟨12, true, ((mkRat (369881) 1000000))⟩,
+    ⟨28, true, ((mkRat (87587) 250000))⟩,
+    ⟨46, false, ((mkRat (780411) 1000000))⟩,
+    ⟨49, false, ((mkRat (134203) 200000))⟩,
+    ⟨389, false, ((mkRat (10419) 31250))⟩,
+    ⟨57, true, ((mkRat (289567) 1000000))⟩,
+    ⟨135, true, ((mkRat (121101) 1000000))⟩,
+    ⟨136, true, ((mkRat (106449) 1000000))⟩,
+    ⟨234, true, ((mkRat (373881) 1000000))⟩,
+    ⟨37, true, ((mkRat (107913) 250000))⟩,
+    ⟨39, true, ((mkRat (404851) 1000000))⟩,
+    ⟨346, true, ((mkRat (72299) 500000))⟩,
+    ⟨367, true, ((mkRat (6419) 62500))⟩,
+    ⟨134, true, ((mkRat (247873) 1000000))⟩,
+    ⟨48, true, ((mkRat (319103) 1000000))⟩,
+    ⟨147, true, ((mkRat (5473) 50000))⟩,
+    ⟨247, true, ((mkRat (298979) 1000000))⟩,
+    ⟨389, true, ((mkRat (58033) 500000))⟩,
+    ⟨29, true, ((mkRat (190751) 1000000))⟩,
+    ⟨245, true, ((mkRat (13693) 62500))⟩,
+    ⟨246, true, ((mkRat (92577) 500000))⟩,
+    ⟨249, true, ((mkRat (6763) 40000))⟩,
+    ⟨135, true, ((mkRat (81859) 500000))⟩,
+    ⟨157, true, ((mkRat (75743) 500000))⟩,
+    ⟨137, true, ((mkRat (143869) 500000))⟩,
+    ⟨56, true, ((mkRat (211733) 1000000))⟩,
+    ⟨126, true, ((mkRat (213029) 1000000))⟩,
+    ⟨246, true, ((mkRat (209059) 1000000))⟩,
+    ⟨268, true, ((mkRat (1663) 12500))⟩,
+    ⟨129, true, ((mkRat (256343) 1000000))⟩,
+    ⟨68, true, ((mkRat (305351) 1000000))⟩,
+    ⟨29, true, ((mkRat (145909) 500000))⟩,
+    ⟨69, true, ((mkRat (60677) 250000))⟩,
+    ⟨379, true, ((mkRat (119581) 1000000))⟩,
+    ⟨139, true, ((mkRat (172053) 1000000))⟩,
+    ⟨189, true, ((mkRat (127147) 1000000))⟩,
+    ⟨389, true, ((mkRat (136231) 1000000))⟩,
+    ⟨35, false, ((mkRat (91553) 125000))⟩,
+    ⟨28, true, ((mkRat (238909) 500000))⟩,
+    ⟨49, true, ((mkRat (10749) 40000))⟩,
+    ⟨123, true, ((mkRat (206239) 500000))⟩,
+    ⟨128, true, ((mkRat (47649) 100000))⟩,
+    ⟨138, true, ((mkRat (435431) 1000000))⟩,
+    ⟨234, true, ((mkRat (446657) 1000000))⟩,
+    ⟨237, true, ((mkRat (4511) 15625))⟩,
+    ⟨347, true, ((mkRat (305581) 1000000))⟩,
+    ⟨348, true, ((mkRat (322231) 1000000))⟩,
+    ⟨345, true, ((mkRat (351163) 1000000))⟩,
+    ⟨256, true, ((mkRat (150713) 1000000))⟩,
+    ⟨358, true, ((mkRat (220393) 500000))⟩,
+    ⟨39, false, ((mkRat (69317) 100000))⟩,
+    ⟨149, true, ((mkRat (137817) 1000000))⟩,
+    ⟨379, true, ((mkRat (156741) 1000000))⟩,
+    ⟨16, false, ((mkRat (95317) 125000))⟩,
+    ⟨46, false, ((mkRat (709181) 1000000))⟩,
+    ⟨136, true, ((mkRat (28217) 250000))⟩,
+    ⟨346, true, ((mkRat (19947) 125000))⟩,
+    ⟨368, true, ((mkRat (14409) 100000))⟩,
+    ⟨269, true, ((mkRat (52797) 500000))⟩,
+    ⟨489, true, ((mkRat (30621) 250000))⟩,
+    ⟨367, true, ((mkRat (7213) 62500))⟩,
+    ⟨56, true, ((mkRat (50967) 200000))⟩,
+    ⟨156, true, ((mkRat (4739) 40000))⟩,
+    ⟨689, true, ((mkRat (25381) 250000))⟩,
+    ⟨26, true, ((mkRat (12) 125))⟩,
+    ⟨379, true, ((mkRat (167169) 1000000))⟩,
+    ⟨129, true, ((mkRat (348007) 1000000))⟩,
+    ⟨35, true, ((mkRat (88167) 200000))⟩,
+    ⟨68, true, ((mkRat (27327) 62500))⟩,
+    ⟨123, true, ((mkRat (418897) 1000000))⟩,
+    ⟨128, true, ((mkRat (284077) 500000))⟩,
+    ⟨137, true, ((mkRat (216111) 500000))⟩,
+    ⟨234, true, ((mkRat (92327) 200000))⟩,
+    ⟨235, true, ((mkRat (336713) 1000000))⟩,
+    ⟨237, true, ((mkRat (9419) 31250))⟩,
+    ⟨238, true, ((mkRat (37013) 100000))⟩,
+    ⟨239, true, ((mkRat (145797) 500000))⟩,
+    ⟨347, true, ((mkRat (353169) 1000000))⟩,
+    ⟨348, true, ((mkRat (70343) 200000))⟩,
+    ⟨367, true, ((mkRat (62703) 500000))⟩,
+    ⟨134, true, ((mkRat (278903) 1000000))⟩,
+    ⟨48, true, ((mkRat (7181) 20000))⟩,
+    ⟨249, true, ((mkRat (41531) 200000))⟩,
+    ⟨135, true, ((mkRat (87093) 500000))⟩,
+    ⟨245, true, ((mkRat (115983) 500000))⟩,
+    ⟨126, true, ((mkRat (232801) 1000000))⟩,
+    ⟨246, true, ((mkRat (109869) 500000))⟩,
+    ⟨268, true, ((mkRat (66707) 500000))⟩,
+    ⟨139, true, ((mkRat (8803) 40000))⟩,
+    ⟨29, true, ((mkRat (165177) 500000))⟩,
+    ⟨69, true, ((mkRat (56773) 200000))⟩,
+    ⟨189, true, ((mkRat (158079) 1000000))⟩,
+    ⟨389, true, ((mkRat (166629) 1000000))⟩,
+    ⟨12, false, ((mkRat (761627) 1000000))⟩,
+    ⟨35, false, ((mkRat (180489) 250000))⟩,
+    ⟨24, false, ((mkRat (696157) 1000000))⟩,
+    ⟨28, false, ((mkRat (746179) 1000000))⟩,
+    ⟨28, true, ((mkRat (258177) 500000))⟩,
+    ⟨47, true, ((mkRat (32099) 62500))⟩,
+    ⟨49, true, ((mkRat (305417) 1000000))⟩,
+    ⟨39, true, ((mkRat (93973) 200000))⟩,
+    ⟨38, true, ((mkRat (364747) 500000))⟩,
+    ⟨39, false, ((mkRat (665299) 1000000))⟩,
+    ⟨68, true, ((mkRat (478389) 1000000))⟩,
+    ⟨123, true, ((mkRat (438669) 1000000))⟩,
+    ⟨128, true, ((mkRat (299543) 500000))⟩,
+    ⟨137, true, ((mkRat (120061) 250000))⟩,
+    ⟨138, true, ((mkRat (544783) 1000000))⟩,
+    ⟨234, true, ((mkRat (236157) 500000))⟩,
+    ⟨237, true, ((mkRat (155703) 500000))⟩,
+    ⟨248, true, ((mkRat (423139) 1000000))⟩,
+    ⟨348, true, ((mkRat (382113) 1000000))⟩,
+    ⟨345, true, ((mkRat (189521) 500000))⟩,
+    ⟨359, true, ((mkRat (259309) 1000000))⟩,
+    ⟨57, true, ((mkRat (73801) 250000))⟩,
+    ⟨256, true, ((mkRat (159691) 1000000))⟩,
+    ⟨258, true, ((mkRat (244469) 500000))⟩,
+    ⟨358, true, ((mkRat (506799) 1000000))⟩,
+    ⟨589, true, ((mkRat (29029) 250000))⟩,
+    ⟨258, false, ((mkRat (29147) 40000))⟩,
+    ⟨46, false, ((mkRat (705451) 1000000))⟩,
+    ⟨346, true, ((mkRat (165481) 1000000))⟩,
+    ⟨368, true, ((mkRat (31851) 200000))⟩,
+    ⟨26, true, ((mkRat (100019) 1000000))⟩,
+    ⟨149, true, ((mkRat (363) 2500))⟩,
+    ⟨269, true, ((mkRat (53757) 500000))⟩,
+    ⟨379, true, ((mkRat (87021) 500000))⟩,
+    ⟨489, true, ((mkRat (65093) 500000))⟩,
+    ⟨367, true, ((mkRat (65363) 500000))⟩,
+    ⟨369, true, ((mkRat (9551) 100000))⟩,
+    ⟨56, true, ((mkRat (16031) 62500))⟩,
+    ⟨689, true, ((mkRat (107517) 1000000))⟩,
+    ⟨26, true, ((mkRat (20423) 200000))⟩,
+    ⟨379, true, ((mkRat (182241) 1000000))⟩,
+    ⟨129, true, ((mkRat (378447) 1000000))⟩,
+    ⟨259, true, ((mkRat (30423) 100000))⟩,
+    ⟨35, true, ((mkRat (6914) 15625))⟩,
+    ⟨38, true, ((mkRat (182661) 250000))⟩,
+    ⟨68, true, ((mkRat (242191) 500000))⟩,
+    ⟨128, true, ((mkRat (314763) 500000))⟩,
+    ⟨137, true, ((mkRat (123829) 250000))⟩,
+    ⟨234, true, ((mkRat (478219) 1000000))⟩,
+    ⟨235, true, ((mkRat (345691) 1000000))⟩,
+    ⟨237, true, ((mkRat (158363) 500000))⟩,
+    ⟨238, true, ((mkRat (385669) 1000000))⟩,
+    ⟨239, true, ((mkRat (37003) 125000))⟩,
+    ⟨258, true, ((mkRat (256673) 500000))⟩,
+    ⟨347, true, ((mkRat (368241) 1000000))⟩,
+    ⟨348, true, ((mkRat (77963) 200000))⟩,
+    ⟨358, true, ((mkRat (271027) 500000))⟩,
+    ⟨12, false, ((mkRat (731737) 1000000))⟩,
+    ⟨368, true, ((mkRat (20493) 125000))⟩,
+    ⟨367, true, ((mkRat (67131) 500000))⟩,
+    ⟨369, true, ((mkRat (48139) 500000))⟩,
+    ⟨134, true, ((mkRat (147581) 500000))⟩,
+    ⟨48, true, ((mkRat (18999) 50000))⟩,
+    ⟨58, true, ((mkRat (126087) 500000))⟩,
+    ⟨249, true, ((mkRat (44323) 200000))⟩,
+    ⟨135, true, ((mkRat (197287) 1000000))⟩,
+    ⟨158, true, ((mkRat (37079) 200000))⟩,
+    ⟨245, true, ((mkRat (237521) 1000000))⟩,
+    ⟨126, true, ((mkRat (122497) 500000))⟩,
+    ⟨246, true, ((mkRat (227579) 1000000))⟩,
+    ⟨268, true, ((mkRat (138751) 1000000))⟩,
+    ⟨56, true, ((mkRat (265577) 1000000))⟩,
+    ⟨139, true, ((mkRat (240777) 1000000))⟩,
+    ⟨29, true, ((mkRat (340223) 1000000))⟩,
+    ⟨69, true, ((mkRat (303813) 1000000))⟩,
+    ⟨136, true, ((mkRat (124931) 1000000))⟩,
+    ⟨479, true, ((mkRat (100459) 1000000))⟩,
+    ⟨189, true, ((mkRat (174199) 1000000))⟩,
+    ⟨389, true, ((mkRat (176997) 1000000))⟩,
+    ⟨35, false, ((mkRat (139771) 200000))⟩,
+    ⟨24, false, ((mkRat (679573) 1000000))⟩,
+    ⟨28, false, ((mkRat (9133) 12500))⟩,
+    ⟨28, true, ((mkRat (526223) 1000000))⟩,
+    ⟨47, true, ((mkRat (33041) 62500))⟩,
+    ⟨49, true, ((mkRat (41661) 125000))⟩,
+    ⟨35, true, ((mkRat (451577) 1000000))⟩,
+    ⟨39, true, ((mkRat (493091) 1000000))⟩,
+    ⟨38, true, ((mkRat (47693) 62500))⟩,
+    ⟨39, false, ((mkRat (654931) 1000000))⟩,
+    ⟨68, true, ((mkRat (50433) 100000))⟩,
+    ⟨123, true, ((mkRat (18517) 40000))⟩,
+    ⟨128, true, ((mkRat (322823) 500000))⟩,
+    ⟨137, true, ((mkRat (258009) 500000))⟩,
+    ⟨138, true, ((mkRat (591973) 1000000))⟩,
+    ⟨234, true, ((mkRat (24303) 50000))⟩,
+    ⟨237, true, ((mkRat (160131) 500000))⟩,
+    ⟨238, true, ((mkRat (79139) 200000))⟩,
+    ⟨239, true, ((mkRat (37099) 125000))⟩,
+    ⟨248, true, ((mkRat (444801) 1000000))⟩,
+    ⟨347, true, ((mkRat (3757) 10000))⟩,
+    ⟨348, true, ((mkRat (400183) 1000000))⟩,
+    ⟨358, true, ((mkRat (276211) 500000))⟩,
+    ⟨345, true, ((mkRat (198503) 500000))⟩,
+    ⟨359, true, ((mkRat (69991) 250000))⟩,
+    ⟨459, true, ((mkRat (2794) 15625))⟩,
+    ⟨258, false, ((mkRat (723487) 1000000))⟩,
+    ⟨258, true, ((mkRat (513803) 1000000))⟩,
+    ⟨589, true, ((mkRat (6097) 50000))⟩,
+    ⟨46, false, ((mkRat (27873) 40000))⟩,
+    ⟨346, true, ((mkRat (86671) 500000))⟩,
+    ⟨368, true, ((mkRat (175061) 1000000))⟩,
+    ⟨369, true, ((mkRat (51437) 500000))⟩,
+    ⟨469, true, ((mkRat (34099) 250000))⟩,
+    ⟨26, true, ((mkRat (5181) 50000))⟩,
+    ⟨56, true, ((mkRat (8487) 31250))⟩,
+    ⟨149, true, ((mkRat (3723) 25000))⟩,
+    ⟨269, true, ((mkRat (6803) 62500))⟩,
+    ⟨379, true, ((mkRat (183681) 1000000))⟩,
+    ⟨489, true, ((mkRat (13251) 100000))⟩,
+    ⟨367, true, ((mkRat (8759) 62500))⟩,
+    ⟨468, false, ((mkRat (239983) 500000))⟩,
+    ⟨689, true, ((mkRat (54781) 500000))⟩,
+    ⟨26, true, ((mkRat (20901) 200000))⟩,
+    ⟨379, true, ((mkRat (37729) 200000))⟩,
+    ⟨129, true, ((mkRat (393669) 1000000))⟩,
+    ⟨259, true, ((mkRat (62917) 200000))⟩,
+    ⟨49, false, ((mkRat (105107) 200000))⟩,
+    ⟨13, true, ((mkRat (92733) 125000))⟩,
+    ⟨35, true, ((mkRat (28599) 62500))⟩,
+    ⟨38, true, ((mkRat (772391) 1000000))⟩,
+    ⟨39, true, ((mkRat (499687) 1000000))⟩,
+    ⟨68, true, ((mkRat (4051) 8000))⟩,
+    ⟨128, true, ((mkRat (165217) 250000))⟩,
+    ⟨137, true, ((mkRat (261211) 500000))⟩,
+    ⟨234, true, ((mkRat (493921) 1000000))⟩,
+    ⟨237, true, ((mkRat (5096) 15625))⟩,
+    ⟨238, true, ((mkRat (101703) 250000))⟩,
+    ⟨239, true, ((mkRat (152361) 500000))⟩,
+    ⟨258, true, ((mkRat (21181) 40000))⟩,
+    ⟨347, true, ((mkRat (47763) 125000))⟩,
+    ⟨348, true, ((mkRat (402507) 1000000))⟩,
+    ⟨358, true, ((mkRat (578901) 1000000))⟩,
+    ⟨468, true, ((mkRat (94617) 250000))⟩,
+    ⟨12, false, ((mkRat (356811) 500000))⟩,
+    ⟨368, true, ((mkRat (89911) 500000))⟩,
+    ⟨369, true, ((mkRat (103751) 1000000))⟩,
+    ⟨367, true, ((mkRat (71323) 500000))⟩,
+    ⟨48, true, ((mkRat (386953) 1000000))⟩,
+    ⟨134, true, ((mkRat (305987) 1000000))⟩,
+    ⟨58, true, ((mkRat (132951) 500000))⟩,
+    ⟨249, true, ((mkRat (230057) 1000000))⟩,
+    ⟨135, true, ((mkRat (817) 4000))⟩,
+    ⟨158, true, ((mkRat (38969) 200000))⟩,
+    ⟨126, true, ((mkRat (126233) 500000))⟩,
+    ⟨246, true, ((mkRat (46517) 200000))⟩,
+    ⟨268, true, ((mkRat (144259) 1000000))⟩,
+    ⟨56, true, ((mkRat (277467) 1000000))⟩,
+    ⟨139, true, ((mkRat (127599) 500000))⟩,
+    ⟨29, true, ((mkRat (172401) 500000))⟩,
+    ⟨69, true, ((mkRat (78181) 250000))⟩,
+    ⟨136, true, ((mkRat (133111) 1000000))⟩,
+    ⟨169, true, ((mkRat (29209) 125000))⟩,
+    ⟨479, true, ((mkRat (4157) 40000))⟩,
+    ⟨189, true, ((mkRat (36453) 200000))⟩,
+    ⟨389, true, ((mkRat (36641) 200000))⟩,
+    ⟨35, false, ((mkRat (172973) 250000))⟩,
+    ⟨24, false, ((mkRat (663871) 1000000))⟩,
+    ⟨28, false, ((mkRat (709497) 1000000))⟩,
+    ⟨238, false, ((mkRat (295043) 500000))⟩,
+    ⟨28, true, ((mkRat (265401) 500000))⟩,
+    ⟨47, true, ((mkRat (542519) 1000000))⟩,
+    ⟨49, true, ((mkRat (42957) 125000))⟩,
+    ⟨35, true, ((mkRat (463467) 1000000))⟩,
+    ⟨39, true, ((mkRat (20379) 40000))⟩,
+    ⟨38, true, ((mkRat (9821) 12500))⟩,
+    ⟨39, false, ((mkRat (648723) 1000000))⟩,
+    ⟨68, true, ((mkRat (257643) 500000))⟩,
+    ⟨123, true, ((mkRat (478577) 1000000))⟩,
+    ⟨128, true, ((mkRat (334467) 500000))⟩,
+    ⟨137, true, ((mkRat (536843) 1000000))⟩,
+    ⟨138, true, ((mkRat (155167) 250000))⟩,
+    ⟨168, true, ((mkRat (525499) 1000000))⟩,
+    ⟨234, true, ((mkRat (498927) 1000000))⟩,
+    ⟨237, true, ((mkRat (164323) 500000))⟩,
+    ⟨238, true, ((mkRat (417081) 1000000))⟩,
+    ⟨239, true, ((mkRat (305599) 1000000))⟩,
+    ⟨347, true, ((mkRat (38557) 100000))⟩,
+    ⟨348, true, ((mkRat (81743) 200000))⟩,
+    ⟨358, true, ((mkRat (585109) 1000000))⟩,
+    ⟨345, true, ((mkRat (409271) 1000000))⟩,
+    ⟨359, true, ((mkRat (294903) 1000000))⟩,
+    ⟨459, true, ((mkRat (23109) 125000))⟩,
+    ⟨258, false, ((mkRat (358063) 500000))⟩,
+    ⟨458, true, ((mkRat (91691) 500000))⟩,
+    ⟨568, true, ((mkRat (447857) 1000000))⟩,
+    ⟨589, true, ((mkRat (389) 3125))⟩,
+    ⟨46, false, ((mkRat (21691) 31250))⟩,
+    ⟨346, true, ((mkRat (35347) 200000))⟩,
+    ⟨368, true, ((mkRat (184253) 1000000))⟩,
+    ⟨369, true, ((mkRat (108119) 1000000))⟩,
+    ⟨469, true, ((mkRat (869) 6250))⟩,
+    ⟨26, true, ((mkRat (52591) 500000))⟩,
+    ⟨56, true, ((mkRat (284937) 1000000))⟩,
+    ⟨136, false, ((mkRat (138109) 500000))⟩,
+    ⟨456, true, ((mkRat (55657) 200000))⟩,
+    ⟨149, true, ((mkRat (151257) 1000000))⟩,
+    ⟨269, true, ((mkRat (13703) 125000))⟩,
+    ⟨379, true, ((mkRat (23721) 125000))⟩,
+    ⟨489, true, ((mkRat (133607) 1000000))⟩,
+    ⟨367, true, ((mkRat (29109) 200000))⟩,
+    ⟨468, false, ((mkRat (479421) 1000000))⟩,
+    ⟨689, true, ((mkRat (55393) 500000))⟩,
+    ⟨26, true, ((mkRat (13299) 125000))⟩,
+    ⟨379, true, ((mkRat (192523) 1000000))⟩,
+    ⟨129, true, ((mkRat (201123) 500000))⟩,
+    ⟨569, true, ((mkRat (22189) 100000))⟩,
+    ⟨49, false, ((mkRat (20881) 40000))⟩,
+    ⟨13, true, ((mkRat (760717) 1000000))⟩,
+    ⟨35, true, ((mkRat (470937) 1000000))⟩,
+    ⟨38, true, ((mkRat (792539) 1000000))⟩,
+    ⟨39, true, ((mkRat (513843) 1000000))⟩,
+    ⟨68, true, ((mkRat (51651) 100000))⟩,
+    ⟨128, true, ((mkRat (677511) 1000000))⟩,
+    ⟨137, true, ((mkRat (540721) 1000000))⟩,
+    ⟨234, true, ((mkRat (6279) 12500))⟩,
+    ⟨237, true, ((mkRat (66309) 200000))⟩,
+    ⟨238, true, ((mkRat (52689) 125000))⟩,
+    ⟨347, true, ((mkRat (48681) 125000))⟩,
+    ⟨348, true, ((mkRat (102453) 250000))⟩,
+    ⟨358, true, ((mkRat (150647) 250000))⟩,
+    ⟨568, true, ((mkRat (114289) 250000))⟩,
+    ⟨12, false, ((mkRat (87059) 125000))⟩,
+    ⟨46, true, ((mkRat (544617) 1000000))⟩,
+    ⟨56, true, ((mkRat (144861) 500000))⟩,
+    ⟨368, true, ((mkRat (46881) 250000))⟩,
+    ⟨369, true, ((mkRat (54353) 500000))⟩,
+    ⟨367, true, ((mkRat (73449) 500000))⟩,
+    ⟨48, true, ((mkRat (195483) 500000))⟩,
+    ⟨134, true, ((mkRat (156049) 500000))⟩,
+    ⟨58, true, ((mkRat (13747) 50000))⟩,
+    ⟨135, true, ((mkRat (105129) 500000))⟩,
+    ⟨158, true, ((mkRat (40153) 200000))⟩,
+    ⟨126, true, ((mkRat (51751) 200000))⟩,
+    ⟨246, true, ((mkRat (59083) 250000))⟩,
+    ⟨268, true, ((mkRat (147009) 1000000))⟩,
+    ⟨139, true, ((mkRat (264169) 1000000))⟩,
+    ⟨29, true, ((mkRat (2777) 8000))⟩,
+    ⟨69, true, ((mkRat (1983) 6250))⟩,
+    ⟨25, true, ((mkRat (187159) 1000000))⟩,
+    ⟨136, true, ((mkRat (13841) 100000))⟩,
+    ⟨249, true, ((mkRat (47509) 200000))⟩,
+    ⟨479, true, ((mkRat (105929) 1000000))⟩,
+    ⟨189, true, ((mkRat (94047) 500000))⟩,
+    ⟨389, true, ((mkRat (4653) 25000))⟩,
+    ⟨12, true, ((mkRat (373159) 1000000))⟩,
+    ⟨13, true, ((mkRat (154839) 200000))⟩,
+    ⟨35, false, ((mkRat (171471) 250000))⟩,
+    ⟨18, true, ((mkRat (113741) 200000))⟩,
+    ⟨24, false, ((mkRat (40967) 62500))⟩,
+    ⟨28, false, ((mkRat (694797) 1000000))⟩,
+    ⟨238, false, ((mkRat (585507) 1000000))⟩,
+    ⟨28, true, ((mkRat (853) 1600))⟩,
+    ⟨47, true, ((mkRat (549863) 1000000))⟩,
+    ⟨49, true, ((mkRat (43733) 125000))⟩,
+    ⟨35, true, ((mkRat (237861) 500000))⟩,
+    ⟨39, true, ((mkRat (259493) 500000))⟩,
+    ⟨38, true, ((mkRat (399053) 500000))⟩,
+    ⟨39, false, ((mkRat (40363) 62500))⟩,
+    ⟨68, true, ((mkRat (260533) 500000))⟩,
+    ⟨123, true, ((mkRat (98033) 200000))⟩,
+    ⟨128, true, ((mkRat (34167) 50000))⟩,
+    ⟨137, true, ((mkRat (137423) 250000))⟩,
+    ⟨138, true, ((mkRat (638383) 1000000))⟩,
+    ⟨234, true, ((mkRat (506067) 1000000))⟩,
+    ⟨237, true, ((mkRat (166449) 500000))⟩,
+    ⟨238, true, ((mkRat (427533) 1000000))⟩,
+    ⟨239, true, ((mkRat (31133) 100000))⟩,
+    ⟨347, true, ((mkRat (97863) 250000))⟩,
+    ⟨348, true, ((mkRat (412727) 1000000))⟩,
+    ⟨358, true, ((mkRat (605503) 1000000))⟩,
+    ⟨345, true, ((mkRat (417247) 1000000))⟩,
+    ⟨359, true, ((mkRat (76123) 250000))⟩,
+    ⟨459, true, ((mkRat (189299) 1000000))⟩,
+    ⟨25, true, ((mkRat (47053) 250000))⟩,
+    ⟨258, false, ((mkRat (355521) 500000))⟩,
+    ⟨458, true, ((mkRat (93199) 500000))⟩,
+    ⟨589, true, ((mkRat (126173) 1000000))⟩,
+    ⟨68, false, ((mkRat (157287) 250000))⟩,
+    ⟨46, false, ((mkRat (691727) 1000000))⟩,
+    ⟨346, true, ((mkRat (35873) 200000))⟩,
+    ⟨368, true, ((mkRat (190317) 1000000))⟩,
+    ⟨369, true, ((mkRat (13957) 125000))⟩,
+    ⟨469, true, ((mkRat (28177) 200000))⟩,
+    ⟨56, true, ((mkRat (147823) 500000))⟩,
+    ⟨136, false, ((mkRat (8383) 31250))⟩,
+    ⟨456, true, ((mkRat (142529) 500000))⟩,
+    ⟨149, true, ((mkRat (76229) 500000))⟩,
+    ⟨269, true, ((mkRat (110209) 1000000))⟩,
+    ⟨139, false, ((mkRat (77199) 200000))⟩,
+    ⟨379, true, ((mkRat (96819) 500000))⟩,
+    ⟨489, true, ((mkRat (134123) 1000000))⟩,
+    ⟨367, true, ((mkRat (74457) 500000))⟩,
+    ⟨689, true, ((mkRat (111361) 1000000))⟩,
+    ⟨26, true, ((mkRat (10803) 100000))⟩,
+    ⟨468, false, ((mkRat (478407) 1000000))⟩,
+    ⟨379, true, ((mkRat (3041) 15625))⟩,
+    ⟨129, true, ((mkRat (102003) 250000))⟩,
+    ⟨569, true, ((mkRat (113511) 500000))⟩,
+    ⟨49, false, ((mkRat (519543) 1000000))⟩,
+    ⟨12, true, ((mkRat (93553) 250000))⟩,
+    ⟨13, true, ((mkRat (38949) 50000))⟩,
+    ⟨35, true, ((mkRat (240823) 500000))⟩,
+    ⟨38, true, ((mkRat (804383) 1000000))⟩,
+    ⟨39, true, ((mkRat (32621) 62500))⟩,
+    ⟨68, true, ((mkRat (521641) 1000000))⟩,
+    ⟨128, true, ((mkRat (344553) 500000))⟩,
+    ⟨137, true, ((mkRat (551793) 1000000))⟩,
+    ⟨234, true, ((mkRat (508697) 1000000))⟩,
+    ⟨237, true, ((mkRat (167457) 500000))⟩,
+    ⟨238, true, ((mkRat (215163) 500000))⟩,
+    ⟨347, true, ((mkRat (393553) 1000000))⟩,
+    ⟨348, true, ((mkRat (413243) 1000000))⟩,
+    ⟨358, true, ((mkRat (123357) 200000))⟩,
+    ⟨568, true, ((mkRat (116139) 250000))⟩,
+    ⟨12, false, ((mkRat (343649) 500000))⟩,
+    ⟨46, true, ((mkRat (137511) 250000))⟩,
+    ⟨56, true, ((mkRat (299283) 1000000))⟩,
+    ⟨368, true, ((mkRat (96349) 500000))⟩,
+    ⟨369, true, ((mkRat (14007) 125000))⟩,
+    ⟨367, true, ((mkRat (149777) 1000000))⟩,
+    ⟨48, true, ((mkRat (392851) 1000000))⟩,
+    ⟨134, true, ((mkRat (315683) 1000000))⟩,
+    ⟨58, true, ((mkRat (280773) 1000000))⟩,
+    ⟨135, true, ((mkRat (213857) 1000000))⟩,
+    ⟨158, true, ((mkRat (204109) 1000000))⟩,
+    ⟨126, true, ((mkRat (65957) 250000))⟩,
+    ⟨246, true, ((mkRat (238699) 1000000))⟩,
+    ⟨268, true, ((mkRat (37173) 250000))⟩,
+    ⟨139, true, ((mkRat (269699) 1000000))⟩,
+    ⟨29, true, ((mkRat (348683) 1000000))⟩,
+    ⟨69, true, ((mkRat (319673) 1000000))⟩,
+    ⟨25, true, ((mkRat (24277) 125000))⟩,
+    ⟨136, true, ((mkRat (14203) 100000))⟩,
+    ⟨48, true, ((mkRat (397303) 1000000))⟩,
+    ⟨249, true, ((mkRat (60859) 250000))⟩,
+    ⟨479, true, ((mkRat (21397) 200000))⟩,
+    ⟨189, true, ((mkRat (192221) 1000000))⟩,
+    ⟨389, true, ((mkRat (187937) 1000000))⟩,
+    ⟨12, true, ((mkRat (47527) 125000))⟩,
+    ⟨13, true, ((mkRat (788503) 1000000))⟩,
+    ⟨35, false, ((mkRat (136457) 200000))⟩,
+    ⟨18, true, ((mkRat (288941) 500000))⟩,
+    ⟨24, false, ((mkRat (129819) 200000))⟩,
+    ⟨28, false, ((mkRat (685983) 1000000))⟩,
+    ⟨238, false, ((mkRat (36449) 62500))⟩,
+    ⟨28, true, ((mkRat (534683) 1000000))⟩,
+    ⟨47, true, ((mkRat (34623) 62500))⟩,
+    ⟨49, true, ((mkRat (352779) 1000000))⟩,
+    ⟨35, true, ((mkRat (485283) 1000000))⟩,
+    ⟨38, true, ((mkRat (807339) 1000000))⟩,
+    ⟨39, true, ((mkRat (524729) 1000000))⟩,
+    ⟨39, false, ((mkRat (643991) 1000000))⟩,
+    ⟨48, false, ((mkRat (648493) 1000000))⟩,
+    ⟨68, true, ((mkRat (262017) 500000))⟩,
+    ⟨123, true, ((mkRat (249429) 500000))⟩,
+    ⟨128, true, ((mkRat (693233) 1000000))⟩,
+    ⟨137, true, ((mkRat (557323) 1000000))⟩,
+    ⟨138, true, ((mkRat (649857) 1000000))⟩,
+    ⟨234, true, ((mkRat (63883) 125000))⟩,
+    ⟨237, true, ((mkRat (335777) 1000000))⟩,
+    ⟨238, true, ((mkRat (43439) 100000))⟩,
+    ⟨239, true, ((mkRat (63053) 200000))⟩,
+    ⟨347, true, ((mkRat (394609) 1000000))⟩,
+    ⟨348, true, ((mkRat (20753) 50000))⟩,
+    ⟨358, true, ((mkRat (309301) 500000))⟩,
+    ⟨134, false, ((mkRat (250571) 500000))⟩,
+    ⟨345, true, ((mkRat (421941) 1000000))⟩,
+    ⟨359, true, ((mkRat (310373) 1000000))⟩,
+    ⟨459, true, ((mkRat (95937) 500000))⟩,
+    ⟨25, true, ((mkRat (195281) 1000000))⟩,
+    ⟨258, false, ((mkRat (176963) 250000))⟩,
+    ⟨458, true, ((mkRat (11817) 62500))⟩,
+    ⟨589, true, ((mkRat (31827) 250000))⟩,
+    ⟨68, false, ((mkRat (626021) 1000000))⟩,
+    ⟨46, false, ((mkRat (345139) 500000))⟩,
+    ⟨346, true, ((mkRat (180951) 1000000))⟩,
+    ⟨368, true, ((mkRat (38873) 200000))⟩,
+    ⟨369, true, ((mkRat (113829) 1000000))⟩,
+    ⟨469, true, ((mkRat (70943) 500000))⟩,
+    ⟨56, true, ((mkRat (37897) 125000))⟩,
+    ⟨136, false, ((mkRat (32991) 125000))⟩,
+    ⟨368, false, ((mkRat (153947) 500000))⟩,
+    ⟨456, true, ((mkRat (289027) 1000000))⟩,
+    ⟨149, true, ((mkRat (153183) 1000000))⟩,
+    ⟨269, true, ((mkRat (55343) 500000))⟩,
+    ⟨139, false, ((mkRat (189691) 500000))⟩,
+    ⟨379, true, ((mkRat (98113) 500000))⟩,
+    ⟨489, true, ((mkRat (16803) 125000))⟩,
+    ⟨367, true, ((mkRat (75497) 500000))⟩,
+    ⟨689, true, ((mkRat (111719) 1000000))⟩,
+    ⟨26, true, ((mkRat (108977) 1000000))⟩,
+    ⟨468, false, ((mkRat (477761) 1000000))⟩,
+    ⟨129, true, ((mkRat (412153) 1000000))⟩,
+    ⟨569, true, ((mkRat (46091) 200000))⟩,
+    ⟨49, false, ((mkRat (103291) 200000))⟩,
+    ⟨12, true, ((mkRat (381281) 1000000))⟩,
+    ⟨13, true, ((mkRat (39607) 50000))⟩,
+    ⟨35, true, ((mkRat (61147) 125000))⟩,
+    ⟨38, true, ((mkRat (811399) 1000000))⟩,
+    ⟨39, true, ((mkRat (263251) 500000))⟩,
+    ⟨68, true, ((mkRat (65549) 125000))⟩,
+    ⟨128, true, ((mkRat (348687) 500000))⟩,
+    ⟨137, true, ((mkRat (22357) 40000))⟩,
+    ⟨234, true, ((mkRat (10253) 20000))⟩,
+    ⟨237, true, ((mkRat (168497) 500000))⟩,
+    ⟨238, true, ((mkRat (436057) 1000000))⟩,
+    ⟨347, true, ((mkRat (396211) 1000000))⟩,
+    ⟨348, true, ((mkRat (415361) 1000000))⟩,
+    ⟨358, true, ((mkRat (312809) 500000))⟩,
+    ⟨568, true, ((mkRat (234741) 500000))⟩,
+    ⟨12, false, ((mkRat (170083) 250000))⟩,
+    ⟨46, true, ((mkRat (4427) 8000))⟩,
+    ⟨56, true, ((mkRat (305571) 1000000))⟩,
+    ⟨368, true, ((mkRat (1567) 8000))⟩,
+    ⟨369, true, ((mkRat (114071) 1000000))⟩,
+    ⟨367, true, ((mkRat (75783) 500000))⟩,
+    ⟨48, true, ((mkRat (199649) 500000))⟩,
+    ⟨134, true, ((mkRat (159421) 500000))⟩,
+    ⟨256, true, ((mkRat (1167) 6250))⟩,
+    ⟨58, true, ((mkRat (144229) 500000))⟩,
+    ⟨135, true, ((mkRat (54131) 250000))⟩,
+    ⟨158, true, ((mkRat (51879) 250000))⟩,
+    ⟨126, true, ((mkRat (133607) 500000))⟩,
+    ⟨246, true, ((mkRat (240101) 1000000))⟩,
+    ⟨268, true, ((mkRat (74843) 500000))⟩,
+    ⟨139, true, ((mkRat (273519) 1000000))⟩,
+    ⟨29, true, ((mkRat (34967) 100000))⟩,
+    ⟨69, true, ((mkRat (321073) 1000000))⟩,
+    ⟨25, true, ((mkRat (49973) 250000))⟩,
+    ⟨136, true, ((mkRat (72311) 500000))⟩,
+    ⟨48, true, ((mkRat (408933) 1000000))⟩,
+    ⟨249, true, ((mkRat (49503) 200000))⟩,
+    ⟨479, true, ((mkRat (53891) 500000))⟩,
+    ⟨189, true, ((mkRat (195123) 1000000))⟩,
+    ⟨389, true, ((mkRat (2954) 15625))⟩,
+    ⟨12, true, ((mkRat (96473) 250000))⟩,
+    ⟨13, true, ((mkRat (7987) 10000))⟩,
+    ⟨35, false, ((mkRat (339809) 500000))⟩,
+    ⟨18, true, ((mkRat (294487) 500000))⟩,
+    ⟨24, false, ((mkRat (322571) 500000))⟩,
+    ⟨28, false, ((mkRat (170063) 250000))⟩,
+    ⟨238, false, ((mkRat (290813) 500000))⟩,
+    ⟨28, true, ((mkRat (53567) 100000))⟩,
+    ⟨47, true, ((mkRat (278313) 500000))⟩,
+    ⟨49, true, ((mkRat (88649) 250000))⟩,
+    ⟨35, true, ((mkRat (491571) 1000000))⟩,
+    ⟨38, true, ((mkRat (813267) 1000000))⟩,
+    ⟨39, true, ((mkRat (33009) 62500))⟩,
+    ⟨48, false, ((mkRat (643647) 1000000))⟩,
+    ⟨68, true, ((mkRat (16431) 31250))⟩,
+    ⟨123, true, ((mkRat (126209) 250000))⟩,
+    ⟨128, true, ((mkRat (175069) 250000))⟩,
+    ⟨137, true, ((mkRat (112549) 200000))⟩,
+    ⟨138, true, ((mkRat (328849) 500000))⟩,
+    ⟨234, true, ((mkRat (128513) 250000))⟩,
+    ⟨237, true, ((mkRat (168783) 500000))⟩,
+    ⟨238, true, ((mkRat (438561) 1000000))⟩,
+    ⟨239, true, ((mkRat (317757) 1000000))⟩,
+    ⟨347, true, ((mkRat (24813) 62500))⟩,
+    ⟨348, true, ((mkRat (2603) 6250))⟩,
+    ⟨358, true, ((mkRat (626737) 1000000))⟩,
+    ⟨123, false, ((mkRat (340579) 500000))⟩,
+    ⟨134, false, ((mkRat (123791) 250000))⟩,
+    ⟨345, true, ((mkRat (425733) 1000000))⟩,
+    ⟨359, true, ((mkRat (78593) 250000))⟩,
+    ⟨459, true, ((mkRat (19361) 100000))⟩,
+    ⟨25, true, ((mkRat (200519) 1000000))⟩,
+    ⟨235, false, ((mkRat (509903) 1000000))⟩,
+    ⟨258, false, ((mkRat (176427) 250000))⟩,
+    ⟨458, true, ((mkRat (192571) 1000000))⟩,
+    ⟨589, true, ((mkRat (128091) 1000000))⟩,
+    ⟨68, false, ((mkRat (77923) 125000))⟩,
+    ⟨46, false, ((mkRat (344597) 500000))⟩,
+    ⟨346, true, ((mkRat (9109) 50000))⟩,
+    ⟨368, true, ((mkRat (49263) 250000))⟩,
+    ⟨469, true, ((mkRat (35641) 250000))⟩,
+    ⟨56, true, ((mkRat (154223) 500000))⟩,
+    ⟨136, false, ((mkRat (13063) 50000))⟩,
+    ⟨368, false, ((mkRat (38267) 125000))⟩,
+    ⟨456, true, ((mkRat (292159) 1000000))⟩,
+    ⟨149, true, ((mkRat (76863) 500000))⟩,
+    ⟨269, true, ((mkRat (27743) 250000))⟩,
+    ⟨139, false, ((mkRat (187231) 500000))⟩,
+    ⟨379, true, ((mkRat (3094) 15625))⟩,
+    ⟨489, true, ((mkRat (67303) 500000))⟩,
+    ⟨367, true, ((mkRat (38121) 250000))⟩,
+    ⟨369, true, ((mkRat (28823) 250000))⟩,
+    ⟨689, true, ((mkRat (111939) 1000000))⟩,
+    ⟨26, true, ((mkRat (54793) 500000))⟩,
+    ⟨156, true, ((mkRat (1431) 10000))⟩,
+    ⟨468, false, ((mkRat (477341) 1000000))⟩,
+    ⟨129, true, ((mkRat (415039) 1000000))⟩,
+    ⟨569, true, ((mkRat (232899) 1000000))⟩,
+    ⟨49, false, ((mkRat (128493) 250000))⟩,
+    ⟨12, true, ((mkRat (386519) 1000000))⟩,
+    ⟨13, true, ((mkRat (160219) 200000))⟩,
+    ⟨35, true, ((mkRat (247223) 500000))⟩,
+    ⟨38, true, ((mkRat (203961) 250000))⟩,
+    ⟨39, true, ((mkRat (105873) 200000))⟩,
+    ⟨68, true, ((mkRat (131503) 250000))⟩,
+    ⟨128, true, ((mkRat (351581) 500000))⟩,
+    ⟨137, true, ((mkRat (112907) 200000))⟩,
+    ⟨234, true, ((mkRat (515281) 1000000))⟩,
+    ⟨237, true, ((mkRat (84621) 250000))⟩,
+    ⟨238, true, ((mkRat (219869) 500000))⟩,
+    ⟨239, true, ((mkRat (9977) 31250))⟩,
+    ⟨347, true, ((mkRat (199399) 500000))⟩,
+    ⟨348, true, ((mkRat (208331) 500000))⟩,
+    ⟨358, true, ((mkRat (631519) 1000000))⟩,
+    ⟨568, true, ((mkRat (472929) 1000000))⟩,
+    ⟨46, true, ((mkRat (55613) 100000))⟩,
+    ⟨56, true, ((mkRat (155099) 500000))⟩,
+    ⟨368, true, ((mkRat (198059) 1000000))⟩,
+    ⟨367, true, ((mkRat (153001) 1000000))⟩,
+    ⟨369, true, ((mkRat (115567) 1000000))⟩,
+    ⟨134, true, ((mkRat (321339) 1000000))⟩,
+    ⟨256, true, ((mkRat (94571) 500000))⟩,
+    ⟨58, true, ((mkRat (294647) 1000000))⟩,
+    ⟨135, true, ((mkRat (21823) 100000))⟩,
+    ⟨158, true, ((mkRat (4219) 20000))⟩,
+    ⟨126, true, ((mkRat (134807) 500000))⟩,
+    ⟨246, true, ((mkRat (241137) 1000000))⟩,
+    ⟨268, true, ((mkRat (37579) 250000))⟩,
+    ⟨139, true, ((mkRat (276187) 1000000))⟩,
+    ⟨29, true, ((mkRat (175159) 500000))⟩,
+    ⟨69, true, ((mkRat (321967) 1000000))⟩,
+    ⟨25, true, ((mkRat (101899) 500000))⟩,
+    ⟨136, true, ((mkRat (36641) 250000))⟩,
+    ⟨48, true, ((mkRat (209303) 500000))⟩,
+    ⟨49, true, ((mkRat (358763) 1000000))⟩,
+    ⟨249, true, ((mkRat (250301) 1000000))⟩,
+    ⟨479, true, ((mkRat (108429) 1000000))⟩,
+    ⟨189, true, ((mkRat (197083) 1000000))⟩,
+    ⟨389, true, ((mkRat (23729) 125000))⟩,
+    ⟨12, false, ((mkRat (84461) 125000))⟩,
+    ⟨12, true, ((mkRat (194899) 500000))⟩,
+    ⟨13, true, ((mkRat (201419) 250000))⟩,
+    ⟨35, false, ((mkRat (84739) 125000))⟩,
+    ⟨18, true, ((mkRat (598597) 1000000))⟩,
+    ⟨24, false, ((mkRat (642511) 1000000))⟩,
+    ⟨28, false, ((mkRat (676571) 1000000))⟩,
+    ⟨238, false, ((mkRat (580639) 1000000))⟩,
+    ⟨28, true, ((mkRat (268159) 500000))⟩,
+    ⟨35, true, ((mkRat (248099) 500000))⟩,
+    ⟨38, true, ((mkRat (817071) 1000000))⟩,
+    ⟨39, true, ((mkRat (265267) 500000))⟩,
+    ⟨48, false, ((mkRat (640523) 1000000))⟩,
+    ⟨47, true, ((mkRat (8753) 15625))⟩,
+    ⟨68, true, ((mkRat (263453) 500000))⟩,
+    ⟨123, true, ((mkRat (254589) 500000))⟩,
+    ⟨128, true, ((mkRat (352561) 500000))⟩,
+    ⟨137, true, ((mkRat (567203) 1000000))⟩,
+    ⟨138, true, ((mkRat (331551) 500000))⟩,
+    ⟨234, true, ((mkRat (516317) 1000000))⟩,
+    ⟨237, true, ((mkRat (339001) 1000000))⟩,
+    ⟨238, true, ((mkRat (3531) 8000))⟩,
+    ⟨239, true, ((mkRat (319539) 1000000))⟩,
+    ⟨347, true, ((mkRat (79889) 200000))⟩,
+    ⟨348, true, ((mkRat (208719) 500000))⟩,
+    ⟨358, true, ((mkRat (126459) 200000))⟩,
+    ⟨123, false, ((mkRat (678661) 1000000))⟩,
+    ⟨134, false, ((mkRat (245411) 500000))⟩,
+    ⟨345, true, ((mkRat (428589) 1000000))⟩,
+    ⟨359, true, ((mkRat (317161) 1000000))⟩,
+    ⟨459, true, ((mkRat (195239) 1000000))⟩,
+    ⟨25, true, ((mkRat (51071) 250000))⟩,
+    ⟨235, false, ((mkRat (507347) 1000000))⟩,
+    ⟨258, false, ((mkRat (44019) 62500))⟩,
+    ⟨589, true, ((mkRat (64307) 500000))⟩,
+    ⟨68, false, ((mkRat (621277) 1000000))⟩,
+    ⟨46, false, ((mkRat (688497) 1000000))⟩,
+    ⟨346, true, ((mkRat (18303) 100000))⟩,
+    ⟨368, true, ((mkRat (12427) 62500))⟩,
+    ⟨469, true, ((mkRat (35871) 250000))⟩,
+    ⟨56, true, ((mkRat (39037) 125000))⟩,
+    ⟨136, false, ((mkRat (10381) 40000))⟩,
+    ⟨368, false, ((mkRat (152511) 500000))⟩,
+    ⟨149, true, ((mkRat (154133) 1000000))⟩,
+    ⟨269, true, ((mkRat (111173) 1000000))⟩,
+    ⟨139, false, ((mkRat (74179) 200000))⟩,
+    ⟨379, true, ((mkRat (24921) 125000))⟩,
+    ⟨489, true, ((mkRat (134729) 1000000))⟩,
+    ⟨569, true, ((mkRat (235549) 1000000))⟩,
+    ⟨367, true, ((mkRat (76843) 500000))⟩,
+    ⟨369, true, ((mkRat (116711) 1000000))⟩,
+    ⟨689, true, ((mkRat (28023) 250000))⟩,
+    ⟨26, true, ((mkRat (109977) 1000000))⟩,
+    ⟨468, false, ((mkRat (477073) 1000000))⟩,
+    ⟨129, true, ((mkRat (208543) 500000))⟩,
+    ⟨49, false, ((mkRat (512301) 1000000))⟩,
+    ⟨12, true, ((mkRat (97571) 250000))⟩,
+    ⟨13, true, ((mkRat (201857) 250000))⟩,
+    ⟨35, true, ((mkRat (62287) 125000))⟩,
+    ⟨38, true, ((mkRat (409369) 500000))⟩,
+    ⟨39, true, ((mkRat (265839) 500000))⟩,
+    ⟨68, true, ((mkRat (527059) 1000000))⟩,
+    ⟨128, true, ((mkRat (707169) 1000000))⟩,
+    ⟨234, true, ((mkRat (517167) 1000000))⟩,
+    ⟨237, true, ((mkRat (169843) 500000))⟩,
+    ⟨238, true, ((mkRat (110537) 250000))⟩,
+    ⟨239, true, ((mkRat (80221) 250000))⟩,
+    ⟨347, true, ((mkRat (400797) 1000000))⟩,
+    ⟨348, true, ((mkRat (417561) 1000000))⟩,
+    ⟨358, true, ((mkRat (635607) 1000000))⟩,
+    ⟨568, true, ((mkRat (95251) 200000))⟩,
+    ⟨46, true, ((mkRat (34883) 62500))⟩,
+    ⟨56, true, ((mkRat (156787) 500000))⟩,
+    ⟨368, true, ((mkRat (39903) 200000))⟩,
+    ⟨367, true, ((mkRat (6163) 40000))⟩,
+    ⟨369, true, ((mkRat (116957) 1000000))⟩,
+    ⟨134, true, ((mkRat (161553) 500000))⟩,
+    ⟨256, true, ((mkRat (191039) 1000000))⟩,
+    ⟨278, true, ((mkRat (187297) 1000000))⟩,
+    ⟨58, true, ((mkRat (149589) 500000))⟩,
+    ⟨249, true, ((mkRat (15697) 62500))⟩,
+    ⟨135, true, ((mkRat (219397) 1000000))⟩,
+    ⟨158, true, ((mkRat (42801) 200000))⟩,
+    ⟨246, true, ((mkRat (121043) 500000))⟩,
+    ⟨268, true, ((mkRat (75363) 500000))⟩,
+    ⟨139, true, ((mkRat (278031) 1000000))⟩,
+    ⟨129, true, ((mkRat (419597) 1000000))⟩,
+    ⟨29, true, ((mkRat (350771) 1000000))⟩,
+    ⟨69, true, ((mkRat (322573) 1000000))⟩,
+    ⟨25, true, ((mkRat (206509) 1000000))⟩,
+    ⟨136, true, ((mkRat (147981) 1000000))⟩,
+    ⟨48, true, ((mkRat (13319) 31250))⟩,
+    ⟨49, true, ((mkRat (362033) 1000000))⟩,
+    ⟨479, true, ((mkRat (54447) 500000))⟩,
+    ⟨189, true, ((mkRat (99231) 500000))⟩,
+    ⟨589, true, ((mkRat (6449) 50000))⟩,
+    ⟨389, true, ((mkRat (190357) 1000000))⟩,
+    ⟨12, false, ((mkRat (335673) 500000))⟩,
+    ⟨13, true, ((mkRat (810693) 1000000))⟩,
+    ⟨35, false, ((mkRat (135349) 200000))⟩,
+    ⟨18, true, ((mkRat (606183) 1000000))⟩,
+    ⟨24, false, ((mkRat (41) 64))⟩,
+    ⟨238, false, ((mkRat (579991) 1000000))⟩,
+    ⟨28, true, ((mkRat (536771) 1000000))⟩,
+    ⟨35, true, ((mkRat (249787) 500000))⟩,
+    ⟨38, true, ((mkRat (409787) 500000))⟩,
+    ⟨39, true, ((mkRat (53253) 100000))⟩,
+    ⟨47, true, ((mkRat (563927) 1000000))⟩,
+    ⟨68, true, ((mkRat (105533) 200000))⟩,
+    ⟨137, true, ((mkRat (570399) 1000000))⟩,
+    ⟨234, true, ((mkRat (129529) 250000))⟩,
+    ⟨237, true, ((mkRat (13603) 40000))⟩,
+    ⟨239, true, ((mkRat (32113) 100000))⟩,
+    ⟨347, true, ((mkRat (200631) 500000))⟩,
+    ⟨358, true, ((mkRat (318249) 500000))⟩,
+    ⟨123, false, ((mkRat (338447) 500000))⟩,
+    ⟨345, true, ((mkRat (43081) 100000))⟩,
+    ⟨359, true, ((mkRat (39907) 125000))⟩,
+    ⟨235, false, ((mkRat (505563) 1000000))⟩,
+    ⟨589, true, ((mkRat (64491) 500000))⟩,
+    ⟨68, false, ((mkRat (154933) 250000))⟩,
+    ⟨346, true, ((mkRat (183651) 1000000))⟩,
+    ⟨368, true, ((mkRat (200097) 1000000))⟩,
+    ⟨56, true, ((mkRat (63017) 200000))⟩,
+    ⟨139, false, ((mkRat (368301) 1000000))⟩,
+    ⟨379, true, ((mkRat (25043) 125000))⟩,
+    ⟨367, true, ((mkRat (7729) 50000))⟩,
+    ⟨369, true, ((mkRat (117801) 1000000))⟩,
+    ⟨689, true, ((mkRat (28049) 250000))⟩,
+    ⟨26, true, ((mkRat (55119) 500000))⟩,
+    ⟨35, true, ((mkRat (100217) 200000))⟩,
+    ⟨38, true, ((mkRat (410381) 500000))⟩,
+    ⟨39, true, ((mkRat (266687) 500000))⟩,
+    ⟨68, true, ((mkRat (527769) 1000000))⟩,
+    ⟨234, true, ((mkRat (518737) 1000000))⟩,
+    ⟨237, true, ((mkRat (17029) 50000))⟩,
+    ⟨347, true, ((mkRat (201119) 500000))⟩,
+    ⟨358, true, ((mkRat (127719) 200000))⟩,
+    ⟨27, true, ((mkRat (345233) 1000000))⟩,
+    ⟨368, true, ((mkRat (50137) 250000))⟩,
+    ⟨367, true, ((mkRat (9679) 62500))⟩,
+    ⟨135, true, ((mkRat (220271) 1000000))⟩,
+    ⟨246, true, ((mkRat (121453) 500000))⟩,
+    ⟨268, true, ((mkRat (37753) 250000))⟩,
+    ⟨67, true, ((mkRat (59483) 200000))⟩,
+    ⟨29, true, ((mkRat (175567) 500000))⟩,
+    ⟨48, true, ((mkRat (26997) 62500))⟩,
+    ⟨13, true, ((mkRat (203589) 250000))⟩,
+    ⟨24, false, ((mkRat (127811) 200000))⟩,
+    ⟨28, true, ((mkRat (268567) 500000))⟩,
+    ⟨37, true, ((mkRat (545279) 1000000))⟩,
+    ⟨38, true, ((mkRat (821317) 1000000))⟩,
+    ⟨234, true, ((mkRat (519557) 1000000))⟩,
+    ⟨237, true, ((mkRat (5326) 15625))⟩,
+    ⟨238, true, ((mkRat (5557) 12500))⟩]
+theorem bittt_node_rmpppppppmmmpStage0Records_eq : bittt_node_rmpppppppmmmpStage0Records = bittt_node_rmpppppppmmmpStage0.area.records := by
+  apply Array.toList_inj.mp
+  simp only [AreaStage.records, Array.toList_append, Array.toList_map]
+  rfl
+
+theorem bittt_node_rmpppppppmmmpStage0Area0_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (0,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area1_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (12,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area2_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (24,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area3_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (36,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area4_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (48,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area5_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (60,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area6_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (72,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area7_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (84,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area8_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (96,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area9_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (108,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area10_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (120,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area11_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (132,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area12_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (144,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area13_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (156,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area14_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (168,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area15_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (180,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area16_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (192,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area17_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (204,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area18_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (216,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area19_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (228,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area20_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (240,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area21_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (252,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area22_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (264,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area23_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (276,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area24_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (288,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area25_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (300,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area26_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (312,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area27_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (324,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area28_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (336,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area29_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (348,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area30_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (360,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area31_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (372,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area32_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (384,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area33_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (396,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area34_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (408,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area35_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (420,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area36_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (432,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area37_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (444,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area38_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (456,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area39_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (468,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area40_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (480,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area41_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (492,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area42_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (504,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area43_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (516,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area44_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (528,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area45_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (540,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area46_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (552,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area47_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (564,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area48_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (576,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area49_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (588,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area50_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (600,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area51_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (612,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area52_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (624,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area53_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (636,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area54_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (648,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area55_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (660,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area56_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (672,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area57_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (684,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area58_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (696,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area59_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (708,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area60_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (720,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area61_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (732,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area62_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (744,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area63_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (756,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area64_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (768,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area65_checked :
+    bittt_node_rmpppppppmmmpStage0.area.checkSlice .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records (780,12) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Area_checked :
+    bittt_node_rmpppppppmmmpStage0.area.check .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 = true := by
+  apply AreaStage.check_of_slices bittt_node_rmpppppppmmmpStage0Records [(0, 12), (12, 12), (24, 12), (36, 12), (48, 12), (60, 12), (72, 12), (84, 12), (96, 12), (108, 12), (120, 12), (132, 12), (144, 12), (156, 12), (168, 12), (180, 12), (192, 12), (204, 12), (216, 12), (228, 12), (240, 12), (252, 12), (264, 12), (276, 12), (288, 12), (300, 12), (312, 12), (324, 12), (336, 12), (348, 12), (360, 12), (372, 12), (384, 12), (396, 12), (408, 12), (420, 12), (432, 12), (444, 12), (456, 12), (468, 12), (480, 12), (492, 12), (504, 12), (516, 12), (528, 12), (540, 12), (552, 12), (564, 12), (576, 12), (588, 12), (600, 12), (612, 12), (624, 12), (636, 12), (648, 12), (660, 12), (672, 12), (684, 12), (696, 12), (708, 12), (720, 12), (732, 12), (744, 12), (756, 12), (768, 12), (780, 12)] bittt_node_rmpppppppmmmpStage0Records_eq (by decide +kernel) bittt_node_rmpppppppmmmpStage0Seeds_checked
+  simp only [List.all_cons, List.all_nil, Bool.true_and, bittt_node_rmpppppppmmmpStage0Area0_checked, bittt_node_rmpppppppmmmpStage0Area1_checked, bittt_node_rmpppppppmmmpStage0Area2_checked, bittt_node_rmpppppppmmmpStage0Area3_checked, bittt_node_rmpppppppmmmpStage0Area4_checked, bittt_node_rmpppppppmmmpStage0Area5_checked, bittt_node_rmpppppppmmmpStage0Area6_checked, bittt_node_rmpppppppmmmpStage0Area7_checked, bittt_node_rmpppppppmmmpStage0Area8_checked, bittt_node_rmpppppppmmmpStage0Area9_checked, bittt_node_rmpppppppmmmpStage0Area10_checked, bittt_node_rmpppppppmmmpStage0Area11_checked, bittt_node_rmpppppppmmmpStage0Area12_checked, bittt_node_rmpppppppmmmpStage0Area13_checked, bittt_node_rmpppppppmmmpStage0Area14_checked, bittt_node_rmpppppppmmmpStage0Area15_checked, bittt_node_rmpppppppmmmpStage0Area16_checked, bittt_node_rmpppppppmmmpStage0Area17_checked, bittt_node_rmpppppppmmmpStage0Area18_checked, bittt_node_rmpppppppmmmpStage0Area19_checked, bittt_node_rmpppppppmmmpStage0Area20_checked, bittt_node_rmpppppppmmmpStage0Area21_checked, bittt_node_rmpppppppmmmpStage0Area22_checked, bittt_node_rmpppppppmmmpStage0Area23_checked, bittt_node_rmpppppppmmmpStage0Area24_checked, bittt_node_rmpppppppmmmpStage0Area25_checked, bittt_node_rmpppppppmmmpStage0Area26_checked, bittt_node_rmpppppppmmmpStage0Area27_checked, bittt_node_rmpppppppmmmpStage0Area28_checked, bittt_node_rmpppppppmmmpStage0Area29_checked, bittt_node_rmpppppppmmmpStage0Area30_checked, bittt_node_rmpppppppmmmpStage0Area31_checked, bittt_node_rmpppppppmmmpStage0Area32_checked, bittt_node_rmpppppppmmmpStage0Area33_checked, bittt_node_rmpppppppmmmpStage0Area34_checked, bittt_node_rmpppppppmmmpStage0Area35_checked, bittt_node_rmpppppppmmmpStage0Area36_checked, bittt_node_rmpppppppmmmpStage0Area37_checked, bittt_node_rmpppppppmmmpStage0Area38_checked, bittt_node_rmpppppppmmmpStage0Area39_checked, bittt_node_rmpppppppmmmpStage0Area40_checked, bittt_node_rmpppppppmmmpStage0Area41_checked, bittt_node_rmpppppppmmmpStage0Area42_checked, bittt_node_rmpppppppmmmpStage0Area43_checked, bittt_node_rmpppppppmmmpStage0Area44_checked, bittt_node_rmpppppppmmmpStage0Area45_checked, bittt_node_rmpppppppmmmpStage0Area46_checked, bittt_node_rmpppppppmmmpStage0Area47_checked, bittt_node_rmpppppppmmmpStage0Area48_checked, bittt_node_rmpppppppmmmpStage0Area49_checked, bittt_node_rmpppppppmmmpStage0Area50_checked, bittt_node_rmpppppppmmmpStage0Area51_checked, bittt_node_rmpppppppmmmpStage0Area52_checked, bittt_node_rmpppppppmmmpStage0Area53_checked, bittt_node_rmpppppppmmmpStage0Area54_checked, bittt_node_rmpppppppmmmpStage0Area55_checked, bittt_node_rmpppppppmmmpStage0Area56_checked, bittt_node_rmpppppppmmmpStage0Area57_checked, bittt_node_rmpppppppmmmpStage0Area58_checked, bittt_node_rmpppppppmmmpStage0Area59_checked, bittt_node_rmpppppppmmmpStage0Area60_checked, bittt_node_rmpppppppmmmpStage0Area61_checked, bittt_node_rmpppppppmmmpStage0Area62_checked, bittt_node_rmpppppppmmmpStage0Area63_checked, bittt_node_rmpppppppmmmpStage0Area64_checked, bittt_node_rmpppppppmmmpStage0Area65_checked]
+
+theorem bittt_node_rmpppppppmmmpStage0Factors0_checked :
+    (listSlice bittt_node_rmpppppppmmmpStage0.coordinate.factors (0,8)).all (CoordinateFactor.check .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Factors1_checked :
+    (listSlice bittt_node_rmpppppppmmmpStage0.coordinate.factors (8,4)).all (CoordinateFactor.check .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records) = true := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Factors_checked : bittt_node_rmpppppppmmmpStage0.coordinate.factors.all (CoordinateFactor.check .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records) = true := by
+  apply list_all_of_slices [(0, 8), (8, 4)]
+  · rfl
+  · simp only [List.all_cons, List.all_nil, Bool.true_and, bittt_node_rmpppppppmmmpStage0Factors0_checked, bittt_node_rmpppppppmmmpStage0Factors1_checked]
+
+def bittt_node_rmpppppppmmmpStage0CutData1 : List Cut := (bittt_node_rmpppppppmmmpStage0.coordinate.updates.drop 0).take 5
+def bittt_node_rmpppppppmmmpStage0CutBox1 : Box := [((mkRat (362591) 500000), (mkRat (494571) 500000)), ((mkRat (268567) 500000), (mkRat (127811) 200000)), ((mkRat (119287) 1000000), (mkRat (245477) 1000000)), ((mkRat (281661) 1000000), (mkRat (12019) 31250)), ((mkRat (4701) 50000), (mkRat (24471) 125000)), ((mkRat (97221) 200000), (mkRat (750569) 1000000)), ((mkRat (211843) 500000), (mkRat (862021) 1000000)), ((mkRat (71733) 500000), (mkRat (492569) 1000000)), ((mkRat (407241) 500000), 1), ((mkRat (507651) 1000000), (mkRat (842303) 1000000)), ((mkRat (629511) 1000000), (mkRat (435699) 500000)), ((mkRat (38627) 50000), 1), ((mkRat (553721) 1000000), (mkRat (424191) 500000)), ((mkRat (108617) 250000), (mkRat (99487) 125000))]
+theorem bittt_node_rmpppppppmmmpStage0Cut1_checked : fastRefineBox (bittt_node_rmpppppppmmmpStage0.coordinate.factors.map CoordinateFactor.polynomial) bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0CutData1 = some bittt_node_rmpppppppmmmpStage0CutBox1 := by
+  decide +kernel
+
+def bittt_node_rmpppppppmmmpStage0CutData2 : List Cut := (bittt_node_rmpppppppmmmpStage0.coordinate.updates.drop 5).take 5
+def bittt_node_rmpppppppmmmpStage0CutBox2 : Box := [((mkRat (203589) 250000), (mkRat (494571) 500000)), ((mkRat (268567) 500000), (mkRat (127811) 200000)), ((mkRat (119287) 1000000), (mkRat (245477) 1000000)), ((mkRat (141031) 500000), (mkRat (12019) 31250)), ((mkRat (4701) 50000), (mkRat (24471) 125000)), ((mkRat (97221) 200000), (mkRat (750569) 1000000)), ((mkRat (211843) 500000), (mkRat (862021) 1000000)), ((mkRat (71733) 500000), (mkRat (492569) 1000000)), ((mkRat (407241) 500000), 1), ((mkRat (160609) 250000), (mkRat (842303) 1000000)), ((mkRat (136887) 200000), (mkRat (435699) 500000)), ((mkRat (896409) 1000000), 1), ((mkRat (553721) 1000000), (mkRat (424191) 500000)), ((mkRat (108617) 250000), (mkRat (99487) 125000))]
+theorem bittt_node_rmpppppppmmmpStage0Cut2_checked : fastRefineBox (bittt_node_rmpppppppmmmpStage0.coordinate.factors.map CoordinateFactor.polynomial) bittt_node_rmpppppppmmmpStage0CutBox1 bittt_node_rmpppppppmmmpStage0CutData2 = some bittt_node_rmpppppppmmmpStage0CutBox2 := by
+  decide +kernel
+
+def bittt_node_rmpppppppmmmpStage0CutData3 : List Cut := (bittt_node_rmpppppppmmmpStage0.coordinate.updates.drop 10).take 5
+def bittt_node_rmpppppppmmmpStage0CutBox3 : Box := [((mkRat (203589) 250000), (mkRat (494571) 500000)), ((mkRat (268567) 500000), (mkRat (537969) 1000000)), ((mkRat (119287) 1000000), (mkRat (44177) 250000)), ((mkRat (141031) 500000), (mkRat (12019) 31250)), ((mkRat (4701) 50000), (mkRat (24471) 125000)), ((mkRat (97221) 200000), (mkRat (750569) 1000000)), ((mkRat (211843) 500000), (mkRat (862021) 1000000)), ((mkRat (71733) 500000), (mkRat (492569) 1000000)), ((mkRat (407241) 500000), (mkRat (947987) 1000000)), ((mkRat (100987) 125000), (mkRat (842303) 1000000)), ((mkRat (136887) 200000), (mkRat (435699) 500000)), ((mkRat (896409) 1000000), 1), ((mkRat (553721) 1000000), (mkRat (424191) 500000)), ((mkRat (108617) 250000), (mkRat (99487) 125000))]
+theorem bittt_node_rmpppppppmmmpStage0Cut3_checked : fastRefineBox (bittt_node_rmpppppppmmmpStage0.coordinate.factors.map CoordinateFactor.polynomial) bittt_node_rmpppppppmmmpStage0CutBox2 bittt_node_rmpppppppmmmpStage0CutData3 = some bittt_node_rmpppppppmmmpStage0CutBox3 := by
+  decide +kernel
+
+def bittt_node_rmpppppppmmmpStage0CutData4 : List Cut := (bittt_node_rmpppppppmmmpStage0.coordinate.updates.drop 15).take 3
+def bittt_node_rmpppppppmmmpStage0CutBox4 : Box := [((mkRat (203589) 250000), (mkRat (494571) 500000)), ((mkRat (268567) 500000), (mkRat (537969) 1000000)), ((mkRat (119287) 1000000), (mkRat (124277) 1000000)), ((mkRat (141031) 500000), (mkRat (12019) 31250)), ((mkRat (4701) 50000), (mkRat (24471) 125000)), ((mkRat (97221) 200000), (mkRat (750569) 1000000)), ((mkRat (211843) 500000), (mkRat (862021) 1000000)), ((mkRat (71733) 500000), (mkRat (492569) 1000000)), ((mkRat (407241) 500000), (mkRat (947987) 1000000)), ((mkRat (100987) 125000), (mkRat (842303) 1000000)), ((mkRat (136887) 200000), (mkRat (172649) 250000)), ((mkRat (249603) 250000), 1), ((mkRat (553721) 1000000), (mkRat (424191) 500000)), ((mkRat (108617) 250000), (mkRat (99487) 125000))]
+theorem bittt_node_rmpppppppmmmpStage0Cut4_checked : fastRefineBox (bittt_node_rmpppppppmmmpStage0.coordinate.factors.map CoordinateFactor.polynomial) bittt_node_rmpppppppmmmpStage0CutBox3 bittt_node_rmpppppppmmmpStage0CutData4 = some bittt_node_rmpppppppmmmpStage0CutBox4 := by
+  decide +kernel
+
+theorem bittt_node_rmpppppppmmmpStage0Cuts_checked :
+    fastRefineBox (bittt_node_rmpppppppmmmpStage0.coordinate.factors.map CoordinateFactor.polynomial) bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0.coordinate.updates = some bittt_node_rmpppppppmmmpStage0.coordinate.final := by
+  let chunks := bittt_node_rmpppppppmmmpStage0CutData1 ++ (bittt_node_rmpppppppmmmpStage0CutData2 ++ (bittt_node_rmpppppppmmmpStage0CutData3 ++ (bittt_node_rmpppppppmmmpStage0CutData4)))
+  have hUpdates : chunks = bittt_node_rmpppppppmmmpStage0.coordinate.updates := by rfl
+  have hFinal : bittt_node_rmpppppppmmmpStage0CutBox4 = bittt_node_rmpppppppmmmpStage0.coordinate.final := by rfl
+  exact Eq.subst (motive := fun updates => fastRefineBox (bittt_node_rmpppppppmmmpStage0.coordinate.factors.map CoordinateFactor.polynomial) bittt_node_rmpppppppmmmpStage0Input updates = some bittt_node_rmpppppppmmmpStage0.coordinate.final)
+    hUpdates (Eq.subst (motive := fun final => fastRefineBox (bittt_node_rmpppppppmmmpStage0.coordinate.factors.map CoordinateFactor.polynomial) bittt_node_rmpppppppmmmpStage0Input chunks = some final)
+      hFinal (fastRefineBox_compose bittt_node_rmpppppppmmmpStage0Cut1_checked (fastRefineBox_compose bittt_node_rmpppppppmmmpStage0Cut2_checked (fastRefineBox_compose bittt_node_rmpppppppmmmpStage0Cut3_checked (bittt_node_rmpppppppmmmpStage0Cut4_checked)))))
+
+theorem bittt_node_rmpppppppmmmpStage0Coordinate_checked :
+    bittt_node_rmpppppppmmmpStage0.coordinate.check .bittt bittt_node_rmpppppppmmmpStage0Input bittt_node_rmpppppppmmmpStage0Facts6 bittt_node_rmpppppppmmmpStage0Records = true := by
+  exact CoordinateStage.check_of_parts bittt_node_rmpppppppmmmpStage0Factors_checked bittt_node_rmpppppppmmmpStage0Cuts_checked
+
+theorem bittt_node_rmpppppppmmmpStage0_checked : bittt_node_rmpppppppmmmpStage0.check .bittt bittt_node_rmpppppppmmmpStage0Input (Bracket.fact (2, 6, 7) true :: (Bracket.fact (2, 4, 6) false :: (Bracket.fact (1, 7, 9) false :: (Bracket.fact (0, 8, 9) false :: (Bracket.fact (0, 7, 9) true :: (Bracket.fact (0, 6, 9) true :: (Bracket.fact (0, 6, 7) true :: (Bracket.fact (0, 4, 5) true :: (Bracket.fact (0, 3, 6) true :: (Bracket.fact (0, 3, 5) true :: (Bracket.fact (3, 5, 6) true :: (Bracket.fact (0, 5, 6) false :: (initial .bittt))))))))))))) = true := by
+  exact Stage.check_of_parts bittt_node_rmpppppppmmmpStage0Signs_checked bittt_node_rmpppppppmmmpStage0Area_checked (bittt_node_rmpppppppmmmpStage0Records_eq ▸ bittt_node_rmpppppppmmmpStage0Coordinate_checked)
+
+theorem bittt_node_rmpppppppmmmpEnd_checked : bittt_node_rmpppppppmmmpEnd.check .bittt [((mkRat (362591) 500000), (mkRat (494571) 500000)), ((mkRat (94569) 250000), (mkRat (77963) 100000)), ((mkRat (23851) 200000), (mkRat (245477) 1000000)), ((mkRat (281661) 1000000), (mkRat (12019) 31250)), ((mkRat (4701) 50000), (mkRat (24471) 125000)), ((mkRat (97221) 200000), (mkRat (750569) 1000000)), ((mkRat (211843) 500000), (mkRat (862021) 1000000)), ((mkRat (71733) 500000), (mkRat (492569) 1000000)), ((mkRat (407241) 500000), 1), ((mkRat (507651) 1000000), (mkRat (842303) 1000000)), ((mkRat (629511) 1000000), (mkRat (435699) 500000)), ((mkRat (38627) 50000), 1), ((mkRat (553721) 1000000), (mkRat (424191) 500000)), ((mkRat (108617) 250000), (mkRat (99487) 125000))] (Bracket.fact (2, 6, 7) true :: (Bracket.fact (2, 4, 6) false :: (Bracket.fact (1, 7, 9) false :: (Bracket.fact (0, 8, 9) false :: (Bracket.fact (0, 7, 9) true :: (Bracket.fact (0, 6, 9) true :: (Bracket.fact (0, 6, 7) true :: (Bracket.fact (0, 4, 5) true :: (Bracket.fact (0, 3, 6) true :: (Bracket.fact (0, 3, 5) true :: (Bracket.fact (3, 5, 6) true :: (Bracket.fact (0, 5, 6) false :: (initial .bittt))))))))))))) = true := by
+  apply CoordinateLeaf.check_of_parts bittt_node_rmpppppppmmmpStage0_checked
+  decide +kernel
+
+def bittt_node_rmpppppppmmmp : Branch :=
+  .coordinateEnd bittt_node_rmpppppppmmmpEnd
+
+theorem bittt_node_rmpppppppmmmp_checked : bittt_node_rmpppppppmmmp.check .bittt [((mkRat (362591) 500000), (mkRat (494571) 500000)), ((mkRat (94569) 250000), (mkRat (77963) 100000)), ((mkRat (23851) 200000), (mkRat (245477) 1000000)), ((mkRat (281661) 1000000), (mkRat (12019) 31250)), ((mkRat (4701) 50000), (mkRat (24471) 125000)), ((mkRat (97221) 200000), (mkRat (750569) 1000000)), ((mkRat (211843) 500000), (mkRat (862021) 1000000)), ((mkRat (71733) 500000), (mkRat (492569) 1000000)), ((mkRat (407241) 500000), 1), ((mkRat (507651) 1000000), (mkRat (842303) 1000000)), ((mkRat (629511) 1000000), (mkRat (435699) 500000)), ((mkRat (38627) 50000), 1), ((mkRat (553721) 1000000), (mkRat (424191) 500000)), ((mkRat (108617) 250000), (mkRat (99487) 125000))] (Bracket.fact (2, 6, 7) true :: (Bracket.fact (2, 4, 6) false :: (Bracket.fact (1, 7, 9) false :: (Bracket.fact (0, 8, 9) false :: (Bracket.fact (0, 7, 9) true :: (Bracket.fact (0, 6, 9) true :: (Bracket.fact (0, 6, 7) true :: (Bracket.fact (0, 4, 5) true :: (Bracket.fact (0, 3, 6) true :: (Bracket.fact (0, 3, 5) true :: (Bracket.fact (3, 5, 6) true :: (Bracket.fact (0, 5, 6) false :: (initial .bittt))))))))))))) = true := by
+  change bittt_node_rmpppppppmmmpEnd.check .bittt [((mkRat (362591) 500000), (mkRat (494571) 500000)), ((mkRat (94569) 250000), (mkRat (77963) 100000)), ((mkRat (23851) 200000), (mkRat (245477) 1000000)), ((mkRat (281661) 1000000), (mkRat (12019) 31250)), ((mkRat (4701) 50000), (mkRat (24471) 125000)), ((mkRat (97221) 200000), (mkRat (750569) 1000000)), ((mkRat (211843) 500000), (mkRat (862021) 1000000)), ((mkRat (71733) 500000), (mkRat (492569) 1000000)), ((mkRat (407241) 500000), 1), ((mkRat (507651) 1000000), (mkRat (842303) 1000000)), ((mkRat (629511) 1000000), (mkRat (435699) 500000)), ((mkRat (38627) 50000), 1), ((mkRat (553721) 1000000), (mkRat (424191) 500000)), ((mkRat (108617) 250000), (mkRat (99487) 125000))] (Bracket.fact (2, 6, 7) true :: (Bracket.fact (2, 4, 6) false :: (Bracket.fact (1, 7, 9) false :: (Bracket.fact (0, 8, 9) false :: (Bracket.fact (0, 7, 9) true :: (Bracket.fact (0, 6, 9) true :: (Bracket.fact (0, 6, 7) true :: (Bracket.fact (0, 4, 5) true :: (Bracket.fact (0, 3, 6) true :: (Bracket.fact (0, 3, 5) true :: (Bracket.fact (3, 5, 6) true :: (Bracket.fact (0, 5, 6) false :: (initial .bittt))))))))))))) = true
+  rw [bittt_node_rmpppppppmmmpEnd_checked] <;> decide +kernel
+
+end Heilbronn.Ten.OneCorner.TopTriple
