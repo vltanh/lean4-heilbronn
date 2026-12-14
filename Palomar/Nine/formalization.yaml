@@ -17,16 +17,11 @@ project:
     symmetries of the square and relabelling.
 
 
-    The proof normalizes a maximizing configuration by affine maps into five
-    families, by the corners of the square it occupies, and excludes or
-    classifies each family by geometric case analysis, sharp inequalities in
-    the chamber of eleven tight triangles, strict local optimality, and
-    polynomial certificates checked by Lean's kernel, about 434,000 weighted
-    terms in all. We found no exact proof of H₉ before this one: a branch and
-    bound had bounded it in an interval, and mixed-integer optimization had
-    found it within solver tolerances (a preprint that claimed a proof in
-    March 2026 withdrew the claim). The repository treats each number
-    of points as a separate entry; nine points is the first.
+    The proof classifies maximizers by their boundary contacts and uses
+    geometric inequalities, strict local optimality and polynomial
+    certificates checked by Lean's kernel. Tyler Satchel Orden and Ethan
+    Hendren give independent computer-assisted proofs of the same value
+    and uniqueness. The Lean proof uses its own certificates.
   # People only; AI contributions are recorded under automation.
   authors:
     - "The-Anh Vu-Le"
@@ -39,17 +34,13 @@ classification:
   msc2020: ["52C10", "52A40"]
 
 sources:
-  - title: "First draft of the proof of H₉ = (9√65 − 55)/320"
+  - title: "Nine-point proof of H₉ = (9√65 − 55)/320 and uniqueness"
     type: "original-proof"
-    location: >-
-      archive/nine/ of this repository; written by ChatGPT 6 Pro from 14 to
-      15 November 2026
+    location: "archive/nine/proof/UNRESTRICTED.md"
     relationship: "other"
     note: >-
-      The draft the Lean proof was developed from, archived. The Lean proof
-      stands on its own and is not kept in correspondence with it. We found
-      no earlier exact proof of H₉ or of the uniqueness of its optimal
-      configuration.
+      The geometric argument underlying this formalization. The Lean
+      statements and proofs are in Heilbronn/Nine/Uniqueness.lean.
   - title: "New lower bounds for Heilbronn numbers"
     authors: ["F. Comellas", "J. L. A. Yebra"]
     id: "doi:10.37236/1623"
@@ -57,9 +48,9 @@ sources:
     location: "Electron. J. Combin. 9 (2002), R6, Section 3 (nine points) and Table 1"
     relationship: "background"
     note: >-
-      Found the nine-point configuration proved optimal here, with least area
-      (9√65 − 55)/320, by simulated annealing and an analytic refinement to a
-      local maximum. The authors state that they have no proof of optimality.
+      Comellas and Yebra obtained the configuration with least area
+      (9√65 − 55)/320 by simulated annealing and analytic refinement.
+      This gives the lower bound on H₉.
   - title: >-
       Searching approximate global optimal Heilbronn configurations of nine
       points in the unit square via GPGPU computing
@@ -69,18 +60,16 @@ sources:
     location: "J. Global Optim. 68 (2017), no. 1, 147–167"
     relationship: "background"
     note: >-
-      A branch and bound on GPUs bounds H₉ in the interval
-      [(9√65 − 55)/320, 0.054878314) and localizes the optimal configurations
-      numerically: not the exact value, and no uniqueness. Not used here.
+      The GPU search localizes the optimal configurations and reports
+      the upper bound H₉ < 0.054878314.
   - title: "Solving the Heilbronn Triangle Problem using Global Optimization Methods"
     authors: ["A. Monji", "A. Modir", "B. Kocuk"]
     id: "arXiv:2512.14505"
     type: "preprint"
     relationship: "background"
     note: >-
-      Mixed-integer models in Gurobi give H₉ ≈ 0.0548767 within solver
-      tolerances, relying on a numerically established boundary property; the
-      authors note that no analytical proof is known. Not used here.
+      The mixed-integer models give numerical optimality within the
+      solver's tolerances.
   - title: >-
       From Global Optimization to Exact Coordinates: Heilbronn's Triangle
       Problem on the Unit Square Using Mixed-Integer Nonlinear Optimization
@@ -90,12 +79,31 @@ sources:
     location: "Section 2.2 (boundary structure, Theorem 1); Sections 4.2 and 6 (n = 9)"
     relationship: "background"
     note: >-
-      The normalization of a maximizer here descends from the boundary
-      structure of Section 2.2. For n = 9 the paper solves the problem to optimality
-      within floating-point solver tolerances and verifies the Comellas–Yebra
-      coordinates exactly; it states that no proof of optimality is known for
-      n = 9 or n = 10. Version 1 (11 March 2026) claimed a proof for n = 9;
-      versions 2 and 3 withdraw that claim.
+      The normalization uses the boundary structure in Section 2.2.
+      Exact evaluation of the reconstructed coordinates gives a lower
+      bound. The global solver certifies optimality within its tolerances.
+  - title: "An exact solution of Heilbronn's triangle problem for nine points in the unit square"
+    authors: ["Tyler Satchel Orden"]
+    id: "https://aixiv.online/abs/2611.02313"
+    type: "preprint"
+    location: "Zenodo certificates, 10 November 2026, doi:10.5281/zenodo.24094373"
+    relationship: "independently-proves"
+    note: >-
+      Orden gives an exact branch-and-bound proof of the value and
+      uniqueness using integer certificates and a local argument over ℚ(√65).
+      The verification guide and data are at doi:10.5281/zenodo.25157351.
+  - title: >-
+      A computer-assisted proof that the known nine-point Heilbronn
+      configuration in the unit square is optimal
+    authors: ["Ethan Hendren"]
+    id: "doi:10.5281/zenodo.24703811"
+    type: "preprint"
+    location: "Theorem 1.1. Original deposit, 14 November 2026, doi:10.5281/zenodo.24234317"
+    relationship: "independently-proves"
+    note: >-
+      Hendren establishes the value and uniqueness by subdividing boxes
+      of point coordinates, checking dual multipliers in exact arithmetic
+      and applying a local optimality certificate.
   - title: "A Heilbronn Type Inequality for Plane Nonagons"
     authors: ["Z. Zeng", "J. Lu", "L. Dehbi", "L. Chen", "J. Wang"]
     id: "doi:10.1007/978-3-030-41258-6_23"
@@ -110,11 +118,14 @@ related_formalizations:
   - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-02-000012&version=1"
     relationship: "independent"
     note: >-
-      T. Stead, heilbronn-convex-3-8 (Lean 4, 2 September 2026;
-      github.com/tejstead/heilbronn-site, proofs/palomar/heilbronn-convex).
-      Exact Heilbronn values and optimizers for n = 3, …, 8 of the problem
-      normalized by the points' own convex hull of area one: a different
-      problem, with no fixed container, no unit square and no nine-point case.
+      Tej Stead's heilbronn-convex-3-8 gives exact values and maximizers
+      for 3 ≤ n ≤ 8 with areas normalized by the points' convex hull.
+  - id: "doi:10.5281/zenodo.24986725"
+    relationship: "independent"
+    note: >-
+      Ethan Hendren's HeilbronnLean proves a lower bound for nine points
+      with triangle areas normalized by the area of their convex hull.
+      H₉ uses a fixed unit square.
   - id: "https://github.com/openai/math/blob/main/lean/docs/191.md"
     relationship: "independent"
     note: >-

@@ -148,18 +148,18 @@ proof uses no theorem from outside mathlib.
 
 ## Prior work
 
-More on each earlier result: [docs/prior-work.md](docs/prior-work.md).
+[Comellas and Yebra](https://doi.org/10.37236/1623) found the nine-point
+configuration in 2002. Chen, Xu and Zeng bounded the optimum in a narrow
+interval. The optimization studies by Monji, Modir and Kocuk (2025) and
+by Sudermann-Merx (2026) report optimality within solver tolerances.
 
-Comellas and Yebra (2002) found the configuration. Chen, Xu and Zeng (2017)
-bounded `H₉` in an interval by a branch and bound on GPUs, and Monji, Modir and
-Kocuk (2025) and Sudermann-Merx (2026) found the value by mixed-integer
-optimization, within solver tolerances; the first version of Sudermann-Merx's
-preprint claimed a proof, which later versions withdrew. We found no earlier
-exact proof of `H₉`, and no earlier proof that its optimal configuration is
-unique. The Heilbronn numbers of a different problem, points
-normalized by the area of their convex hull, are formalized in Lean for
-`n ≤ 8` (Tej Stead, 2026); we found no formalization of a Heilbronn number of
-the unit square, nor of any nine-point Heilbronn number.
+[Tyler Satchel Orden](https://doi.org/10.5281/zenodo.24094373) and
+[Ethan Hendren](https://doi.org/10.5281/zenodo.24234317) gave independent
+computer-assisted proofs of the exact value and uniqueness in November 2026.
+The [Lean proof](Heilbronn/Nine/Uniqueness.lean) establishes the same result
+by geometric case analysis and polynomial certificates checked by the kernel.
+See [Prior work on nine points](docs/prior-work.md) for the papers,
+verification data and the relationship between the proofs.
 
 ## Layout
 
@@ -208,16 +208,16 @@ mathlib.
 
 ## Palomar registry
 
-The library is packaged for the [Palomar](https://palomar-registry.org/)
-registry, one entry per case, not yet submitted. The entry of nine points is
-the directory [`Palomar/Nine/`](Palomar/Nine): its `Challenge.lean` imports
-only mathlib, restates `Heilbronn/Geometry.lean` word for word and states
-`Nine.optimal_value`, `Nine.heilbronn_number` and `Nine.optimal_configurations`
-with `sorry`; its `comparator.json` pairs it with the library; its
-`formalization.yaml` records provenance, authorship and AI use. Edit the
-definitions in `Geometry.lean` only: `scripts/verify-comparator.sh --write`
-copies them into the Challenge of every case. A new case gets a directory of its
-own, and is submitted as a separate entry.
+The [Palomar entry for nine points](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-20-000006&version=1)
+was registered on 20 November 2026. Each case has its own directory and
+registry entry. In [`Palomar/Nine/`](Palomar/Nine), `Challenge.lean` imports
+only mathlib, restates the definitions from `Heilbronn/Geometry.lean` and
+states `Nine.optimal_value`, `Nine.heilbronn_number` and
+`Nine.optimal_configurations` with `sorry`. The file `comparator.json` pairs
+these statements with the library's proofs. The file `formalization.yaml`
+records provenance, authorship and AI use. Edit the definitions in
+`Geometry.lean` and run `scripts/verify-comparator.sh --write` to copy them
+into each Challenge.
 
 ## License
 
